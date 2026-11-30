@@ -1,6 +1,6 @@
 # Prüfliste FDP/LDP
 
-Stand 25.11.2026
+Stand 30.11.2026
 
 ## Vermerke zu Motionen, Anzügen und Budgetpostulaten (Häufigkeit)
 
