@@ -649,14 +649,14 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100402/000000402920.pdf
 - darlehen: Fr. 98'000  
   «Fr. 98‘000 gebundene Ausgaben für die Erhaltung der Haltestellen-Infrastruktur zu Lasten der Rahmenausgabe gemäss Haltestellenausstattungskonzept als Darlehen an die BVB»
 
-## 2022-09-21 20.1705 Ratschlag zu einem neuen Gesetz über den Zivilschutz und Kulturgüterschutz (Zivil- und Kulturgüterschutzgesetz, ZKG)
-Beschluss: https://grosserrat.bs.ch/dokumente/100402/000000402913.pdf
-- keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
-
 ## 2022-09-21 22.0556 Ausgabenbericht betreffend Sicherstellung des Zugangs zu Ausbildungsbeiträgen für vorläufig Aufgenommene sowie Migrantinnen und Migranten mit Aufenthaltsbewilligung B und weniger als 5 Jahren Aufenthalt in der Schweiz
 Beschluss: https://grosserrat.bs.ch/dokumente/100402/000000402905.pdf
 - wiederkehrend: Fr. 936'000  
   «Für die Vergabe von Stipendien an Vorläufig Aufgenommene und andere Personen ohne Stipendienanspruch sowie für den diesbezüglichen zusätzlichen Verwaltungsaufwand werden ab 2023 wiederkehrende Ausgaben in der Höhe von Fr. 936'000 pro Jahr bewilligt.»
+
+## 2022-09-21 20.1705 Ratschlag zu einem neuen Gesetz über den Zivilschutz und Kulturgüterschutz (Zivil- und Kulturgüterschutzgesetz, ZKG)
+Beschluss: https://grosserrat.bs.ch/dokumente/100402/000000402913.pdf
+- keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
 
 ## 2022-10-19 22.5390 Bericht des Ratsbüros betreffend Revision der Vereinbarung über die Interparlamentarische Konferenz der Nordwestschweiz: Beitritt des Parlaments des Kantons Jura
 Beschluss: https://grosserrat.bs.ch/dokumente/100403/000000403133.pdf
@@ -2097,10 +2097,6 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413300.pdf
 Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413535.pdf
 - keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
 
-## 2026-10-14 26.0743 Universität Basel: Leistungsbericht 2025; Partnerschaftliches Geschäft, Bericht des RR
-Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413540.pdf
-- keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
-
 ## 2026-10-14 25.1234 Teilrevision des Gesetzes über die Behindertenhilfe
 Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413537.pdf
 - keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
@@ -2110,6 +2106,10 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413539.pdf
 - einmalig: Fr. 345'380  
   «Es wird ein Betrag in Höhe von 345'380 Franken für die Ersatzbeschaffung von einem E-LKW für die Materialzentrale (zu Lasten der Investitionsrechnung Erziehungsdepartement, Zentrale Dienste, Investitionsbereich «Übrige») bewilligt.»
 
+## 2026-10-14 26.0743 Universität Basel: Leistungsbericht 2025; Partnerschaftliches Geschäft, Bericht des RR
+Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413540.pdf
+- keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
+
 ## 2026-10-14 26.0555 Ausgabenbewilligung zur Neugestaltung von Grünanlagen mit Naturschutzzone im Areal Walkeweg
 Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413536.pdf (korrigiert)
 - einmalig: Fr. 3'993'000  
@@ -2117,14 +2117,14 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413536.pdf (korrigier
 - wiederkehrend: Fr. 65'000  
   «korrigiert»
 
+## 2026-10-14 25.1395 Schweizerisches Tropen- und Public Health-Institut (Swiss TPH): Bericht zum Leistungsjahr 2024
+Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413590.pdf
+- keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
+
 ## 2026-10-14 26.0872 Bewilligung eines Beitrags an den Kanton Jura zur Deckung einer Zahlungslücke im Finanzausgleich
 Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413532.pdf
 - einmalig: Fr. 8'974'745  
   «Für einen Beitrag an den Kanton Jura zur Deckung einer Zahlungslücke im Finanzausgleich aufgrund des Kantonswechsels von Moutier wird eine Ausgabe in der Höhe von Fr. 8'974'745 zu Lasten der Erfolgsrechnung des Finanzdepartements, Finanzverwaltung Allgemein, bewilligt.»
-
-## 2026-10-14 25.1395 Schweizerisches Tropen- und Public Health-Institut (Swiss TPH): Bericht zum Leistungsjahr 2024
-Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413590.pdf
-- keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
 
 ## 2026-10-21 26.0645 Staatsbeitrag an die Regio Basiliensis (Interkantonale Koordinationsstelle IKRB) sowie an das Gemeinsame Sekretariat der Deutsch-französisch-schweizerischen Oberrheinkonferenz (ORK) für die Jahre 2027-2030; Partnerschaftliches Geschäft
 Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413628.pdf
@@ -2425,13 +2425,13 @@ Quelle: https://grosserrat.bs.ch/dokumente/100407/000000407947.pdf
 Quelle: https://grosserrat.bs.ch/?dnr=22.5119.03  
 «Seite 7/12 Regierungsrat des Kantons Basel-Stadt nur 12% aller Berechtigten nutzten das Angebot bis anhin, womit die geschätzten Kosten im Jahr 2024 bei 30'000 Franken lagen.13 Die umfassendste Medienförderung, mit einem Budget von insgesamt 6,2 Mio.»
 
-## Vorstoss 21.5638 Motion der Umwelt-, Verkehrs- und Energiekommission betreffend der Reduktion der Baustellenbelastung sowie der Nutzung d (Kostenhinweis prüfen: Fr. 400'000 pro Jahr)
-Quelle: https://grosserrat.bs.ch/dokumente/100408/000000408881.pdf  
-«Ein «Zurück in die alte Zeit» wird es daher nicht geben. 2.4 Verkehrssimulationstool Der Beschlussantrag des Regierungsrats enthält einmalige Ausgaben von 400'000 Franken für die Beschaffung und Einführung eines Verkehrssimulationstools und jährlich wiederkehrende Ausgaben von 485'000 Franken für personelle Ressourcen, für den Betrieb des Verkehrssimulationstools und für die Durchführung von Verke»
-
 ## Vorstoss 21.5510 Motion Oliver Thommen und Konsorten betreffend vermehrte WC-Anlagen im öffentlichen Raum (Kostenhinweis prüfen: Fr. 5'200'000)
 Quelle: https://grosserrat.bs.ch/dokumente/100411/000000411390.pdf  
 «Diese teilen sich wie folgt auf: Fr. 5’200'000 Fr. 660'000 2. als Rahmenausgabebewilligung für die Projektierung, Anschaffung und den Bau von acht Toiletten-Anlagen an definierten Standorten sowie vier weiteren Anlagen an möglichen Standorten zu Lasten der Investitionsrechnung des Bau- und Verkehrsdepartements, Investitionsbereich 8 «Übrige» (Pos. 6170.400.20000, Tiefbauamt): Fr. 3’470'000 Ausgabe»
+
+## Vorstoss 21.5638 Motion der Umwelt-, Verkehrs- und Energiekommission betreffend der Reduktion der Baustellenbelastung sowie der Nutzung d (Kostenhinweis prüfen: Fr. 400'000 pro Jahr)
+Quelle: https://grosserrat.bs.ch/dokumente/100408/000000408881.pdf  
+«Ein «Zurück in die alte Zeit» wird es daher nicht geben. 2.4 Verkehrssimulationstool Der Beschlussantrag des Regierungsrats enthält einmalige Ausgaben von 400'000 Franken für die Beschaffung und Einführung eines Verkehrssimulationstools und jährlich wiederkehrende Ausgaben von 485'000 Franken für personelle Ressourcen, für den Betrieb des Verkehrssimulationstools und für die Durchführung von Verke»
 
 ## Vorstoss 21.5509 Anzug Laurin Hoppler und Konsorten quartierbezogene autofreie Tage um die nachhaltige Mobilität stärker in die Bevölkeru (Kostenhinweis prüfen: Fr. 110'000 pro Jahr)
 Quelle: https://grosserrat.bs.ch/?dnr=21.5509.03  
