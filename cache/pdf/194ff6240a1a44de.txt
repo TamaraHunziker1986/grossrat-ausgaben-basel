@@ -1,0 +1,301 @@
+Regierungsrat des Kantons Basel-Stadt
+
+An den Grossen Rat
+
+24.5249.02
+
+PD/P245249
+Basel, 2. Dezember 2026
+Regierungsratsbeschluss vom 1. Dezember 2026
+
+Anzug Beat K. Schaller und Konsorten betreffend «Auswirkungen
+der künstlichen Intelligenz auf den Staat und sein Verhältnis zu den
+Bürgern»
+Der Grosse Rat hat an seiner Sitzung vom 11.12.2024 den nachstehenden Anzug Beat K. Schaller
+und Konsorten dem Regierungsrat zum Bericht überwiesen:
+«Die künstliche Intelligenz (Kl) hat in letzter Zeit enorm an Bedeutung gewonnen. War sie bis vor kurzem nur den Eingeweihten ein Begriff, ist sie fast über Nacht in die Aufmerksamkeit der Öffentlichkeit
+gerückt. Leicht zu bedienende und kostenlose Frontend-Werkzeuge stehen zur Verfügung, mit welchen sich Abfragen an Kl-Maschinen so leicht wie eine Suche in einer der gängigen Suchmaschinen
+durchführen lässt.
+Ein grosser Unterschied zwischen Kl und klassischen Suchmaschinen ist evident. Die KI-Werkzeuge
+antworten nicht mit einer Liste von Internet-Links, sondern normalem Deutsch (oder Italienisch, Französisch, etc.), welches sich für einen Laien kaum oder gar nicht von einem menschengeschriebenen
+Text unterscheidet. Dadurch hat die Künstliche Intelligenz das Potenzial, die Arbeitswelt einerseits und
+das Verhältnis zwischen Staat und Bürgern andererseits erheblich zu verändern.
+Es ist wichtig zu beachten, dass die genauen Auswirkungen der Kl auf die Arbeit des Staates und das
+Verhältnis zu den Bürgern von vielen Faktoren abhängen, darunter das Tempo der KI-Einführung, die
+spezifischen Anwendungen der Kl und die Massnahmen, die zur Abmilderung etwaiger negativer Auswirkungen ergriffen werden müssen.
+Hier sind einige mögliche Auswirkungen:
+Veränderung der Arbeitswelt: Kl kann die Arbeitswelt stärker verändern als bisherige Technologien.
+Sie kann bestimmte Tätigkeiten übernehmen, die bisher von Menschen ausgeführt wurden, und gleichzeitig neue Berufe und Tätigkeitsfelder schaffen. Dies könnte auch die Art und Weise verändern, wie
+der Staat Arbeitsplätze und Beschäftigung reguliert.
+Effizsenzsteigerung in der Verwaltung: Kl kann dazu beitragen, Verwaltungsprozesse effizienter zu
+gestalten, indem sie Routineaufgaben automatisiert und Entscheidungsprozesse unterstützt. Dies
+könnte zu einer verbesserten Dienstleistung für die Bürger führen.
+Datenschutz und Überwachung: Mit der zunehmenden Verwendung von Kl könnten Fragen des
+Datenschutzes und der Überwachung an Bedeutung gewinnen. Der Staat muss sicherstellen, dass
+die Verwendung von Kl die Privatsphäre der Bürger respektiert und ihre Daten sicher sind.
+Regulierung der Kl: Der Staat spielt eine wichtige Rolle bei der Regulierung der KI-Technologie, um
+ihre Risiken zu minimieren und ihre Potenziale zu maximieren. Dies könnte das Verhältnis zwischen
+Staat und Bürgern beeinflussen, da es Fragen der Verantwortlichkeit und Transparenz aufwirft.
+Wir bitten den Regierungsrat, zu prüfen und zu berichten,
+
+Publiziert am 4. Dezember 2026 auf: grosserrat.bs.ch
+
+Seite 1/7
+
+Regierungsrat des Kantons Basel-Stadt
+
+1.
+2.
+
+Wie er sich zu den obigen Punkten stellt
+Welche Chancen und Risiken er sieht und wie er die Chancen maximiert und die Risiken minimiert.
+3.
+Wie er die Kl in die IT-Strategie des Kantons einbaut und diese Strategie gemäss der schnellen
+Entwicklung der Kl weiterentwickelt
+4.
+Welche regulatorischen Massnahmen er voraussieht, die Regierung und Parlament kurz- und
+mittelfristig an die Hand nehmen müssen.
+5.
+Ob er mit anderen Kantonen und/oder dem Bund in dieser Sache zusammenarbeitet um Synergien zu erzeugen und auszunutzen.
+Beat K. Schaller, Daniel Albietz, Lydia Isler-Christ, Raoul I. Furlano, David Seiler, Jérôme Thiriet, Christoph Hochuli, Niggi Daniel Rechsteiner, Gianna Hablützel-Bürki, Stefan Suter, Oliver Thommen, Andrea Elisabeth Knellwolf»
+
+Wir berichten zu diesem Anzug wie folgt:
+
+1.
+
+Einleitung
+
+Der Regierungsrat hat dem Präsidialdepartement die Federführung für das Thema Künstliche Intelligenz übertragen einschliesslich der Erarbeitung einer KI-Strategie für den Kanton. Überdies hat
+der Grosse Rat mit GRB Nr. 26/16/12G vom 15. April 2026 die Ausgaben für den Ausbau von KI in
+der Verwaltung genehmigt. Kernstücke sind der Aufbau und Betrieb einer kantonalen Daten- und
+KI-Plattform durch die IT BS sowie eine KI-Kompetenzstelle beim Statistischen Amt.
+Die KI-Strategie liegt zwischenzeitlich vor und ist online publiziert. Sie richtet sich an alle dem Regierungsrat unterstellten öffentlichen Organe des Kantons Basel-Stadt, gilt für die Jahre 2026 bis
+2029 und bildet den verbindenden Orientierungsrahmen für fachliche und departementale KI-Strategien.
+Die KI-Strategie greift wesentliche Punkte des Anzugsbegehrens auf und definiert insgesamt
+fünf Handlungsfelder, denen sich der Kanton widmen will. Zu den Veränderungen auf dem Arbeitsmarkt durch KI hat der Regierungsrat in seiner Antwort vom 28. Januar 2026 auf die Schriftliche
+Anfrage Tobias Christ betreffend «Förderung der agilen Verwaltung durch den Einsatz von Digitalisierung und künstlicher Intelligenz» (25.5484.02) ausführlich berichtet.
+
+2.
+2.1
+
+Beantwortung der Fragen
+Wie sich der Regierungsrat zu den Punkten Veränderung der Arbeitswelt, Effizienzsteigerung in der Verwaltung, Datenschutz und Überwachung und Regulierung der KI stellt
+
+Wie in der Beantwortung der erwähnten Schriftlichen Anfrage (25.5484.02) ausgeführt, geht der
+Regierungsrat davon aus, dass KI die Arbeitswelt massgeblich prägen wird. Bestimmte Tätigkeiten
+und damit auch Berufsbilder werden sich verändern – im Positiven etwa im Sinne von Effizienzsteigerungen als auch im Negativen (bspw. durch den Wegfall von Aufgabenfeldern). Noch ist indes
+die Faktenlage nicht ausreichend genug für detaillierte Prognosen zum Einfluss von KI-Systemen
+auf den Arbeitsmarkt. Der Regierungsrat beobachtet die Situation aufmerksam.
+Unbestritten ist, dass auch die Verwaltungsprozesse durch den Einsatz von KI effizienter gestaltet
+werden können: KI-Tools können Mitarbeitende entlasten, Prozesse beschleunigen und Dienstleistungen für die Anspruchsgruppen des Kantons verbessern. Mit dem durch den Grossen Rat am
+15. April 2026 beschlossenen Ausbau der KI-Kompetenzstelle des Statistischen Amtes sowie dem
+
+Seite 2/7
+
+Regierungsrat des Kantons Basel-Stadt
+
+Aufbau und Betrieb einer kantonsinternen Daten- und KI-Plattform durch IT BS investiert der Kanton Basel-Stadt massgeblich in den Einsatz von KI zur Effizienzsteigerung der Verwaltung. Die
+spezifischen Anwendungsmöglichkeiten inkl. konkreten Umsetzungsbeispielen sind in der Antwort
+zur Frage 2 detailliert aufgeführt. Eine Übersicht zu den bereits verfügbaren, internen KI-Tools ist
+ausserdem über die Webseite des Statistischen Amtes abrufbar:
+https://www.bs.ch/schwerpunkte/daten/databs/schwerpunkte/kuenstliche-intelligenz
+Besonderes Augenmerk gilt, wie auch vom Anzugsteller hervorgehoben, Fragen der Regulierung
+und des Datenschutzes. Der Regierungsrat ist sich der diesbezüglichen Herausforderungen bewusst: Zum Berichtszeitpunkt steht insbesondere die kantonale Umsetzung der KI-Konvention des
+Europarates im Fokus. In diesem Zusammenhang wird derzeit der Handlungsbedarf für den Kanton
+geprüft. Weitere Details zur Regulierung von KI sind der Antwort auf Frage 4 zu entnehmen.
+Für die Beantwortung dieses Anzugs wurde überdies die Stellungnahme der Datenschutzbeauftragten eingeholt. Sie weist unter anderem darauf hin, dass der Einsatz von KI-Anwendungen durch
+öffentliche Organe Risiken für die Grundrechte birgt, soweit die Bearbeitung von Personendaten
+vorgesehen ist. Mögliche Risiken sind die Intransparenz der Datenbearbeitung sowie die mangelhafte Nachvollziehbarkeit von KI-Entscheidungen. Darüber hinaus können KI-generierte Inhalte
+falsch bzw. diskriminierend sein, was die Grundsätze der Datenrichtigkeit und der Verhältnismässigkeit tangiert. Von grosser Bedeutung ist auch das Risiko, dass Mitarbeitende potenziell fehlerhafte KI-Ergebnisse unkritisch übernehmen (sog. «Automation Bias»).
+Öffentliche Organe müssen diese Risiken bei geplanten KI-Vorhaben berücksichtigen und durch
+geeignete Massnahmen minimieren. Die Datenschutzbeauftragte prüft die Einhaltung des Datenschutzes bei den ihr vorgelegten KI-Vorhaben im Rahmen der Vorabkonsultation und gibt Empfehlungen ab.
+Zu berücksichtigen ist auch, dass der Einsatz von KI-Anwendungen die staatliche Aufgabenerfüllung und die Art der Datenbearbeitung verändern kann. In solchen Fällen kann die Schaffung neuer
+gesetzlicher Grundlagen notwendig werden. Dies kann insbesondere der Fall sein, wenn individuelle Entscheidungen teilweise durch KI-Systeme getroffen werden sollen bzw. automatisiert werden. Ein Musterbeispiel für eine neue gesetzliche Grundlage für den Einsatz von KI-Systemen in
+der Verwaltung ist in der kürzlich vom Regierungsrat vorgelegten Teilrevision des Steuergesetzes
+enthalten (vgl. Ratschlag des Regierungsrates zu einer Teilrevision des Gesetzes über die direkten
+Steuern vom 12. April 2000 (Steuergesetz, StG) vom 17. Juni 2026 zur Veranlagung mithilfe von
+algorithmischen Systemen, 26.0600.01).
+Auch in der KI-Strategie betont der Regierungsrat, dass der Einsatz von KI in der kantonalen Verwaltung zu jedem Zeitpunkt datenschutzkonform und transparent erfolgen muss. Hierzu etabliert
+er eine KI-Governance, die rechtliche und ethische Aspekte einbezieht (vgl. Antwort zur Frage 3).
+Weiter wird ein KI-Register erarbeitet, das die Transparenz über eingesetzte Systeme erhöht (vgl.
+den Bericht des Regierungsrates zum Anzug der Justiz-, Sicherheits- und Sportkommission betreffend «Transparenz über den Einsatz von algorithmischen Systemen in der Verwaltung» vom
+12. November 2025 (23.5474.02)). Die Zusammenarbeit mit der Datenschutzbeauftragten und dem
+Informationssicherheitsbeauftragten ist zentral. Durch die Daten- und KI-Plattform des Kantons
+wird sichergestellt, dass Daten ausschliesslich auf kantonalen Servern verarbeitet werden und zu
+keinem Zeitpunkt ein Datenabfluss ins Internet stattfindet. Dadurch können die Sicherheit sensibler
+Informationen sowie die Datensouveränität gewährleistet werden. Weiter hat der Regierungsrat
+eine KI-Richtlinie für Kantonsangestellte verabschiedet, und es gibt Schulungsangebote im Kanton
+zum Umgang mit KI-Tools. Ein für alle Verwaltungsangestellten obligatorisches eLearning zum
+Umgang mit Instrumenten der KI wird zum Berichtszeitpunkt durch das Statistische Amt erarbeitet.
+Zur KI-Regulierung wird in der Antwort auf Frage 4 (unter 2.4) Stellung genommen.
+
+Seite 3/7
+
+Regierungsrat des Kantons Basel-Stadt
+
+2.2
+
+Welche Chancen und Risiken der Regierungsrat sieht und wie er die Chancen
+maximiert und die Risiken minimiert.
+
+KI berührt zentrale Fragen staatlicher Handlungsfähigkeit im digitalen Zeitalter. Ihr verantwortungsvoller Einsatz bietet das Potenzial, die Steuerungs- und Leistungsfähigkeit der Verwaltung nachhaltig zu stärken, öffentliche Ressourcen wirksamer einzusetzen und gezielten Mehrwert für die
+Bevölkerung zu schaffen. Sie ermöglicht eine systematische Nutzung vorhandener Daten, unterstützt fundierte Entscheidungen und kann dazu beitragen, die Effizienz sowie die Qualität staatlicher Leistungen zu verbessern.
+Beispielhaft seien folgende Anwendungsmöglichkeiten hervorgehoben:
+1.
+
+(Teil-)Automatisierte Dienstleistungsprozesse: Klassische Verwaltungsprozesse (wie beispielsweise Bewilligungsverfahren) können durch eine (Teil-) Automatisierung schlanker und
+effizienter gestaltet werden, etwa durch automatisierte Vollständigkeitsüberprüfungen, mittels
+KI-basierter Unterstützung beim Ausfüllen von Formularen Dies entlastet nicht nur die Mitarbeitenden, sondern verkürzt auch Wartezeiten für die Bürgerinnen und Bürger.
+
+2.
+
+Textverarbeitung: Gesprächsprotokolle und Berichte können dank Transkriptions- und
+Sprachtools aus mündlichen Aufzeichnungen generiert, zusammengefasst, lektoriert und in
+unterschiedliche Sprachen übersetzt werden. Anwendung findet dies beispielsweise durch
+den Polizeiberichtgenerator, der die Polizistinnen und Polizisten bei der Erstellung der Polizeirapporte unterstützen soll.
+
+3.
+
+Dokumentensuche: Sowohl verwaltungsintern als auch für die Bürgerinnen und Bürger können beispielsweise Chat-Bots (z. B. der interne «BebbiBot» oder der KI-Assistent «Alva» auf
+der kantonalen Website bs.ch) Auskünfte zu Dokumentensammlungen geben, relevante
+Passagen anzeigen und verwandte Berichte identifizieren. Ein anderes Beispiel wäre die Suche nach relevanten Stellen in Gesetzestexten.
+
+4.
+
+Datenstrukturierung und -analyse: Die stets wachsenden Datenmengen in nahezu allen
+Dienststellen lassen sich dank KI besser strukturieren und durchsuchen. Ausserdem können
+Muster erkannt und für die tägliche Arbeit genutzt werden. Bereits im Einsatz ist beispielsweise eine Anwendung der Stadtreinigung: Sie misst Verunreinigung der Strassen anhand
+von Bildaufzeichnungen von Reinigungsfahrzeugen.
+
+Zugleich ist der Einsatz von KI mit besonderer staatlicher Verantwortung verbunden: Transparenz,
+Zurechenbarkeit, Rechtsstaatlichkeit, Gleichbehandlung sowie Nicht-Diskriminierung und das daraus resultierende Vertrauen der Bevölkerung müssen jederzeit gewährleistet sein. Daraus ergeben
+sich spezifische Handlungserfordernisse, um Risiken von KI (wie Verzerrungen und Diskriminierung) zu minimieren und zugleich zentrale Anforderungen wie Nachvollziehbarkeit, Auditierbarkeit,
+kontinuierliche Überprüfung von KI-Systemen, Datenschutz und IT-Sicherheit zu gewährleisten.
+Erforderlich ist ein schrittweises, verantwortungsvolles Vorgehen auf Basis klarer Leitplanken und
+angemessener Governance-Strukturen.
+Um das Potenzial auszuschöpfen und den Risiken adäquat zu begegnen, hat der Regierungsrat
+die KI-Strategie ausarbeiten lassen. Deren Massnahmen werden dazu beitragen, dass KI im Sinne
+des Regierungsrates eingesetzt wird: in einer Weise, die öffentlichen Mehrwert generiert, Effizienz
+und Qualität staatlichen Handelns stärkt und das Vertrauen in die Verwaltung nachhaltig festigt.
+Um die Risiken von KI zu minimieren, setzt der Kanton Basel-Stadt KI auf der Grundlage von klaren
+Leitlinien ein. Diese bilden den verbindlichen Rahmen für Konzeption, Einführung und Betrieb von
+KI-Systemen und stellen sicher, dass deren Nutzung vertrauenswürdig und im Einklang mit den
+Grundsätzen der Verwaltung erfolgt. Die folgenden sechs Leitlinien sind in der KI-Strategie verankert und werden darin erläutert:
+
+Seite 4/7
+
+Regierungsrat des Kantons Basel-Stadt
+
+Leitlinie 1: Recht, Verantwortung und Vertrauen verankern
+Leitlinie 2: Nutzenorientierung und Nutzerzentrierung sicherstellen
+Leitlinie 3: Menschliche Verantwortung und Entscheidungshoheit wahren
+Leitlinie 4: Kontrolle, Zuständigkeiten und Rechenschaft gewährleisten
+Leitlinie 5: Qualität, Effizienz und Innovation im Sinne des Gemeinwohls fördern
+Leitlinie 6: Zusammenarbeit, Kompetenzaufbau und Skalierbarkeit stärken
+
+2.3
+
+Wie der Regierungsrat die Kl in die IT-Strategie des Kantons einbaut und diese
+Strategie gemäss der schnellen Entwicklung der Kl weiterentwickelt
+
+Der Einsatz von Künstlicher Intelligenz stellt den Kanton vor verschiedene Herausforderungen: Das
+sind zum einen technologische Fragestellungen, die u. a. mit dem Aufbau der kantonsinternen Daten- und KI-Plattform durch die IT BS angegangen werden. Darüber hinaus handelt es sich bei der
+Anwendung von KI aber auch massgeblich um fortgeschrittene Datenbearbeitung. Um dem grossen Spektrum an Anwendungsmöglichkeiten und Herausforderungen angemessen begegnen zu
+können, setzt der Regierungsrat auf eine eigene KI-Strategie. Diese fügt sich in die bestehende
+Strategielandschaft zu verwandten Themen (Daten, IT, Digitalisierung) ein, funktioniert indes als
+eigenständiger Orientierungsrahmen.
+So richtet sich die KI-Strategie einerseits an den Zielen der Digitalstrategie aus. Diese definiert
+bedarfsgerechte, effiziente und nutzerfreundliche Dienstleistungen für Bevölkerung und Wirtschaft
+als Kernauftrag der Verwaltung. Sie konkretisiert insbesondere die dort verankerte Strategie zur
+Nutzung von Data Science und KI, wie sie auch im Legislaturplan 2025–2029 sowie im Leitbild 2022+ Digitale Verwaltung Basel-Stadt festgehalten ist.
+Ergänzend steht die KI-Strategie auch im Kontext des Leitbilds «Digitale Verwaltung Basel-Stadt»,
+welches u. a. die Verbesserung des Service public durch Automatisierung, Datenanalyse und
+Künstliche Intelligenz als zentrale Entwicklungsrichtung vorgibt.
+Darüber hinaus ist sie in die Datenstrategie eingebettet. Die Datenstrategie schafft mit dem Zugang
+zu und der Verfügbarkeit von KI-fähigen Daten eine zentrale Voraussetzung für den Einsatz von KI
+in der Verwaltung. Zugleich führt die KI-Strategie die formulierten Anforderungen an Datennutzung
+und moderne Analysemethoden der Datenstrategie weiter, indem sie den gezielten Einsatz von KI
+fördert und damit die datengestützte Erkenntnisgewinnung sowie die evidenzbasierte Steuerung
+der Verwaltung stärkt.
+Die KI-Strategie berücksichtigt zudem die Grundsätze des Informatikleitbilds, da KI auf Informations- und Kommunikationstechnologien basiert und integraler Bestandteil der kantonalen IT-Landschaft ist.
+Die KI-Strategie wird durch eine verbindliche Governance-Struktur ergänzt, die organisatorische
+Verankerung, Zuständigkeiten und Umsetzung innerhalb der kantonalen Verwaltung regelt.
+Zentrales Gremium ist das Data Board, das die Gesamtverantwortung für KI-relevante Fragestellungen trägt. Es wird durch einen KI-Beirat mit strategischer, rechtlicher und ethischer Expertise
+beraten. Ein KI-Competence Team aus Expertinnen und Experten der Verwaltung übernimmt die
+operative Rolle, insbesondere bei der Identifikation und Priorisierung von Anwendungsfällen und
+KI-Pilotapplikationen.
+Das Data Competence Center (DCC) des Statistischen Amtes fungiert dabei als KI-Kompetenzzentrum und übernimmt die fachliche Begleitung des KI-Competence Teams, die Entwicklung von
+KI-Pilotapplikationen in Absprache mit der IT BS und weiteren Fachpartnern sowie die Unterstützung der Verwaltung bei der Umsetzung der KI-Strategie.
+Die IT BS ist Entwicklungs-, Betriebs- und Integrationspartner für KI-Applikationen und -Produkte,
+verantwortet deren Überführung in einen sicheren, standardisierten und skalierbaren Produktivbetrieb. Die IT BS ist ausserdem für Aufbau, Betrieb und Weiterentwicklung der Kantonalen Datenund KI-Plattform zuständig.
+
+Seite 5/7
+
+Regierungsrat des Kantons Basel-Stadt
+
+Das KI-Governance-Framework ist in die bestehende Data Governance eingebettet und mit der ITGovernance sowie den Vorgaben zu Informationssicherheit und Datenschutz abgestimmt. Als zuständiges Gremium für die Aufnahme von IT-Projekten in das IT-Portfolio ist die Konferenz für Informatik und Informationssicherheit (KIS) im Rahmen der KI-Governance für die Freigabe von entsprechenden Investitionsanträgen zuständig.
+
+Die Strategie gilt für die Jahre 2026 bis 2029. Dazu werden in einem nächsten Schritt Massnahmen
+definiert und u. a. die KI-Governance erarbeitet. Änderungen in den technischen Möglichkeiten und
+Gegebenheiten können zu neuen oder angepassten Massnahmen innerhalb der laufenden Strategieperiode führen.
+
+2.4
+
+Welche regulatorischen Massnahmen er voraussieht, die Regierung und Parlament kurz- und mittelfristig an die Hand nehmen müssen.
+
+Bei der Anwendung von KI-Tools in der Verwaltung finden die Regelungen und Grundsätze des
+Gesetzes über die Information und den Datenschutz (Informations- und Datenschutzgesetz, IDG
+vom 9. Juni 2010, Stand 16. Januar 2025) Anwendung. Die vom Regierungsrat verabschiedete KIRichtlinie definiert überdies auf Basis des IDG die rechtlich zulässigen Anwendungsmöglichkeiten,
+bei denen Mitarbeitende der öffentlichen Verwaltung KI-Tools einsetzen können. Darüber hinaus
+fehlt im Kanton Basel-Stadt bislang eine verwaltungsübergreifende Rechtsgrundlage für den Einsatz von KI bei der Erstellung rechtsverbindlicher Entscheide (wie beispielsweise Verfügungen).
+Entsprechende Regelungen in Spezialgesetzen (vgl. Ratschlag zu einer Teilrevision des Gesetzes
+über die direkten Steuern vom 12. April 2000, Geschäft-Nr. 26.0600.01, zum Berichtszeitpunkt in
+Beratung in der Wirtschafts- und Abgabekommission) dürften zunehmen.
+Des Weiteren hat der Europarat im Mai 2024 eine KI-Konvention verabschiedet, welche im Februar 2025 vom Bundesrat ratifiziert wurde. Eine nationale Vorlage zur Regulierung von KI soll bis
+Ende 2026 in die Vernehmlassung gegeben werden. Der Fokus liegt dabei auf Fragen hinsichtlich
+
+Seite 6/7
+
+Regierungsrat des Kantons Basel-Stadt
+
+Transparenz, Datenschutz, Nicht-Diskriminierung sowie Aufsicht der KI-Nutzung im öffentlichen
+Sektor. Aus der ratifizierten KI-Konvention wird sich auch Regulierungsbedarf auf kantonaler Ebene
+ableiten lassen, wie Braun Binder/Laukenmann und Kuhn1 in ihrer Einordnung zur rechtlichen Umsetzung der Konvention festhalten.
+Die KI-Strategie greift Zielsetzungen zu regulatorischen Fragestellungen im Handlungsfeld «Rechtliche Rahmen schaffen und Governance stärken» auf. Darin sind bereits wichtige Elemente für die
+Umsetzung der Konvention vorgesehen.
+
+2.5
+
+Ob er mit anderen Kantonen und/oder dem Bund in dieser Sache zusammenarbeitet, um Synergien zu erzeugen und auszunutzen.
+
+Die Verwaltung des Kantons Basel-Stadt kooperiert mit anderen Kantonen und dem Bund, um Synergien zu nutzen. So sind sämtliche Eigenentwicklungen open source und stehen Dritten zur Benutzung und Weiterentwicklung zur Verfügung. Zur Entwicklung der kantonsinternen Tools besteht
+ausserdem ein regelmässiger Austausch mit anderen Kantonen. Auch zum Aufbau und Betrieb der
+Daten- und KI-Plattform findet ein Austausch mit verschiedenen Kantonen und dem Bund statt.
+Überdies ist der Kanton in entsprechenden Gremien der Digitalen Verwaltung Schweiz aktiv und
+steht insbesondere zum Regulierungsbedarf nach der Ratifikation der KI-Konvention des Europarats im interkantonalen Austausch.
+Darüber hinaus ist es dem Regierungsrat ein Anliegen, den Einsatz von KI auch mit den Erfahrungen aus der Privatwirtschaft und der Forschung abzugleichen. So ist der Kanton etwa innerhalb
+des Wirtschaftsförderprogramms BaselTech sowohl als Gründungsmitglied wie auch im Vorstand
+des Vereins vertreten. Am Förderprogramm sind Unternehmen aus dem ICT-Sektor sowie die Universität Basel und die FHNW beteiligt.
+
+3.
+
+Antrag
+
+Aufgrund dieses Berichts beantragen wir, den Anzug Beat K. Schaller und Konsorten betreffend
+«Auswirkungen der künstlichen Intelligenz auf den Staat und sein Verhältnis zu den Bürgern» abzuschreiben.
+
+Im Namen des Regierungsrates des Kantons Basel-Stadt
+
+Dr. Conradin Cramer
+Regierungspräsident
+
+Barbara Schüpbach-Guggenbühl
+Staatsschreiberin
+
+1 Braun Binder, Nadja / Laukenmann, Nina / Kuhn, Anna, Rechtliche Umsetzung der KI-Konvention in den Kantonen, in: ZSR/RDS 144 (2025) I, Heft 4,
+
+S. 313–326.
+
+Seite 7/7
+
+
