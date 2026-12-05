@@ -1,0 +1,1095 @@
+Grosser Rat des Kantons Basel-Stadt
+
+Bau- und Raumplanungskommission (BRK)
+An den Grossen Rat
+
+23.0449.02
+21.5232.03
+
+Bau- und Raumplanungskommission
+Basel 27. November 2026
+Kommissionsbeschluss vom 27. November 2026
+
+Bericht der Bau- und Raumplanungskommission
+zum
+
+Ratschlag
+betreffend
+
+«Lockerung und Vereinfachung der Bauvorschriften zur Stärkung des Blockrands
+sowie eine Differenzierung der Dachgeschossvorschriften» (P230449)
+Änderung des Bau- und Planungsgesetzes (BPG) vom 17. November 1999
+(SG 730.100)
+sowie
+
+Bericht zum Anzug Stefan Wittlin und Konsorten betreffend «Schaffung
+von Anreizen für die bauliche Verdichtung im Bestand»
+(P215232)
+
+Publiziert am 4. Dezember 2026 auf www.grosserrat.bs.ch
+
+Grosser Rat des Kantons Basel-Stadt, Bau- und Raumplanungskommission
+
+Inhaltsverzeichnis
+1
+
+Begehren .................................................................................................................... 3
+
+2
+
+Ausgangslage ............................................................................................................ 3
+
+3
+
+Auftrag und Vorgehen .............................................................................................. 3
+
+4
+
+Kommissionsberatung.............................................................................................. 4
+4.1
+4.2
+4.3
+
+4.4
+
+5
+
+Allgemeine Einschätzung .............................................................................................................. 4
+Anhörung ....................................................................................................................................... 4
+4.2.1 Abteilung Städtebau ...........................................................................................................4
+Detailberatung ............................................................................................................................... 5
+4.3.1 Vereinfachung und Lockerung der Blockrandvorschriften .................................................5
+a) Lockerung des Lichteinfallswinkels strassenseitig .................................................................5
+b) Stärkung des Blockrands durch minimale Bautiefe von zwölf Metern ....................................6
+c) Schutz der noch bestehenden Bauwiche ...............................................................................9
+4.3.2 Präzisierung der zulässigen Dachgeschosse ................................................................. 11
+a) Zweites Dachgeschoss in den Zonen 5 und 6 ..................................................................... 11
+b) Dachgeschosse in den Zonen 2 und 2a .............................................................................. 11
+c) Dachgeschosse ausserhalb des Blockrandbereichs in den Zonen 4 und 5a ...................... 12
+4.3.3 Weitere Anpassungen des Bau- und Planungsgesetzes ................................................ 12
+a) Lockerung des minimalen Baulinienabstands von zwölf Metern ......................................... 12
+b) Flexibilisierung der Gestaltung von Erkern .......................................................................... 13
+Anzug Stefan Wittlin und Konsorten ............................................................................................ 13
+
+Antrag der BRK ....................................................................................................... 14
+
+Beilagen:
+- Entwurf Grossratsbeschluss
+- Synopse
+
+Seite 2/17
+
+Grosser Rat des Kantons Basel-Stadt, Bau- und Raumplanungskommission
+
+1 Begehren
+Der Regierungsrat beantragt mit dem Ratschlag 23.0449.01, die vorliegenden Änderungen des
+Bau- und Planungsgesetzes (BPG, SG 730.100) zu genehmigen. Der strassenseitige Lichteinfall
+soll gelockert und die minimal zulässige Bautiefe im Blockrand auf zwölf Meter angehoben werden.
+Als Ausgleich dazu sollen Hofbebauungen weniger Fläche und weniger Geschosse aufweisen
+dürfen und bestehende Bauwiche in Ecklagen geschützt werden. Darüber hinaus sollen mit diesem
+Ratschlag weitere Anpassungen am Bau- und Planungsgesetz vorgenommen werden, die mit den
+vorliegenden Änderungen in einem Zusammenhang stehen. Insbesondere soll die Anzahl der
+Dachgeschosse je nach Zone differenziert geregelt werden.
+
+2 Ausgangslage
+Der Regierungsrat hält fest, dass die Vorlage einen Beitrag zur Umsetzung der im kantonalen
+Richtplan verankerten Strategie der Siedlungsentwicklung nach innen leisten soll. Ziel sei es,
+bestehende bauliche Potenziale besser zu nutzen und dadurch den Druck auf unbebautes Land zu
+reduzieren. Die vorgeschlagenen Anpassungen betreffen «Anpassungen im Bestand» und sollen
+die Weiterentwicklung bestehender Gebäude erleichtern.
+Gleichzeitig wird darauf hingewiesen, dass die Ziele der inneren Verdichtung und einer
+klimaangepassten Stadtentwicklung miteinander in Einklang gebracht werden müssten. Die
+Vorlage sei zwar nicht als eigentliche Klimarevision konzipiert, berücksichtigt die Anforderungen
+des Klimawandels jedoch insofern, als sie die Verdichtung auf den Blockrand konzentriere und die
+Innenhöfe von zusätzlichem baulichem Druck entlaste.
+Der Regierungsrat begründet die vorgeschlagenen Änderungen damit, dass der Blockrand die
+prägende Bebauungstypologie der Basler Kernstadt bildet. Um dessen Weiterentwicklung zu
+erleichtern, sollen der strassenseitige Lichteinfallswinkel gelockert und die zulässige Bautiefe von
+zehn auf zwölf Meter erhöht werden. Gleichzeitig sollen Hofbebauungen sowie Eckbauwiche
+stärker geschützt werden. Ziel sei dabei nicht in erster Linie die Schaffung zusätzlicher Wohnungen,
+sondern die Erleichterung von Umbauten, Aufstockungen und qualitätssteigernden Erweiterungen
+bestehender Gebäude.
+Schliesslich schlägt der Regierungsrat eine differenziertere Regelung der Dachbauvorschriften vor.
+Hintergrund ist, dass die 2017 beschlossene Liberalisierung je nach Bauzone unterschiedliche
+Auswirkungen gezeigt habe. Während sie in Riehen teilweise zu unerwünschten Entwicklungen
+geführt hat, verhinderten die geltenden Höhenvorschriften in den Zonen 5 und 6 häufig die
+Realisierung eines zweiten Dachgeschosses. Mit der Revision sollen die Dachbauvorschriften
+deshalb besser auf die unterschiedlichen städtebaulichen Gegebenheiten abgestimmt werden.
+Die detaillierten Ausführungen des Regierungsrats sind dem Ratschlag zu entnehmen.
+
+3 Auftrag und Vorgehen
+Der Grosse Rat hat der Bau- und Raumplanungskommission (BRK) den Ratschlag
+Nr. 23.0449.01 am 7. Juni 2023 zur Beratung überwiesen. Die BRK ist auf den Ratschlag
+eingetreten und hat diesen an elf Sitzungen beraten. An den Beratungen haben seitens Bau- und
+Verkehrsdepartement (BVD) die Departementsvorsteherin, die Leiterin des BGI und der
+Projektleiter Städtebau teilgenommen.
+
+Seite 3/17
+
+Grosser Rat des Kantons Basel-Stadt, Bau- und Raumplanungskommission
+
+4 Kommissionsberatung
+4.1 Allgemeine Einschätzung
+Die BRK erachtet den vorliegenden Ratschlag als wichtigen Schritt zur Weiterentwicklung des Bauund Planungsrechts. Die vorgeschlagenen Änderungen vereinfachen an verschiedenen Stellen
+bestehende baurechtliche Regelungen und helfen, diese stärker auf die heutigen Anforderungen
+an die Siedlungsentwicklung ausrichten.
+Insgesamt gelangt die BRK zum Schluss, dass der Ratschlag eine ausgewogene
+Weiterentwicklung des Bau- und Planungsrechts ermöglicht. Er schafft zusätzliche Spielräume für
+die innere Verdichtung und die Weiterentwicklung des Gebäudebestands, berücksichtigt
+gleichzeitig den Schutz bestehender städtebaulicher Strukturen und trägt den unterschiedlichen
+räumlichen Gegebenheiten im Kanton Rechnung. Grossen Diskussionsbedarf löste in der
+Kommission letztlich nur die Stärkung des Blockrands durch die minimale Bautiefe von 12 Metern
+aus. Teile der Kommission erachten diese Regelung in Kombination mit weiteren
+Liberalisierungsschritten als problematisch, da sie einen Anreiz für den Abbruch von bestehenden
+Gebäuden setzt.
+Die BRK hebt zudem die breite Beteiligung im öffentlichen Vernehmlassungsverfahren hervor.
+Zwischen Januar und April 2021 wurden 54 Vereine, Verbände, Parteien und Organisationen direkt
+zur Partizipation eingeladen. Zusätzlich wurde die Vorlage unter anderem dem SIA und den
+Stadtteilsekretariaten vorgestellt. Insgesamt sind 26 Stellungnahmen eingegangen. Die
+Rückmeldungen bilden ein breites Meinungsspektrum ab. So wurde die Lockerung des
+strassenseitigen Lichteinfallswinkels in fast allen Stellungnahmen begrüsst, während einzelne
+Organisationen weitergehende oder kritischere Anliegen eingebracht haben. Auch die garantierte
+Blockrandtiefe von zwölf Metern wurde mehrheitlich begrüsst. Aus Sicht der BRK ist es positiv,
+dass die Vernehmlassung nicht lediglich konsultativen Charakter gehabt hat, sondern zu konkreten
+Anpassungen der Vorlage geführt hat. So ist bspw. aufgrund der Rückmeldungen der Schutz der
+noch bestehenden Bauwiche in die Vorlage aufgenommen worden. Die Kommission weist darauf
+hin, dass diese Vernehmlassungsantworten schon mehrere Jahre alt sind und sich die
+Problemwahrnehmung von Verdichtungsprojekten verändert hat.
+In den nachfolgenden Kapiteln wird auf die einzelnen Aspekte der Vorlage näher eingegangen. Die
+BRK hat sich dabei insbesondere mit der vorgesehenen minimalen Bautiefe von zwölf Metern und
+deren Auswirkungen auf bestehende Bauten und Hofbebauungen auseinandergesetzt.
+4.2
+
+Anhörung
+
+4.2.1 Abteilung Städtebau
+Die Vertreter der Verwaltung erläutern, dass der Ratschlag im Kern die Stärkung des Blockrands,
+die Vereinfachung baurechtlicher Vorschriften sowie Anpassungen bei den Dachbauvorschriften
+bezwecke. Die Vorlage knüpfe an die Zonenplanrevision und die bereits 2016 beschlossene
+Liberalisierung der Dachbauvorschriften an. Weitere Anpassungen beträfen insbesondere Erker,
+Bauwiche und Baulinien.
+Zur Stärkung des Blockrands solle der Lichteinfallswinkel gelockert und die minimale Bautiefe von
+zehn auf zwölf Meter erhöht werden. Gleichzeitig sollten Hofbebauungen stärker begrenzt und
+Bauwiche in Ecklagen geschützt werden. Die Vertreter der Verwaltung betonten, dass damit primär
+Aus- und Umbauten im Bestand erleichtert werden sollen. Eine generelle Erhöhung der
+Wohnungszahl sei nicht angestrebt. Die garantierte Bautiefe von zwölf Metern solle insbesondere
+Balkonerweiterungen, Lichtanbauten und Aufstockungen erleichtern.
+
+Seite 4/17
+
+Grosser Rat des Kantons Basel-Stadt, Bau- und Raumplanungskommission
+
+Bei den Dachgeschossen solle in den Zonen 5 und 6 die Gebäudehöhe um einen Meter erhöht
+werden, damit die grundsätzlich zulässigen zwei Dachgeschosse tatsächlich realisiert werden
+können. In den Zonen 2 und 2a solle hingegen verhindert werden, dass Dachgeschosse die
+bestehende zweigeschossige Bebauungsstruktur übermässig prägen. Zudem sollten in
+begründeten Ausnahmefällen Abweichungen von den Baulinienabständen möglich werden.
+Die BRK wies im Zuge der Anhörung insbesondere auf die Auswirkungen der garantierten Bautiefe
+von zwölf Metern auf bestehende Gründerzeitbauten und Hofbebauungen hin. Sie stellte infrage,
+ob die zusätzlichen Möglichkeiten tatsächlich zu einer besseren Nutzung der bestehenden
+Gebäude führten, und wies darauf hin, dass grössere Gebäudetiefen bei schmalen Grundrissen
+auch Nachteile nach sich ziehen könnten. Die Vertreter der Verwaltung erklärten, dass die
+Auswirkungen im Zusammenhang mit den übrigen Regelungen, insbesondere dem Wohnschutz
+und der Sanierung des Bestands, zu betrachten seien. Von der Änderung seien rund 1370
+Gebäude mit einer heutigen Gebäudetiefe von 10 Metern betroffen.
+Weiter erkundigte sich die BRK nach den Auswirkungen auf bestehende und mögliche
+Hofbebauungen. Die Vertreter der Verwaltung erklärten, dass die sogenannte Gewerberegelung
+für eingeschossige Hinterhofbauten weiterhin gelte. Ziel der Vorlage sei es, den baulichen Druck
+auf die Höfe zu reduzieren und gleichzeitig den Blockrand zu stärken. Von der Änderung seien rund
+zwölf Parzellen mit heute bestehendem zusätzlichem Nutzungspotenzial betroffen.
+Die BRK thematisierte zudem den Zusammenhang der Vorlage mit der klimaangepassten
+Stadtentwicklung und dem Klimaaktionsplan. Die Vertreter der Verwaltung erklärten, dass eine
+Anpassung des BPG im Hinblick auf den Klimaschutz gesondert erfolgen werde. Widersprüche zur
+vorliegenden Vorlage bestünden nicht.
+Mit Blick auf die geplanten Änderungen in den Zonen 2 und 2a wiesen einzelne
+Kommissionsmitglieder darauf hin, dass die entstandenen viergeschossigen Bebauungen in
+Riehen und auf dem Bruderholz hinsichtlich der Verdichtung durchaus positiv beurteilt werden
+könnten. Die Vertreter der Verwaltung erklärten, dass die Verdichtung in diesen Quartieren künftig
+primär über Aufzonungen erreicht werden solle.
+4.3
+
+Detailberatung
+4.3.1
+
+Vereinfachung und Lockerung der Blockrandvorschriften
+
+a) Lockerung des Lichteinfallswinkels strassenseitig
+Das BPG bestimmt das Bauen entlang von Strassen insbesondere durch drei miteinander
+verknüpfte Vorgaben: Wandhöhe/Geschossanzahl, Baulinienabstand und Lichteinfallswinkel.
+Wandhöhe und Geschosszahl prägen den Zonencharakter, während Bau- und Strassenlinien die
+Stellung und Erschliessung der Gebäude sowie das Strassenprofil festlegen. Der
+Lichteinfallswinkel gewährleistet die ausreichende Belichtung von Wohn- und Aufenthaltsräumen.
+Gemäss Ratschlag können in dicht bebauten Gebieten diese Vorgaben jedoch zu Zielkonflikten
+führen. Bei engen Baulinienabständen kann der Lichteinfallswinkel die zulässige Gebäudehöhe
+faktisch einschränken und dadurch beispielsweise ein Hochparterre oder ein oberstes
+Vollgeschoss verhindern. Dies kann das Strassenbild beeinträchtigen, Dachaus- und -aufbauten
+erschweren und die Wirtschaftlichkeit von Bauvorhaben reduzieren.
+Die vorgesehene Lockerung des strassenseitigen Lichteinfallswinkels soll es ermöglichen, das
+Strassenprofil primär über die zonenmässige Wandhöhe und den Baulinienabstand zu bestimmen
+und gleichzeitig Konflikte mit dem Zonencharakter, insbesondere in den Bauzonen 4 und 5a, zu
+vermeiden. Die BRK begrüsst diese Anpassung, da sie zu einer klareren Abstimmung der
+baurechtlichen Vorgaben beiträgt und den bestehenden Zonencharakter besser berücksichtigt.
+Seite 5/17
+
+Grosser Rat des Kantons Basel-Stadt, Bau- und Raumplanungskommission
+
+b) Stärkung des Blockrands durch minimale Bautiefe von zwölf Metern
+Eine Mehrheit der BRK erachtet die garantierte Blockrandtiefe von 12 Metern als kritisch, da diese
+rund 20 % der Blockrandgebäude betreffen würde. Insbesondere stellt sich für diesen Teil der BRK
+die Frage, ob die Kombination aus zusätzlicher Gebäudetiefe und der Liberalisierung des
+Lichteinfallswinkels ein ausreichendes Aufstockungspotenzial schafft, um die für einen
+Ersatzneubau relevante Schwelle von 40 % zusätzlicher Wohnfläche gemäss
+Wohnraumfördergesetz (WRFG) zu erreichen. In diesem Zusammenhang bestand Klärungsbedarf
+hinsichtlich der Auslegung von § 7 Abs. 3 WRFG1, insbesondere der Voraussetzungen für die
+Berücksichtigung der technischen Machbarkeit von Aufstockungen und grauer Energie.
+Die Vorlage darf aus Sicht dieses Kommissionsteils nicht dazu führen, dass zusätzliche
+Ersatzneubauten ermöglicht werden, wenn der zusätzliche Wohnraum grundsätzlich auch durch
+eine Aufstockung im Bestand geschaffen werden könnte, insb. da die Blockrandtiefe selten neue
+Wohnungen, sondern meist lediglich andere Grundrisse ermöglicht. Als mögliche Lösung wurde
+eine Anpassung der Schwellenwerte von § 7 Abs. 3 WRFG diskutiert. Die Erhöhung der Schwelle
+könnte sicherstellen, dass Gebäudeerweiterungen nach oben und hinten weiterhin möglich bleiben,
+ein Abbruch jedoch nicht allein aufgrund der dadurch erzielbaren zusätzlichen Wohnfläche zulässig
+wird. Zudem wurde darauf hingewiesen, dass die Liberalisierung insbesondere in bereits sehr dicht
+bebauten Quartieren zu einer weiteren Verdichtung führen könnte, während in anderen Stadtteilen
+noch erhebliches Verdichtungspotenzial vorhanden sei.
+Die Mehrheit der BRK erachtet die Frage des Zusammenspiels von Blockrandtiefe, Aufstockung
+und Abbruchrecht als zentralen Klärungspunkt und sieht insbesondere Bedarf, die Auswirkungen
+der vorgesehenen Änderungen auf den Erhalt bestehender Bauten genauer zu prüfen.
+Die Kommissionsminderheit beurteilt die Erhöhung der garantierten Blockrandtiefe von 10 auf 12
+Meter grundsätzlich als positiv. Die zusätzliche Tiefe könne insbesondere Erweiterungen wie den
+Anbau von Liftanlagen ermöglichen. Das zusätzliche Aufstockungspotenzial ergebe sich
+demgegenüber primär aus der Liberalisierung des Lichteinfallswinkels. Nach Einschätzung dieses
+Kommissionsteils könne dieses zusätzliche Potenzial jedoch nur in seltenen Fällen tatsächlich
+ausgeschöpft werden.
+Vor diesem Hintergrund stellte sich in der Kommission zunächst die Frage, ob die Abbruchthematik
+im Rahmen des WRFG oder des BPG zu behandeln sei. Im Rahmen der Beratung erläuterte das
+BGI, dass sie und nicht die Wohnschutzkommission für die Prüfung der Abbruchvoraussetzungen
+und die Erteilung der Abbruchbewilligung zuständig ist.
+Im Zusammenhang mit der Abbruchproblematik verwiesen einzelne Kommissionsmitglieder auf
+das rechtskräftige Urteil des Appellationsgerichts VD 2024.107 vom 19. Juni 2024 (Rainallee). Das
+Gericht hat bestätigt, dass das BGI eine Abbruchbewilligung zu Recht erteilt hatte, da der geplante
+Ersatzneubau die gesetzlich erforderliche Erhöhung der Wohnfläche um mindestens 40 % erfüllte.
+Zugleich hat das Gericht klargestellt, dass § 7 Abs. 4 WRFG keine zusätzlichen materiellen
+Abbruchkriterien während der Wohnungsnot begründet. Die weitergehenden Kriterien der §§ 8a–
+8e WRFG seien somit nicht zusätzlich im Abbruchbewilligungsverfahren zu prüfen.
+
+1
+
+Vorbehältlich der Einhaltung der nutzungsplanerischen Vorschriften zum Wohnanteil kann die Abbruchbewilligung ausnahmsweise erteilt werden,
+wenn: *
+a) *
+der Ersatzneubau mindestens 20 % mehr Wohnraum umfasst, sofern eine Aufstockung im Bestand technisch nicht möglich oder nach ökologischen
+Kriterien auch unter Berücksichtigung des Aspekts der grauen Energie nicht sinnvoll erscheint und der Ersatzneubau ökologischen Kriterien
+vollumfänglich entspricht;
+b) *
+der Ersatzbau mindestens 40 % mehr Wohnraum umfasst, sofern die ökologischen Kriterien nicht erfüllt werden und
+c) *
+die gesicherte Finanzierung nachgewiesen ist.
+
+Seite 6/17
+
+Grosser Rat des Kantons Basel-Stadt, Bau- und Raumplanungskommission
+
+Damit sieht eine Kommissionsminderheit die Abbruchvoraussetzungen primär durch die
+bestehende Regelung des WRFG geklärt und verweist für deren Vollzug auf die Zuständigkeit des
+BGI.
+Eine Mehrheit der BRK hingegen geht nach Auslegung von § 7 Abs. 3 WRFG davon aus, dass
+auch bei einer Schaffung von mehr als 40 % zusätzlichem Wohnraum nachgewiesen werden muss,
+dass eine Aufstockung im Bestand nicht möglich oder nicht sinnvoll ist und stützt sich dabei
+ebenfalls auf das o.g. Appellationsgerichtsurteil sowie den Bericht des Regierungsrates zur
+Kantonalen Volksinitiative «JA zum ECHTEN Wohnschutz» (Ziff. 6.5), sowie auf den
+systematischen Zusammenhang von lit. a und lit. b der Bestimmung. Das Urteil des
+Appellationsgerichts VD 2024.107 vom 19. Juni 2024 hatte diese Frage nicht zu beurteilen, sondern
+hält lediglich fest, dass § 7 Abs. 4 WRFG in Zeiten der Wohnungsnot keine zusätzlichen (insb.
+weitergehende ökologische) Kriterien zu Abs. 3 statuiert. § 7 Abs. 3 WRFG hingegen enthält
+gemäss Appellationsgericht (E. 4.7.2) bereits selbst eine Güterabwägung zwischen ökologischen
+Vorgaben und der Schaffung von neuem Wohnraum. Folglich lässt die Schaffung von 40 % mehr
+Wohnraum lediglich die ökologischen Kriterien schmälern, nicht jedoch den Nachweis, dass mehr
+Wohnraum nicht auch durch Aufstockung erreicht werden könnte.
+Aufgrund der Uneinigkeit, ob ein Abbruch bei Schaffung von mind. 40 % mehr Wohnraum auch bei
+möglicher und sinnvoller Aufstockung zu erlauben ist, stellte sich in der Kommission die Frage von
+Begleitmassnahmen, um die Schaffung neuer Abbruchmöglichkeiten zu verhindern.
+Daran anschliessend klärte die Kommission, ob die vorgeschlagene Änderung der
+Blockrandvorschriften die Schwelle für Ersatzneubauten nach dem WRFG tatsächlich in relevanter
+Weise beeinflussen könnte.
+Die Verwaltung wies darauf hin, dass die Erhöhung der Bautiefe von 10 auf 12 Meter für sich allein
+in der Regel nicht ausreiche, um 40 % zusätzliche Wohnfläche zu erreichen. Ob diese Schwelle
+erreicht werde, hänge vom konkreten Gebäude und davon ab, ob das bestehende Bauvolumen
+bereits ausgeschöpft sei. Die Kombination von Aufstockung und zusätzlicher Bautiefe könne in
+einzelnen Fällen zwar zu mehr als 40 % zusätzlicher Wohnfläche führen, dies sei jedoch bereits
+nach geltendem Recht möglich. Die Verwaltung betonte zudem, dass mit der Vorlage grundsätzlich
+keine zusätzlichen Geschosse ermöglicht würden.
+Das BGI wies im Zuge einer Anhörung darauf hin, dass Abbrüche von Wohngebäuden
+grundsätzlich bewilligungspflichtig seien und die gesetzlichen Voraussetzungen im Einzelfall
+geprüft würden. Besteht ein Schutz des Gebäudes, etwa durch den Denkmalschutz, sei ein
+Abbruch nicht zulässig. Bei nicht geschützten Gebäuden sei ein Abbruch grundsätzlich möglich,
+sofern die Voraussetzungen des WRFG erfüllt sind. Zudem müsse ein Ersatzneubau die
+ökologischen Anforderungen des Energiegesetzes einhalten. Das BGI stellte klar, dass es den
+Vollzug der Abbruchbestimmungen – einschliesslich jener des WRFG – direkt wahrnehme und die
+zuständigen Bauinspektoren die entsprechenden Beurteilungen eigenständig vornähmen.
+Zur Frage, ob die vorgeschlagenen Änderungen zu mehr Abbrüchen führen könnten, wies das BGI
+darauf hin, dass die Problematik nur schwer über das BPG zu lösen sei. Dies, da das Gesetz
+folglich einerseits die bauliche Entwicklung ermöglichen, andererseits aber auch unerwünschte
+Abbrüche von Bestandsbauten verhindert sollte. Falls eine zusätzliche Einschränkung der
+Abbruchmöglichkeiten gewünscht sei, wäre nach Einschätzung des BGI eher eine Erhöhung der
+40-%-Schwelle im WRFG zielführend. Gleichzeitig gehe das BGI nicht davon aus, dass die
+Änderungen einen «Abbruchboom» auslösen würden, da nur relativ wenige Bauten in den
+Anwendungsbereich fielen.
+
+Seite 7/17
+
+Grosser Rat des Kantons Basel-Stadt, Bau- und Raumplanungskommission
+
+Das BGI wies aber gleichzeitig darauf hin, dass § 7 Abs. 3 lit. a WRFG bislang noch nie angewendet
+worden sei. Deshalb lasse sich aus der bisherigen Praxis nicht beurteilen, ob eine Anpassung
+dieser Bestimmung tatsächlich sinnvoll wäre. Alle bisherig bewilligten Abbrüche resultieren aus der
+40 % Regel. Die fehlende Anwendung von litera a mache eine Einschätzung schwierig. Das BGI
+könne nicht beurteilen, ob eine Anpassung sinnvoll wäre. 40 % mehr Wohnraum im Bestand zu
+schaffen sei sehr anspruchsvoll. Eine derart starke Steigerung der Wohnfläche sei bei bestehenden
+Gebäuden architektonisch und statisch nur schwer umzusetzen und würde einem erheblichen
+Eingriff in die bestehende Bausubstanz gleichkommen.
+In der weiteren Beratung wurde der Lösungsansatz über das WRFG schliesslich nicht
+weiterverfolgt. Die Mehrheit der BRK zog einen entsprechenden Antrag im Sinne eines
+Kompromisses zurück. Ausschlaggebend war, dass die BRK die vorliegende Vorlage nicht zum
+Anlass nehmen möchte, weitere Themenkomplexe des WRFG zu öffnen. Es war der BRK ein
+Anliegen, die heutigen Regelungen des WRFG nicht zu ändern, sondern Auswirkungen der
+vorliegenden Vorlage auf den Wohnschutz zu vermeiden.
+Damit verlagerte sich die Diskussion auf die Frage, ob innerhalb des BPG eine entsprechende
+Regelung möglich ist, die den Abbruch aufgrund einer garantierten Mindestgebäudetiefe von 12
+Metern verhindert.
+Die BRK erarbeitete daraufhin einen Vorschlag zur Ergänzung des BPG, den die Verwaltung aus
+formalen Gründen kritisch sah. Die nachfolgenden Ausführungen geben die Überlegungen wieder,
+die dem Vorschlag der Verwaltung zugrunde liegen. Der Vorschlag beschränkt sich bewusst auf
+bestehende mehrgeschossige Gebäude im Blockrandbereich. Wo keine Gebäude bestehen oder
+lediglich eingeschossige Bauten vorhanden sind, sollen Neubauten mit einer garantierten Bautiefe
+von 12 Metern möglich sein. In den Zonen 2 und 2a käme die Bestimmung damit nicht zur
+Anwendung, da dort nur eingeschossige Gebäude ein Aufstockungspotenzial aufweisen.
+Weiter bezieht sich die Regelung auf bestehende Gebäude mit einer Bautiefe von maximal 10
+Metern. Hintergrund ist, dass die Erhöhung der garantierten Bautiefe auf 12 Meter bei einem 10
+Meter tiefen Gebäude zu rund 20 % zusätzlicher Wohnfläche führt. Bei einem bereits 11 Meter
+tiefen Gebäude beträgt der Zuwachs demgegenüber nur rund 10 % und reicht zusammen mit einem
+zusätzlichen Geschoss nicht aus, um die 40-%-Schwelle gemäss WRFG zu erreichen.
+Voraussetzung für die Anwendung der vorgeschlagenen Regelung ist zudem, dass bei einem
+bestehenden mehrgeschossigen Gebäude im Blockrandbereich mit einer Bautiefe von maximal 10
+Metern ein Aufstockungspotenzial von nur einem Geschoss besteht. Ein Ersatzneubau soll in
+diesem Fall nur zulässig sein, wenn die Aufstockung im Bestand technisch nicht möglich oder unter
+Berücksichtigung der grauen Energie gegenüber einem Neubau nachteilig wäre.
+Die Beschränkung auf Gebäude mit einem Aufstockungspotenzial von lediglich einem Geschoss
+beruht darauf, dass die 40-%-Schwelle gemäss WRFG bei einem grösseren Aufstockungspotenzial
+bereits durch die Aufstockung allein erreicht wird. Ein zusätzliches Geschoss entspricht in der Zone
+3 rund 33 %, in der Zone 4 rund 25 % und in der Zone 5a rund 20 % zusätzlicher Wohnfläche. Nur
+bei einem Aufstockungspotenzial von einem Geschoss kann die zusätzliche Bautiefe auf 12 Meter
+somit dazu führen, dass zusammen mit der Aufstockung die 40-%-Schwelle erreicht wird. Bei einem
+Aufstockungspotenzial von mehr als einem Geschoss wird diese Schwelle bereits durch die
+Aufstockung an sich überschritten.
+Die BRK beschloss folgende Formulierung:
+«Bestehende mehrgeschossige Gebäude im Blockrandbereich mit einer Bautiefe von maximal 10
+m und einem Aufstockungspotential von einem Geschoss, dürfen nur durch einen Neubau ersetzt
+
+Seite 8/17
+
+Grosser Rat des Kantons Basel-Stadt, Bau- und Raumplanungskommission
+
+werden, wenn eine Aufstockung im Bestand technisch nicht möglich oder unter Berücksichtigung
+des Aspekts der grauen Energie gegenüber einem Neubau nachteilig ist.»
+Nachdem die Verwaltung der BRK nach der Beschlussfassung zum Geschäft empfohlen hatte, den
+Passus nochmals anzupassen, beschloss die Kommission rückkommen und es kam zu einer
+erneuten inhaltlichen Diskussion über den Ratschlag. Die Verwaltung schlug entgegen dem
+ursprünglichen Formulierungsvorschlag vor, die Kriterien gemäss § 7 Abs. 3 lit. a WRFG
+vollumfänglich zu übernehmen. Damit sollen Rechtsunsicherheiten vermieden werden, da sich
+auch den Materialien zum WRFG nicht abschliessend entnehmen lässt, wie die entsprechenden
+Voraussetzungen auszulegen sind. Die Folgen des Passus auf die Praxis sind daher nur schwer
+abzuschätzen. Mit der vollständigen Übernahme der bestehenden Formulierung würden zwar die
+bereits bestehenden Auslegungsschwierigkeiten des WRFG übernommen, gleichzeitig aber keine
+neuen unklaren Begriffe oder Voraussetzungen geschaffen. Sollte die Auslegung der Bestimmung
+des WRFG dereinst gerichtlich geklärt werden, könnte diese Rechtsprechung zudem unmittelbar
+für die gleichlautende Regelung herangezogen werden.
+Der Kommission ist es letztlich ein Anliegen, am eingeschlagenen Weg und am gefundenen
+Kompromiss festzuhalten. Die BRK folgte daher den Ausführungen der Verwaltung und einigte sich
+schliesslich auf die nachfolgend abgebildete Variante. Die aus dem WRFG übernommene
+Formulierung «vollumfänglich» soll dabei ausdrücklich nicht als inhaltliche Verschärfung
+verstanden werden. Gleichzeitig hält die Kommission fest, dass sie die sehr späte Änderung des
+Formulierungsvorschlags kritisch beurteilt, nachdem über mehrere Monate an einer gemeinsamen
+Formulierung gearbeitet worden war.
+Die BRK stimmte einstimmig mit 11 Stimmen folgendem Formulierungsvorschlag zu
+§ 15 Abs. 3 BPG zu:
+§ 15 Bau- und Planungsgesetz
+3 Bestehende mehrgeschossige Gebäude im Blockrandbereich mit einer Bautiefe von maximal 10 m und
+
+einem Aufstockungspotential von einem Geschoss, dürfen nur durch einen Neubau ersetzt werden, sofern
+eine Aufstockung im Bestand technisch nicht möglich oder nach ökologischen Kriterien auch unter
+Berücksichtigung der grauen Energie nicht sinnvoll erscheint und der Ersatzneubau ökologischen Kriterien
+vollumfänglich entspricht.
+
+c) Schutz der noch bestehenden Bauwiche
+Der Ratschlag sieht vor, bestehende Bauwiche in Ecklagen künftig zu schützen. Damit soll
+verhindert werden, dass bislang offene Ecklagen geschlossen und dadurch städtebaulich attraktive
+Grundrisse beeinträchtigt werden. Gleichzeitig können Bauwiche zur klimaangepassten
+Stadtentwicklung beitragen.
+Eine generelle Wiedereinführung von Bauwichen wurde vom Regierungsrat aufgrund möglicher
+Nachteile für den Lärmschutz verworfen. Bestehende Bauwiche sollen jedoch grundsätzlich
+erhalten bleiben. Eine Schliessung soll nur ausnahmsweise möglich sein, wenn sie für einen
+wesentlichen Lärmschutz des Hofbereichs erforderlich ist. Der Schutz solle so ausgestaltet werden,
+dass die bestehenden Bauwiche nicht zu übermässig grossen Baulücken führen. Der vorgesehene
+Lichteinfallswinkel von 45° ermöglicht gemäss Ratschlag weiterhin eine angemessene bauliche
+Nutzung und die Anordnung von Fenstern an den seitlichen Fassaden.
+Im Rahmen der Beratung erkundigte sich die BRK nach dem Umfang der von der Regelung
+betroffenen Eckparzellen. Gemäss einer groben, technisch gestützten Auswertung bestehen in den
+relevanten Zonen 2, 3, 4 und 5a rund 770 Eckparzellen respektive sehr grosse Parzellen mit zwei
+
+Seite 9/17
+
+Grosser Rat des Kantons Basel-Stadt, Bau- und Raumplanungskommission
+
+Strassenfronten, bei denen teilweise noch offene Blockrandseiten bestehen. Die Zahl sei allerdings
+mit gewissen Unsicherheiten behaftet, da die Auswertung technisch erfolgte und keine händische
+Einzelfallprüfung umfasste. Der Blockrand gilt als offen, wenn er nicht auf beiden Seiten der
+Ecklage durch mehrgeschossige Gebäudeteile geschlossen ist. Damit gilt ein Blockrand auch dann
+als offen, wenn in der Lücke eingeschossige Gebäudeteile stehen (z.B. Garagen).
+Die BRK hält fest, dass ein Zielkonflikt zwischen zusätzlichem Wohnraum und den Anliegen einer
+klimaangepassten Stadt besteht. Zudem weist sie darauf hin, dass die Bauwiche nicht nur durch
+Garagenboxen, sondern teilweise auch durch Gartenrestaurants genutzt werden. Eine Schliessung
+von Bauwichen könnte deshalb bestehende Nutzungen verdrängen. Angesichts der bereits hohen
+baulichen Dichte in den betroffenen Quartieren sprach sich die BRK für den Erhalt der bestehenden
+Bauwiche aus.
+Die BRK stimmt nachfolgenden Änderungen von § 28 BPG einstimmig zu.
+§ 28 Bau- und Planungsgesetz
+1
+
+Die Bauflucht von Gebäuden muss durch die an der Baulinie stehenden Teile der
+Gebäudewände dominiert werden. Vor oder hinter der Baulinie liegende Gebäudeteile
+müssen sich in die Fassaden einordnen.
+1bis
+Bestehende offene Blockrandbereiche auf Grundstücken in Ecklagen dürfen nur bebaut
+werden, wenn ein Abstand zum Gebäude in der Ecklage sichergestellt ist, der mindestens der
+zulässigen Höhe der Gebäudewände entspricht.
+2
+Wenn Emissionen nicht ausreichend begrenzt werden können, kann eine Bauweise angeordnet
+werden, die ihre Ausbreitung hindert.
+3
+Wenn nicht bis an die seitliche Grundstücksgrenze gebaut wird, muss der Abstand dazu
+mindestens 3 m betragen.
+4
+Der zur bestimmungsgemässen Nutzung nötige Lichteinfall auf bestehende Gebäude im gleichen
+Baublock muss gewahrt bleiben.
+Die BRK beantragte nach der Beschlussfassung über den Bericht einstimmig, auf das Geschäft
+zurückzukommen, um die Frage möglicher Entschädigungsansprüche im Zusammenhang mit den
+vorgesehenen Regelungen zu den Bauwichen vertieft zu klären. Im Zentrum stand dabei die Frage,
+ob die mit dem neuen § 28 Abs. 1bis BPG verbundenen Einschränkungen unter Umständen zu
+materiellen Enteignungen und damit zu Minderwertsentschädigungen führen könnten.
+In seiner Stellungnahme hielt das BVD fest, dass Entschädigungsforderungen gestützt auf
+§ 125 BPG grundsätzlich nicht ausgeschlossen seien. Der neue § 28 Abs. 1bis BPG könne dazu
+führen, dass eine heute zulässige Bebauung auf einer Eckparzelle künftig nicht mehr möglich sei.
+Ob im Einzelfall ein enteignungsrechtlich relevanter Wertverlust vorliege, lasse sich jedoch nicht
+allgemein beantworten. Das BVD wies darauf hin, dass in der Gerichtspraxis hohe Anforderungen
+an enteignungsrechtliche Ansprüche gestellt würden. Bleibe eine bestimmungsgemässe,
+wirtschaftlich sinnvolle und gute Nutzung der Parzelle erhalten, bestehe kein
+Minderwertsentschädigungsanspruch. Das Bundesgericht habe Werteinbussen bis zu einem Drittel
+kaum je als enteignungsrechtlich relevant gewertet. Dabei sei auch zu berücksichtigen, dass die
+Regelung lediglich das Schliessen bestehender Bauwiche untersage und somit grundsätzlich keine
+Mindernutzung gegenüber dem bisherigen Zustand bewirke. Zudem könnten Bauwiche auch
+Vorteile bei der Gestaltung der Wohnungsgrundrisse bieten.
+Das BVD schätze deshalb die Wahrscheinlichkeit als eher gering ein, dass
+Entschädigungsforderungen aufgrund der mit der BPG-Revision verbundenen Einschränkungen
+die Voraussetzungen einer materiellen Enteignung erfüllten und erfolgreich durchgesetzt werden
+könnten. Gemäss den Ausführungen des BVD müssten Entschädigungsforderungen innerhalb
+eines Jahres nach der Beschränkung angemeldet werden.
+Seite 10/17
+
+Grosser Rat des Kantons Basel-Stadt, Bau- und Raumplanungskommission
+
+4.3.2
+
+Präzisierung der zulässigen Dachgeschosse
+
+a) Zweites Dachgeschoss in den Zonen 5 und 6
+Die mit der Revision der Dachbauvorschriften im Jahr 2017 angestrebte Vereinfachung und
+Liberalisierung hat sich in den Zonen 5 und 6 gemäss Ratschlag als nicht hinreichend wirksam
+erwiesen. Aufgrund der geltenden Berechnungsvorschriften können zwar zwei Dachgeschosse
+erstellt werden, deren anrechenbare Fläche sei jedoch insgesamt auf die Fläche eines
+Dachgeschosses begrenzt. Damit kommt die beabsichtigte zusätzliche Nutzungsmöglichkeit in
+diesen Zonen faktisch nicht zum Tragen.
+Mit der vorgesehenen Anpassung soll diese Ungleichbehandlung beseitigt und die mit der
+Liberalisierung bezweckte Möglichkeit eines zusätzlichen, nicht an die zulässige
+Bruttogeschossfläche anzurechnenden Dachgeschosses auch in den Zonen 5 und 6 geschaffen
+werden. Die Kommission erachtet die vorgeschlagene Anpassung als sachgerecht und erklärt sich
+mit dem skizzierten Vorgehen einverstanden.
+Die BRK stimmt nachfolgenden Änderungen von § 36 BPG einstimmig zu.
+§ 36 Bau- und Planungsgesetz
+1
+
+In den Zonen 6 und 5 gelten die Vorschriften für die Zonen 5a, 4, 3 und 2 mit folgenden
+Abweichungen:
+c) Die zulässige Geschossfläche über dem obersten Vollgeschoss entspricht der für die
+Nutzungsberechnung massgebenden Dachgeschossfläche.
+
+f) Die Gebäudehöhe ist auf 2528 m in der Zone 6 und auf 2426 m in der Zone 5 begrenzt.
+g) In der Zoneden Zonen 5 und 6 darf die Höhe von Gebäudeteilen auf der Strassenseite
+höchstens 4 m grösser sein als ihr Abstand zur gegenüberliegenden Baulinie. In der Zone 6 gilt
+diese Beschränkung, wenn Befinden sich die GebäudehöhenGebäude auf der
+gegenüberliegenden Strassenseite ebenfalls durchin den Baulinienabstand beschränkt werden
+Zonen 5 oder 6, gilt diese Beschränkung nicht.
+b) Dachgeschosse in den Zonen 2 und 2a
+Die Kommission unterstützt auch die vorgesehene Anpassung der Dachbauvorschriften in den
+Zonen 2 und 2a. Die Erfahrungen seit der Revision haben insbesondere in Riehen gezeigt, dass
+die für Blockrandbebauungen konzipierte Liberalisierung auf grossen Parzellen und in Hanglagen
+zu architektonisch und ortsbaulich unerwünschten Auswirkungen führen kann. Insbesondere kann
+gemäss den Ausführungen der Vertreter der Verwaltung das zusätzliche Dachgeschoss im
+Verhältnis zu den zwei Vollgeschossen zu einer übermässigen Dominanz des Daches und damit
+zu einer Beeinträchtigung des für Riehen und Bettingen charakteristischen Ortsbildes führen.
+Gleichzeitig resultiert aufgrund der fehlenden Anrechnung des zweiten Dachgeschosses an die
+Bruttogeschossfläche eine erhebliche zusätzliche Nutzungsmöglichkeit.
+Die Kommission erachtet es daher als sinnvoll, die Zulässigkeit eines zweiten Dachgeschosses in
+den Zonen 2 und 2a aufzuheben. Die bestehende Möglichkeit eines zweiten Dachgeschosses unter
+einem bereits vor der Gesetzesänderung erstellten Giebeldach bleibt davon unberührt. Die
+Kommission erklärt sich mit dem vorgesehenen Vorgehen einverstanden, mit welchem
+insbesondere der Erhalt des ortstypischen Erscheinungsbildes von Riehen und Bettingen
+sichergestellt werden soll.
+
+Seite 11/17
+
+Grosser Rat des Kantons Basel-Stadt, Bau- und Raumplanungskommission
+
+Die BRK stimmt nachfolgenden Änderungen von § 11 BPG einstimmig zu.
+§ 11 Bau- und Planungsgesetz
+5
+
+In den Zonen 2 und 2a ist ein zweites Dachgeschoss nur unter einem bestehenden Giebeldach
+zulässig.
+c) Dachgeschosse ausserhalb des Blockrandbereichs in den Zonen 4 und 5a
+Mit der bisherigen Regelung können gemäss Ratschlag insbesondere in den dichten Zonen 4 und
+5a aufgrund der alleinigen Begrenzung durch die Dachprofillinie sehr hohe Satteldächer entstehen.
+Dies führt zu einer aus städtebaulicher Sicht unerwünschten Ungleichbehandlung gegenüber der
+Blockrandbebauung und kann die Qualität der Innenhöfe zusätzlich beeinträchtigen.
+Vor diesem Hintergrund begrüsst die Kommission den vorgesehenen Verzicht auf Dachgeschosse
+bei Hofbebauungen in den dichten Zonen 4 und 5a. Damit wird die Bedeutung der Innenhöfe als
+Frei- und Grünräume gestärkt und gleichzeitig die angestrebte städtebauliche Priorisierung der
+Blockrandbebauung unterstützt.
+§ 29 Bau- und Planungsgesetz
+1
+
+Ausserhalb des Blockrandbereichs gelten die Vorschriften für Randbebauungen mit folgenden
+Abweichungen:
+b) Sämtliche Gebäudeteile müssen einen Grenzabstand einhalten, der mindestens ihrer halben
+Höhe entspricht und nicht kleiner als 6 m sein darf. Zum Blockrandbereich müssen diese zudem
+einen Gebäudeabstand einhalten, der der zulässigen Wandhöhe im jeweiligen Blockrandbereich
+entspricht. Die Höhen werden von der für die Wandhöhe massgebenden Linie aus bestimmt. An
+Wegen ohne Baugrenzen sind die Abstände zur Wegmitte einzuhalten.
+d) Dachgeschosse müssen auf mindestens zwei parallelen Seiten der Gebäude oder
+Gebäudeteile und auf allen Seiten, deren Länge die zulässige Gebäudetiefe im Blockrandbereich
+übersteigt, zurückgesetzt oder mit einem Schrägdach überdeckt werden. Die zulässige
+Grundfläche zurückgesetzter Geschosse wird durch einen Abstand von 1,5 m zu den längeren
+Seiten bestimmt. In den Zonen 4 und 5a sind Dachgeschosse ausserhalb des Blockrandbereichs
+nur zulässig, sofern der Blockrandbereich desselben Baublocks nicht überwiegend bebaut ist.
+e) Unterirdische Bauten und Anlagen sind auf der ganzen Fläche zulässig.
+2
+
+Die Vorschriften über Gebäude- und Grenzabstände gelten nicht,
+(…)
+4
+Vereinbarungen über die Herabsetzung von Gebäude- und Grenzabständen sind als
+Dienstbarkeiten im Grundbuch einzutragen.
+Die BRK stimmt nachfolgenden Änderungen von § 29 BPG einstimmig zu.
+4.3.3
+
+Weitere Anpassungen des Bau- und Planungsgesetzes
+
+a) Lockerung des minimalen Baulinienabstands von zwölf Metern
+Die geltende Vorgabe der Mindestabstände zwischen Baulinien von zwölf Metern führt gemäss
+Ratschlag insbesondere in der Altstadt mit ihren engen Strassen und kleinräumigen Strukturen
+wiederholt zu unbefriedigenden Situationen. So konnten bspw. entlang des Theatergässleins keine
+neuen Baulinien gelegt werden, da der Abstand zu den gegenüberliegenden Liegenschaften nur
+knapp 3,5 Meter beträgt. Gemäss Verwaltung hat sich ein minimaler Abstand von zwölf Metern in
+den meisten Fällen als geeignete Grösse erwiesen. Für gut begründete Spezialfälle soll aber von
+der Regel abgewichen werden können. Die BRK heisst die Änderung gut.
+Seite 12/17
+
+Grosser Rat des Kantons Basel-Stadt, Bau- und Raumplanungskommission
+
+Die BRK stimmt nachfolgenden Änderungen von § 98 BPG einstimmig zu.
+§ 98 Bau- und Planungsgesetz
+2
+
+Der Baulinienabstand muss beträgt in der Regel mindestens 12 m betragen. Ist die Strasse nur
+einseitig bebaubar, beträgt der Mindestabstand zur gegenüberliegenden Strassenlinie in der
+Regel 7 m. In begründeten Fällen kann von diesen Mindestvorgaben abgewichen werden.
+
+b) Flexibilisierung der Gestaltung von Erkern
+Die BRK nimmt die geplante Anpassung der Erkervorschriften zur Kenntnis. Die Änderung soll den
+gestalterischen Spielraum bei Erkern und Risaliten erweitern, ohne die heute zulässige maximale
+Fläche zu erhöhen. Dadurch sollen insbesondere bei bestehenden Gründerzeitbauten zeitgemässe
+und gestalterisch bessere Lösungen ermöglicht werden.
+Die BRK stimmt nachfolgenden Änderungen von § 17 BPG einstimmig zu.
+§ 17 Bau- und Planungsgesetz
+2 Erker, Risalite und Balkone dürfen sich nicht über mehr als die Hälfte, Erker alleine sich nicht über mehr
+
+als einen Drittel der Fassadenbreite erstrecken.
+3 Die Grundfläche von Erkern darf das Mass von einem Zehntel des Baulinienabstands, höchstens aber 1,5
+
+m mal einen Drittel der Fassadenlänge, nicht überschreiten.
+
+4.4
+
+Anzug Stefan Wittlin und Konsorten
+
+Der Ratschlag 23.0449.01 enthält zugleich den Bericht zum Anzug Stefan Wittlin und Konsorten
+betreffend «Schaffung von Anreizen für die bauliche Verdichtung im Bestand»2. Die Anliegen des
+Anzugs, insbesondere die Förderung von Umbauten, Anbauten und Aufstockungen im Bestand,
+werden gemäss Regierungsrat mit den vorgeschlagenen Änderungen des BPG teilweise
+aufgenommen. So könnten insbesondere die Lockerung des Lichteinfallswinkels und die
+garantierte Blockrandtiefe von zwölf Metern sowohl Umbauten und Aufstockungen als auch
+Neubauten erleichtern.
+Der Regierungsrat kommt daher zum Schluss, dass aufgrund der vorliegenden Revision sowie der
+zwischenzeitlich verschärften Anforderungen an Ersatzneubauten keine zusätzlichen Anreize im
+Sinne des Anzugs erforderlich seien. Weitergehende Massnahmen könnten im Rahmen künftiger
+Revisionen geprüft werden. Entsprechend beantragt der Regierungsrat, den Anzug abzuschreiben.
+Teile der BRK sehen in Bezug auf Bauen im Bestand weiterhin grossen Handlungsbedarf, sind
+aber der Meinung, dass dieses Anliegen unabhängig vom vorliegenden Geschäft weiter
+vorangetrieben werden soll.
+Die BRK schliesst sich diesem Antrag an und beantragt dem Grossen Rat, den Anzug Stefan
+Wittlin und Konsorten abzuschreiben.
+
+2
+
+https://grosserrat.bs.ch/ratsbetrieb/geschaefte/200110890
+
+Seite 13/17
+
+Grosser Rat des Kantons Basel-Stadt, Bau- und Raumplanungskommission
+
+5 Antrag der BRK
+Die BRK beantragt dem Grossen Rat einstimmig mit 12 Stimmen, den nachfolgenden
+Grossratsbeschluss anzunehmen.
+Die Kommission hat den Bericht am 27. November 2026 im Rahmen eines Zirkularbeschlusses
+einstimmig mit 13 Stimmen verabschiedet und Salome Bessenich als Sprecherin bestimmt.
+Im Namen der Bau- und Raumplanungskommission
+Michael Hug, Präsident
+Beilagen:
+- Entwurf Grossratsbeschluss
+- Synopse
+
+Seite 14/17
+
+Grosser Rat des Kantons Basel-Stadt, Bau- und Raumplanungskommission
+
+Bau- und Planungsgesetz
+(BPG)
+Änderung vom [Datum]
+Der Grosse Rat des Kantons Basel-Stadt,
+nach Einsichtnahme in den Ratschlag des Regierungsrats Nr. 23.0449.01 vom 7. Juni 2023 sowie in den
+Bericht der Bau- und Planungskommission Nr. 23.0449.02 vom 27. November 2026,
+beschliesst:
+I.
+Bau- und Planungsgesetz (BPG) vom 17. November 1999 3) (Stand 23. Dezember 2019) wird wie folgt
+geändert:
+§ 11 Abs. 5 (neu)
+5
+In den Zonen 2 und 2a ist ein zweites Dachgeschoss nur unter einem bestehenden Giebeldach zulässig.
+§ 15 Abs. 2 (aufgehoben), Abs. 3 (neu)
+2
+Aufgehoben.
+3
+Bestehende mehrgeschossige Gebäude im Blockrandbereich mit einer Bautiefe von maximal 10 m und
+einem Aufstockungspotential von einem Geschoss, dürfen nur durch einen Neubau ersetzt werden, sofern
+eine Aufstockung im Bestand technisch nicht möglich oder nach ökologischen Kriterien auch unter
+Berücksichtigung der grauen Energie nicht sinnvoll erscheint und der Ersatzneubau ökologischen Kriterien
+vollumfänglich entspricht.
+§ 16 Abs. 1 (aufgehoben), Abs. 2 (aufgehoben), Abs. 3 (geändert), Abs. 4 (geändert)
+1
+Aufgehoben.
+2
+Aufgehoben.
+3
+Wenn nichts anderes vereinbart ist, dürfen Gebäudewände auf der Hofseite mit einem Gebäudeabstand von
+weniger als 3,5 m keine Fenster haben.
+4
+Vereinbarungen über die Herabsetzung von Gebäudeabständen und über Fensterrechte sind als
+Dienstbarkeiten im Grundbuch einzutragen.
+§ 17 Abs. 2 (geändert), Abs. 3 (neu)
+2
+Erker, Risalite und Balkone dürfen sich nicht über mehr als die Hälfte der Fassadenbreite erstrecken.
+3
+Die Grundfläche von Erkern darf das Mass von einem Zehntel des Baulinienabstands, höchstens aber 1,5 m
+mal einen Drittel der Fassadenlänge, nicht überschreiten.
+§ 23 Abs. 2 (geändert)
+2
+Die Höhe von Gebäudeteilen auf der Strassenseite darf höchstens 3 m grösser sein als ihr Abstand zur
+gegenüberliegenden Baulinie.
+§ 28 Abs. 1bis (neu)
+1bis
+Bestehende offene Blockrandbereiche auf Grundstücken in Ecklagen dürfen nur bebaut werden, wenn ein
+Abstand zum Gebäude in der Ecklage sichergestellt ist, der mindestens der zulässigen Höhe der
+Gebäudewände entspricht.
+3)
+
+SG 730.100
+
+Seite 15/17
+
+Grosser Rat des Kantons Basel-Stadt, Bau- und Raumplanungskommission
+
+§ 29 Abs. 1, Abs. 2 (geändert), Abs. 4 (geändert)
+1
+Ausserhalb des Blockrandbereichs gelten die Vorschriften für Randbebauungen mit folgenden
+Abweichungen:
+b)
+(geändert) Sämtliche Gebäudeteile müssen einen Grenzabstand einhalten, der mindestens ihrer
+halben Höhe entspricht und nicht kleiner als 6 m sein darf. Zum Blockrandbereich müssen diese
+zudem einen Gebäudeabstand einhalten, der der zulässigen Wandhöhe im jeweiligen
+Blockrandbereich entspricht. Die Höhen werden von der für die Wandhöhe massgebenden Linie
+aus bestimmt. An Wegen ohne Baugrenzen sind die Abstände zur Wegmitte einzuhalten.
+d)
+(geändert) Dachgeschosse müssen auf mindestens zwei parallelen Seiten der Gebäude oder
+Gebäudeteile und auf allen Seiten, deren Länge die zulässige Gebäudetiefe im Blockrandbereich
+übersteigt, zurückgesetzt oder mit einem Schrägdach überdeckt werden. Die zulässige Grundfläche
+zurückgesetzter Geschosse wird durch einen Abstand von 1,5 m zu den längeren Seiten bestimmt.
+In den Zonen 4 und 5a sind Dachgeschosse ausserhalb des Blockrandbereichs nur zulässig, sofern
+der Blockrandbereich desselben Baublocks nicht überwiegend bebaut ist.
+2
+Die Vorschriften über Gebäude- und Grenzabstände gelten nicht,
+Aufzählung unverändert.
+4
+Vereinbarungen über die Herabsetzung von Gebäude- und Grenzabständen sind als Dienstbarkeiten im
+Grundbuch einzutragen.
+§ 36 Abs. 1
+1
+In den Zonen 6 und 5 gelten die Vorschriften für die Zonen 5a, 4, 3 und 2 mit folgenden Abweichungen:
+c)
+Aufgehoben.
+f)
+(geändert) Die Gebäudehöhe ist auf 28 m in der Zone 6 und auf 26 m in der Zone 5 begrenzt.
+g)
+(geändert) In den Zonen 5 und 6 darf die Höhe von Gebäudeteilen auf der Strassenseite höchstens
+4 m grösser sein als ihr Abstand zur gegenüberliegenden Baulinie. Befinden sich die Gebäude auf
+der gegenüberliegenden Strassenseite ebenfalls in den Zonen 5 oder 6, gilt diese Beschränkung
+nicht.
+§ 98 Abs. 2 (geändert)
+2
+Der Baulinienabstand beträgt in der Regel mindestens 12 m. Ist die Strasse nur einseitig bebaubar, beträgt
+der Mindestabstand zur gegenüberliegenden Strassenlinie in der Regel 7 m. In begründeten Fällen kann von
+diesen Mindestvorgaben abgewichen werden.
+II. Änderung anderer Erlasse
+Keine Änderung anderer Erlasse.
+III. Aufhebung anderer Erlasse
+Keine Aufhebung anderer Erlasse.
+IV. Schlussbestimmung
+Diese Änderung ist zu publizieren; sie unterliegt dem Referendum und der Regierungsrat bestimmt den
+Zeitpunkt des Inkrafttretens.
+
+Seite 16/17
+
+Grosser Rat des Kantons Basel-Stadt, Bau- und Raumplanungskommission
+
+[Behörde]
+[Funktion 1]
+[NAME 1]
+[Funktion 2]
+[NAME 2]
+
+Seite 17/17
+
+Synopse
+Änderung BPG Blockrandvorschriften
+Von diesem Geschäft tangierte Erlasse (SG Nummern)
+Neu:
+–
+Geändert:
+730.100
+Aufgehoben: –
+
+Geltendes Recht
+
+Version BRK an GR
+Bau- und Planungsgesetz (BPG)
+Der Grosse Rat des Kantons Basel-Stadt,
+nach Einsichtnahme in den Ratschlag des Regierungsrats Nr. 23.0449.01 vom
+7. Juni 2023 sowie in den Bericht der Bau- und Planungskommission Nr.
+23.0449.02 vom 27. November 2026,
+beschliesst:
+
+I.
+Bau- und Planungsgesetz (BPG) vom 17. November 1999 (Stand 23. Dezember 2019) wird wie folgt geändert:
+§ 11
+1 Dachgeschosse werden nicht an die zulässige Geschosszahl angerechnet,
+
+wenn sie mindestens auf der Strassen- und auf der Hofseite hinter das oberste
+Vollgeschoss zurückgesetzt (Attikageschosse) oder mit höchstens 1,4 m hohen
+Kniestöcken angelegt werden.
+2 Das erste Attikageschoss muss zu den Wänden auf der Strassen- und auf der
+
+Hofseite des obersten Vollgeschosses einen Abstand von je 1,5 m einhalten.
+Dieser Abstand kann stellenweise bis auf 0,8 m verringert werden, wenn dabei
+die gesamte Grundfläche des Dachgeschosses nicht vergrössert wird.
+
+-2-
+
+Geltendes Recht
+
+Version BRK an GR
+
+2bis Treppenhaus und Liftschacht sind davon ausgenommen, sofern sie das erste
+
+Dachgeschoss nicht überragen und sich nicht über mehr als ein Drittel der Fassadenbreite erstrecken.
+3 Die Kniestockhöhe entspricht dem Abstand zwischen dem rohen Fussboden
+
+und der Oberkante der Dachbalken auf der Aussenseite.
+4 Zwei Dachgeschosse sind nur zulässig, wenn sie innerhalb der Dachprofillinie
+
+liegen, die über dem obersten Vollgeschoss ansetzt.
+5 In den Zonen 2 und 2a ist ein zweites Dachgeschoss nur unter einem beste-
+
+henden Giebeldach zulässig.
+§ 15
+1 Die Gebäudetiefe muss herabgesetzt werden, soweit es zur Einhaltung einer
+
+Freifläche von 50% der hinter der Baulinie liegenden Grundstücksfläche nötig ist,
+höchstens aber auf 12 m. Unterirdische und auf Freiflächen zulässige Bauten (§
+52) werden nicht berücksichtigt.
+2 Die Gebäudetiefe muss weiter herabgesetzt werden, soweit es zur Einhaltung
+
+2 Aufgehoben.
+
+eines Abstandes zur hinteren Grundstücksgrenze nötig ist, der der Hälfte der zulässigen Höhe der Gebäudewände entspricht, mindestens aber 6 m beträgt.
+3 Bestehende mehrgeschossige Gebäude im Blockrandbereich mit einer Bautiefe
+
+von maximal 10 m und einem Aufstockungspotential von einem Geschoss, dürfen nur durch einen Neubau ersetzt werden, sofern eine Aufstockung im Bestand
+technisch nicht möglich oder nach ökologischen Kriterien auch unter Berücksichtigung der grauen Energie nicht sinnvoll erscheint und der Ersatzneubau ökologischen Kriterien vollumfänglich entspricht.
+§ 16
+1 Soweit es für Gebäudetiefen von 10 m nötig ist, darf der Grenzabstand herab-
+
+gesetzt werden,
+
+1 Aufgehoben.
+
+-3-
+
+Geltendes Recht
+
+Version BRK an GR
+
+a) wenn die für zulässige Nutzungen nötigen Lichteinfallswinkel durch Höhenbegrenzungen eingehalten werden;
+b) wenn nicht vorgeschrieben ist und darauf verzichtet wird, unterhalb der Eckpunkte der gesetzmässigen Lichteinfallswinkel liegende Räume für Nutzungen
+zu verwenden, die Fenster auf der Hofseite voraussetzen.
+2 Nicht eingehalten werden müssen
+
+2 Aufgehoben.
+
+a) Grenzabstände, die Abstände mehrgeschossiger Gebäude von weniger als 3,5
+m zur Folge haben könnten;
+b) Abstände von weniger als 7 m zwischen Randbebauungen, die in einem Winkel von weniger als 60°/360 aufeinandertreffen.
+3 Wenn nichts anderes vereinbart ist, dürfen Gebäudewände auf der Hofseite mit
+
+3 Wenn nichts anderes vereinbart ist, dürfen Gebäudewände auf der Hofseite mit
+
+einem Grenzabstand von weniger als 3,5 m keine Fenster haben.
+
+einem Grenzabstand Gebäudeabstand von weniger als 3,5 m keine Fenster haben.
+
+4 Vereinbarungen über die Herabsetzung von Grenzabständen und über Fenster-
+
+4 Vereinbarungen über die Herabsetzung von Grenzabständen Gebäudeabstän-
+
+rechte sind als Dienstbarkeiten im Grundbuch einzutragen.
+
+den und über Fensterrechte sind als Dienstbarkeiten im Grundbuch einzutragen.
+
+§ 17
+1 Baulinien dürfen um einen Zehntel des Baulinienabstandes, höchstens aber um
+
+1,5 m durch Bauteile wie Dächer, Balkone, Freitreppen, Erker und Risalite sowie
+durch unterirdische Anbauten überschritten werden.
+2 Erker, Risalite und Balkone dürfen sich nicht über mehr als die Hälfte, Erker al-
+
+2 Erker, Risalite und Balkone dürfen sich nicht über mehr als die Hälfte, Erker al-
+
+leine sich nicht über mehr als einen Drittel der Fassadenbreite erstrecken.
+
+leine sich nicht über mehr als einen Drittel der Fassadenbreite erstrecken.
+3 Die Grundfläche von Erkern darf das Mass von einem Zehntel des Baulinienab-
+
+stands, höchstens aber 1,5 m mal einen Drittel der Fassadenlänge, nicht überschreiten.
+
+-4-
+
+Geltendes Recht
+
+Version BRK an GR
+
+§ 23
+1 Gebäudewände dürfen nicht in die für anrechenbare Fensterflächen nötigen
+
+Lichteinfallswinkel der auf anderen Grundstücken zulässigen mehrgeschossigen
+Gebäude ragen. Der Lichteinfallswinkel gilt als eingehalten, wenn die Abstände
+sämtlicher Gebäudeteile mindestens so gross sind wie ihre Höhen.
+2 Die Höhe von Gebäudeteilen auf der Strassenseite darf nicht grösser sein als
+
+2 Die Höhe von Gebäudeteilen auf der Strassenseite darf nicht höchstens 3
+
+ihr Abstand zur gegenüberliegenden Baulinie.
+
+m grösser sein als ihr Abstand zur gegenüberliegenden Baulinie.
+
+§ 28
+1 Die Bauflucht von Gebäuden muss durch die an der Baulinie stehenden Teile
+
+der Gebäudewände dominiert werden. Vor oder hinter der Baulinie liegende Gebäudeteile müssen sich in die Fassaden einordnen.
+1bis Bestehende offene Blockrandbereiche auf Grundstücken in Ecklagen dürfen
+
+nur bebaut werden, wenn ein Abstand zum Gebäude in der Ecklage sichergestellt ist, der mindestens der zulässigen Höhe der Gebäudewände entspricht.
+2 Wenn Emissionen nicht ausreichend begrenzt werden können, kann eine Bau-
+
+weise angeordnet werden, die ihre Ausbreitung hindert.
+3 Wenn nicht bis an die seitliche Grundstücksgrenze gebaut wird, muss der Ab-
+
+stand dazu mindestens 3 m betragen.
+4 Der zur bestimmungsgemässen Nutzung nötige Lichteinfall auf bestehende Ge-
+
+bäude im gleichen Baublock muss gewahrt bleiben.
+§ 29
+1 Ausserhalb des Blockrandbereichs gelten die Vorschriften für Randbebauungen
+
+mit folgenden Abweichungen:
+
+-5-
+
+Geltendes Recht
+
+Version BRK an GR
+
+a) Die Bebauung ist zulässig, soweit die hinter der Baulinie liegende Grundstücksfläche noch nicht zu 50% überbaut ist. Werden Teile der Freifläche im
+Blockrandbereich überbaut, ist die Bebauung ausserhalb des Blockrandbereichs in dem zur Einhaltung von 50% Freifläche nötigen Umfang zu beseitigen.
+b) Sämtliche Gebäudeteile müssen einen Grenzabstand einhalten, der mindestens ihrer halben Höhe entspricht und nicht kleiner als 6 m sein darf. Die Höhen
+werden von der für die Wandhöhe massgebenden Linie aus bestimmt. An Wegen ohne Baugrenzen sind die Abstände zur Wegmitte einzuhalten.
+
+b) Sämtliche Gebäudeteile müssen einen Grenzabstand einhalten, der mindestens ihrer halben Höhe entspricht und nicht kleiner als 6 m sein darf. Zum
+Blockrandbereich müssen diese zudem einen Gebäudeabstand einhalten, der
+der zulässigen Wandhöhe im jeweiligen Blockrandbereich entspricht. Die Höhen werden von der für die Wandhöhe massgebenden Linie aus bestimmt. An
+Wegen ohne Baugrenzen sind die Abstände zur Wegmitte einzuhalten.
+
+c) Zu Bauten auf dem gleichen Grundstück müssen keine Abstände eingehalten
+werden.
+d) Dachgeschosse müssen auf mindestens zwei parallelen Seiten der Gebäude
+oder Gebäudeteile und auf allen Seiten, deren Länge die zulässige Gebäudetiefe im Blockrandbereich übersteigt, zurückgesetzt oder mit einem Schrägdach
+überdeckt werden. Die zulässige Grundfläche zurückgesetzter Geschosse wird
+durch einen Abstand von 1,5 m zu den längeren Seiten bestimmt.
+
+e) Unterirdische Bauten und Anlagen sind auf der ganzen Fläche zulässig.
+f) Eingeschossige Bauten und Anbauten müssen keine Abstände einhalten, wenn
+sie insgesamt nicht mehr als 3 m und mit ihrem Boden nicht mehr als 50 cm
+aus dem natürlichen oder abgegrabenen Erdboden hervortreten. Wo mässig
+störende Betriebe zugelassen sind, ist eine Gesamthöhe von 4,5 m zulässig.
+Bei einem Grenzabstand von weniger als 3 m dürfen gegen die Nachbargrenze
+gerichtete Wände keine Öffnungen haben, wenn nichts Abweichendes vereinbart ist.
+g) Anbauten zur Erweiterung von Räumen in Erdgeschossen dürfen ihren Boden
+und ihre Decke auf der Höhe des Bodens und der Decke des zu erweiternden
+Erdgeschosses haben, wenn der Grenzabstand einer solchen Anbaute mindestens ihrer Höhe entspricht.
+
+d) Dachgeschosse müssen auf mindestens zwei parallelen Seiten der Gebäude
+oder Gebäudeteile und auf allen Seiten, deren Länge die zulässige Gebäudetiefe im Blockrandbereich übersteigt, zurückgesetzt oder mit einem Schrägdach
+überdeckt werden. Die zulässige Grundfläche zurückgesetzter Geschosse wird
+durch einen Abstand von 1,5 m zu den längeren Seiten bestimmt. In den Zonen
+4 und 5a sind Dachgeschosse ausserhalb des Blockrandbereichs nur zulässig,
+sofern der Blockrandbereich desselben Baublocks nicht überwiegend bebaut
+ist.
+
+-6-
+
+Geltendes Recht
+
+Version BRK an GR
+
+h) Der Grenzabstand von Geländern und anderer Vorrichtungen zur Abgrenzung
+von Terrassen auf eingeschossigen Bauten muss mindestens ihrer Höhe entsprechen.
+2 Die Vorschriften über Grenzabstände gelten nicht,
+
+2 Die Vorschriften über Gebäude- und Grenzabstände gelten nicht,
+
+a) wenn gemeinsam Baubewilligungen für Gebäude beantragt werden, die auf
+der Grenze zusammengebaut sind;
+b) wenn an ein bestehendes Gebäude angebaut werden kann;
+c) wenn ein Grenzbaurecht besteht und keine Rechte Dritter berührt werden.
+3 Abstände zu Grenzen ausserhalb des Blockrandbereichs dürfen bis auf 6 m
+
+herabgesetzt werden,
+a) wenn die für zulässige Nutzungen nötigen Lichteinfallswinkel durch Dienstbarkeiten oder öffentlich-rechtliche Eigentumsbeschränkungen gesichert sind oder
+b) wenn nicht vorgeschrieben ist und darauf verzichtet wird, unterhalb der Eckpunkte der gesetzmässigen Lichteinfallswinkel liegende Räume für Nutzungen
+zu verwenden, die zur Grenze gerichtete Fenster voraussetzen.
+4 Vereinbarungen über die Herabsetzung von Grenzabständen sind als Dienst-
+
+4 Vereinbarungen über die Herabsetzung von Gebäude- und Grenzabständen
+
+barkeiten im Grundbuch einzutragen.
+
+sind als Dienstbarkeiten im Grundbuch einzutragen.
+
+§ 36
+1 In den Zonen 6 und 5 gelten die Vorschriften für die Zonen 5a, 4, 3 und 2 mit
+
+folgenden Abweichungen:
+a) Die zulässige Bruttogeschossfläche entspricht der zulässigen Grundfläche der
+Vollgeschosse und eines 1,5 m hinter die Baulinie zurückgesetzten Dachgeschosses.
+b) Wenn Nutzungspläne oder besondere Vorschriften nichts Abweichendes bestimmen, ist die ganze Grundstücksfläche überbaubar.
+
+-7-
+
+Geltendes Recht
+
+Version BRK an GR
+
+c) Die zulässige Geschossfläche über dem obersten Vollgeschoss entspricht der
+für die Nutzungsberechnung massgebenden Dachgeschossfläche.
+
+c) Aufgehoben.
+
+d) Gebäude, die nicht an die Grundstücksgrenze gebaut werden, müssen einen
+Mindestabstand von 3 m dazu einhalten. Ausgenommen sind eingeschossige
+Bauten und Anbauten, die den Vorschriften über das Bauen ausserhalb des
+Blockrandbereichs in den Zonen 5a, 4, 3 und 2 entsprechen.
+e) Die Höhe der Gebäudewände darf 20 m in der Zone 6 und 18 m in der Zone 5
+nicht übersteigen.
+f) Die Gebäudehöhe ist auf 25 m in der Zone 6 und auf 24 m in der Zone 5 begrenzt.
+
+f) Die Gebäudehöhe ist auf 2528 m in der Zone 6 und auf 2426 m in der Zone 5
+begrenzt.
+
+g) In der Zone 5 darf die Höhe von Gebäudeteilen auf der Strassenseite höchstens 4 m grösser sein als ihr Abstand zur gegenüberliegenden Baulinie. In der
+Zone 6 gilt diese Beschränkung, wenn die Gebäudehöhen auf der gegenüberliegenden Strassenseite ebenfalls durch den Baulinienabstand beschränkt werden.
+
+g) In der Zoneden Zonen 5 und 6 darf die Höhe von Gebäudeteilen auf der Strassenseite höchstens 4 m grösser sein als ihr Abstand zur gegenüberliegenden
+Baulinie. In der Zone 6 gilt diese Beschränkung, wenn Befinden sich die GebäudehöhenGebäude auf der gegenüberliegenden Strassenseite ebenfalls
+durchin den Baulinienabstand beschränkt werdenZonen 5 oder 6, gilt diese Beschränkung nicht.
+
+§ 98
+1 Der Erschliessungsplan muss auf den zu erwartenden Gebrauch der Strasse
+
+oder des Weges abgestimmt sein.
+2 Der Baulinienabstand muss mindestens 12 m betragen. Ist die Strasse nur ein-
+
+seitig bebaubar, beträgt der Mindestabstand zur gegenüberliegenden Strassenlinie 7 m.
+
+2 Der Baulinienabstand muss
+
+beträgt in der Regel mindestens 12 m betragen. Ist
+die Strasse nur einseitig bebaubar, beträgt der Mindestabstand zur gegenüberliegenden Strassenlinie in der Regel 7 m. In begründeten Fällen kann von diesen
+Mindestvorgaben abgewichen werden.
+
+3 Wenn keine überwiegenden Interessen entgegenstehen, müssen Strassen und
+
+Wege mit Fussgängerverkehr behindertengerecht projektiert werden.
+
+II.
+Keine Änderung anderer Erlasse.
+
+-8-
+
+Geltendes Recht
+
+Version BRK an GR
+III.
+Keine Aufhebung anderer Erlasse.
+
+IV.
+Diese Änderung ist zu publizieren; sie unterliegt dem Referendum und der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+[Behörde]
+
+
