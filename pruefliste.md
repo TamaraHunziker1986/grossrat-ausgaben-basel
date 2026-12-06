@@ -2641,13 +2641,13 @@ Quelle: https://grosserrat.bs.ch/dokumente/100412/000000412488.pdf
 Quelle: https://grosserrat.bs.ch/dokumente/100410/000000410356.pdf  
 «Ersatzabgabe: 2’284 Fr. / a Förderanteil insgesamt: 26 % Förderanteil insgesamt: Tabelle 4: Solarpflicht, Ersatzabgabe und Förderbeiträge für ein freistehendes Einfamilienhaus in Riehen 72 m2 16.7 kW 16.7 kW 38’840 Fr. 5’994 Fr. 4’163 Fr. 10'157 Fr. 26 % Seite 41/79 Regierungsrat des Kantons Basel-Stadt Reihen-Mehrfamilienhaus, Klybeck Gebäude PV-Anlage zur Pflichterfüllung Realisierte PV-Anlage G»
 
-## Vorstoss 24.5395 Motion Amina Trevisan und Konsorten betreffend Förderung von Psychotherapieplätzen durch die Subventionierung der Weiter (Kostenhinweis prüfen: Fr. 24'000 pro Jahr)
-Quelle: https://grosserrat.bs.ch/?dnr=24.5395.02  
-«Der Kanton leistet zur Finanzierung der ärztlichen Weiterbildung gestützt auf die RAB GWL 2022–2025 einen Beitrag von 24'000 Franken pro Jahr und Assistenzärztin/-arzt (Vollzeitäquivalent) an Universitätsspitäler und von 15'000 Franken pro Jahr und Assistenzärztin/-arzt (Vollzeitäquivalent) an nicht-universitäre Spitäler.»
-
 ## Vorstoss 24.5303 Motion Beat Braun und Konsorten betreffend Erhöhung der ambulanten psychotherapeutischen Versorgungsplätze (Kostenhinweis prüfen: Fr. 287'000'000 pro Jahr)
 Quelle: https://grosserrat.bs.ch/?dnr=24.5303.03  
 «Laut einer Untersuchung betragen die direkten Kosten (z.B. Ausgaben für Polizei und Justiz) und indirekten Kosten (wie gesundheitliche Folgen, Rentenzahlungen aufgrund dauerhafter Erwerbsunfähigkeit oder Produktivitätsverluste für die Wirtschaft) im Zusammenhang mit Gewalt in Paarbeziehungen je nach Berechnungsgrundlage (Prävalenzraten) schweizweit jährlich etwa 164 bis 287 Millionen Franken.»
+
+## Vorstoss 24.5395 Motion Amina Trevisan und Konsorten betreffend Förderung von Psychotherapieplätzen durch die Subventionierung der Weiter (Kostenhinweis prüfen: Fr. 24'000 pro Jahr)
+Quelle: https://grosserrat.bs.ch/?dnr=24.5395.02  
+«Der Kanton leistet zur Finanzierung der ärztlichen Weiterbildung gestützt auf die RAB GWL 2022–2025 einen Beitrag von 24'000 Franken pro Jahr und Assistenzärztin/-arzt (Vollzeitäquivalent) an Universitätsspitäler und von 15'000 Franken pro Jahr und Assistenzärztin/-arzt (Vollzeitäquivalent) an nicht-universitäre Spitäler.»
 
 ## Vorstoss 24.5350 Anzug Catherine Alioth und Konsorten betreffend Einrichtung einer öffentlichen Bibliothek für die Quartiere Kleinhüninge (Kostenhinweis prüfen: Fr. 180'000 pro Jahr)
 Quelle: https://grosserrat.bs.ch/?dnr=24.5350.02  
