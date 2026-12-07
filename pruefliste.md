@@ -1493,13 +1493,6 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100408/000000408891.pdf
 - wiederkehrend: Fr. 20'000  
   «Fr. 20‘000 jährlich wiederkehrende neue Ausgaben für den Unterhalt der automati-sierten Toranlage beim Friedhof am Hörnli zu Lasten der Erfolgsrechnung des Bau- und Verkehrsdepartements, Stadtgärtnerei»
 
-## 2024-12-11 24.1380 Ausgabenbewilligung Elektromobilität in der Stadtgärtnerei; Ersatz von zwei vollelektrischen Hubarbeitsbühnen; Ersatz eines vollelektrischen multifunktionalen Geräteträgers
-Beschluss: https://grosserrat.bs.ch/dokumente/100408/000000408892.pdf
-- einmalig: Fr. 605'000  
-  «Ein Betrag von Fr. 605'000, Ersatz für die Ersatzbeschaffung von zwei vollelektrischen Hubarbeitsbühnen für die Stadtgärtnerei zu Lasten der Investitionsrechnung Bau- und Verkehrsdepartement, Stadtgärtnerei, Investitionsbereich «Übrige» wird bewilligt.»
-- einmalig: Fr. 495'000  
-  «Ein Betrag von Fr. 495'000, Ersatz für die Ersatzbeschaffung von einem vollelektrischen multifunktionalen Geräteträger für die Stadtgärtnerei zu Lasten der Investitionsrechnung Bau- und Verkehrsdepartement, Stadtgärtnerei, Investitionsbereich «Übrige» wird bewilligt.»
-
 ## 2024-12-11 24.0772 Neubau Kunstrasen und Erneuerung der Beleuchtung auf der Sportanlage Rankhof - Erhöhung der Ausgabenbewilligung aufgrund neuer Gegebenheiten
 Beschluss: https://grosserrat.bs.ch/dokumente/100408/000000408893.pdf
 - einmalig: Fr. 265'000  
@@ -1511,6 +1504,13 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100408/000000408893.pdf
 Beschluss: https://grosserrat.bs.ch/dokumente/100408/000000408894.pdf
 - einmalig: Fr. 1'468'205  
   «Für die Fortführung der beiden aufsuchenden Angebote «Home Treatment bei High Utilizer» und «Home Treatment bei Übergangsbehandlung nach stationärer Behandlung» der Universitären Psychiatrischen Kliniken Basel werden für das Jahr 2025 Ausgaben von insgesamt Fr. 1’468’205 bewilligt.»
+
+## 2024-12-11 24.1380 Ausgabenbewilligung Elektromobilität in der Stadtgärtnerei; Ersatz von zwei vollelektrischen Hubarbeitsbühnen; Ersatz eines vollelektrischen multifunktionalen Geräteträgers
+Beschluss: https://grosserrat.bs.ch/dokumente/100408/000000408892.pdf
+- einmalig: Fr. 605'000  
+  «Ein Betrag von Fr. 605'000, Ersatz für die Ersatzbeschaffung von zwei vollelektrischen Hubarbeitsbühnen für die Stadtgärtnerei zu Lasten der Investitionsrechnung Bau- und Verkehrsdepartement, Stadtgärtnerei, Investitionsbereich «Übrige» wird bewilligt.»
+- einmalig: Fr. 495'000  
+  «Ein Betrag von Fr. 495'000, Ersatz für die Ersatzbeschaffung von einem vollelektrischen multifunktionalen Geräteträger für die Stadtgärtnerei zu Lasten der Investitionsrechnung Bau- und Verkehrsdepartement, Stadtgärtnerei, Investitionsbereich «Übrige» wird bewilligt.»
 
 ## 2024-12-11 24.0710 Finanzhilfen für präventive und niederschwellige Tagesstrukturangebote der Stiftung Rheinleben für die Jahre 2025 bis 2028
 Beschluss: https://grosserrat.bs.ch/dokumente/100408/000000408887.pdf
@@ -2641,13 +2641,13 @@ Quelle: https://grosserrat.bs.ch/dokumente/100412/000000412488.pdf
 Quelle: https://grosserrat.bs.ch/dokumente/100410/000000410356.pdf  
 «Ersatzabgabe: 2’284 Fr. / a Förderanteil insgesamt: 26 % Förderanteil insgesamt: Tabelle 4: Solarpflicht, Ersatzabgabe und Förderbeiträge für ein freistehendes Einfamilienhaus in Riehen 72 m2 16.7 kW 16.7 kW 38’840 Fr. 5’994 Fr. 4’163 Fr. 10'157 Fr. 26 % Seite 41/79 Regierungsrat des Kantons Basel-Stadt Reihen-Mehrfamilienhaus, Klybeck Gebäude PV-Anlage zur Pflichterfüllung Realisierte PV-Anlage G»
 
-## Vorstoss 24.5303 Motion Beat Braun und Konsorten betreffend Erhöhung der ambulanten psychotherapeutischen Versorgungsplätze (Kostenhinweis prüfen: Fr. 287'000'000 pro Jahr)
-Quelle: https://grosserrat.bs.ch/?dnr=24.5303.03  
-«Laut einer Untersuchung betragen die direkten Kosten (z.B. Ausgaben für Polizei und Justiz) und indirekten Kosten (wie gesundheitliche Folgen, Rentenzahlungen aufgrund dauerhafter Erwerbsunfähigkeit oder Produktivitätsverluste für die Wirtschaft) im Zusammenhang mit Gewalt in Paarbeziehungen je nach Berechnungsgrundlage (Prävalenzraten) schweizweit jährlich etwa 164 bis 287 Millionen Franken.»
-
 ## Vorstoss 24.5395 Motion Amina Trevisan und Konsorten betreffend Förderung von Psychotherapieplätzen durch die Subventionierung der Weiter (Kostenhinweis prüfen: Fr. 24'000 pro Jahr)
 Quelle: https://grosserrat.bs.ch/?dnr=24.5395.02  
 «Der Kanton leistet zur Finanzierung der ärztlichen Weiterbildung gestützt auf die RAB GWL 2022–2025 einen Beitrag von 24'000 Franken pro Jahr und Assistenzärztin/-arzt (Vollzeitäquivalent) an Universitätsspitäler und von 15'000 Franken pro Jahr und Assistenzärztin/-arzt (Vollzeitäquivalent) an nicht-universitäre Spitäler.»
+
+## Vorstoss 24.5303 Motion Beat Braun und Konsorten betreffend Erhöhung der ambulanten psychotherapeutischen Versorgungsplätze (Kostenhinweis prüfen: Fr. 287'000'000 pro Jahr)
+Quelle: https://grosserrat.bs.ch/?dnr=24.5303.03  
+«Laut einer Untersuchung betragen die direkten Kosten (z.B. Ausgaben für Polizei und Justiz) und indirekten Kosten (wie gesundheitliche Folgen, Rentenzahlungen aufgrund dauerhafter Erwerbsunfähigkeit oder Produktivitätsverluste für die Wirtschaft) im Zusammenhang mit Gewalt in Paarbeziehungen je nach Berechnungsgrundlage (Prävalenzraten) schweizweit jährlich etwa 164 bis 287 Millionen Franken.»
 
 ## Vorstoss 24.5350 Anzug Catherine Alioth und Konsorten betreffend Einrichtung einer öffentlichen Bibliothek für die Quartiere Kleinhüninge (Kostenhinweis prüfen: Fr. 180'000 pro Jahr)
 Quelle: https://grosserrat.bs.ch/?dnr=24.5350.02  
