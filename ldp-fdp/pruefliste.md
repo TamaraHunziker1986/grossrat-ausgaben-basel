@@ -1,6 +1,6 @@
 # Prüfliste FDP/LDP
 
-Stand 30.11.2026
+Stand 07.12.2026
 
 ## Vermerke zu Motionen, Anzügen und Budgetpostulaten (Häufigkeit)
 
@@ -8,11 +8,11 @@ Stand 30.11.2026
 - erledigt / nicht überwiesen: 229
 - Überweisung an RR: 209
 - erledigt abgeschrieben: 190
-- stehen lassen Frist: DATUM: 157
+- stehen lassen Frist: DATUM: 161
 - Überweisung an RR zur Stellungnahme Frist: DATUM: 99
 - Überweisung an RR zur Stellungnahme innert drei Monaten: 90
 - stehen lassen: 61
-- (leer): 40
+- (leer): 50
 - Nicht überwiesen / erledigt: 38
 - Nicht überwiesen: 33
 - Überweisung an RR zur Stellungnahme innert drei Monaten Frist: DATUM: 28
@@ -108,7 +108,7 @@ Stand 30.11.2026
 - 25.5508 (LDP): Beat K. Schaller, Jenny Schweizer, Johannes Barth, Jérôme Thiriet, Joël Thüring, Luca Urgese
 - 25.5495 (FDP): Franz-Xaver Leonhardt, Lydia Isler-Christ, Catherine Alioth, Beat K. Schaller, Claudio Miozzari, Brigitta Gerber, Patrick Fischer, Jenny Schweizer, Michael Graber, Laetitia Block, Brigitte Kühne, Adrian Iselin, Daniel Seiler, Tobias Christ, Lorenz Amiet, Felix Wehrli, Joël Thüring, Béla Bartha, Michael Hug, Luca Urgese, David Jenny
 - 25.5494 (LDP): Annina von Falkenstein, Nicole Strahm-Lavanchy, Christian C. Moesch, Michela Seggiani, Catherine Alioth, Beat K. Schaller, Laetitia Block, Johannes Barth, Gabriel Nigon, Philip Karger, Mahir Kabakci, Tobias Christ, Stefan Suter, Lorenz Amiet, Joël Thüring, Michael Hug, Jo Vergeat, Tim Cuénod
-- 25.5394 (LDP): Niggi Daniel Rechsteiner, Bruno Lötscher-Steiger, Annina von Falkenstein, Christian C. Moesch, Claudia Baumgartner, Thomas Widmer-Huber, Melanie Nussbaumer, Lydia Isler-Christ, Julia Baumgartner, Christine Keller, Michela Seggiani, Catherine Alioth, Beat K. Schaller, Patrick Fischer, Nicola Goepfert, Bülent Pekerman, Michael Graber, Laurin Hoppler, Oliver Thommen, Jérôme Thiriet, Daniel Hettich, Adrian Iselin, Daniel Seiler, Philip Karger, Mahir Kabakci, Tobias Christ, Roger Stalder, Anouk Feurer, Lukas Faesch, Stefan Suter, Lorenz Amiet, Felix Wehrli, Joël Thüring, Michael Hug, Luca Urgese, David Jenny, Heidi Mück, Jo Vergeat, Tim Cuénod, Hanna Bay
+- 25.5394 (LDP): Niggi Daniel Rechsteiner, Bruno Lötscher-Steiger, Annina von Falkenstein, Christian C. Moesch, Claudia Baumgartner, Thomas Widmer-Huber, Melanie Nussbaumer, Lydia Isler-Christ, Julia Baumgartner, Christine Keller, Michela Seggiani, Catherine Alioth, Beat K. Schaller, Patrick Fischer, Nicola Goepfert, Bülent Pekerman, Michael Graber, Laurin Hoppler, Oliver Thommen, Jérôme Thiriet, Daniel Hettich, Adrian Iselin, Daniel Seiler, Philip Karger, Mahir Kabakci, Tobias Christ, Roger Stalder, Anouk Feurer, Stefan Suter, Lukas Faesch, Lorenz Amiet, Felix Wehrli, Joël Thüring, Michael Hug, Luca Urgese, David Jenny, Heidi Mück, Jo Vergeat, Tim Cuénod, Hanna Bay
 - 25.5320 (LDP): Bruno Lötscher-Steiger, Christian C. Moesch, Catherine Alioth, Oliver Bolliger
 - 25.5299 (LDP): Bruno Lötscher-Steiger, Christoph Hochuli, Catherine Alioth, Nicola Goepfert, Jenny Schweizer, Anouk Feurer, Luca Urgese
 - 25.5295 (LDP): Annina von Falkenstein, Michela Seggiani, Remo Gallacchi, Amina Trevisan, Brigitte Gysin, Anouk Feurer, Béla Bartha, David Jenny
@@ -116,7 +116,7 @@ Stand 30.11.2026
 - 25.5016 (LDP): Bruno Lötscher-Steiger, Christian C. Moesch, Patrick Fischer, Jenny Schweizer, Gabriel Nigon, Daniel Seiler, Roger Stalder, Joël Thüring
 - 24.5545 (LDP): Nicole Strahm-Lavanchy, Roger Stalder, Joël Thüring, Michael Hug
 - 24.5522 (LDP): Niggi Daniel Rechsteiner, Bruno Lötscher-Steiger, Annina von Falkenstein, Christian C. Moesch, Thomas Widmer-Huber, Christoph Hochuli, Silvia Schweizer, Bülent Pekerman, Daniel Albietz, Brigitte Kühne, Daniel Hettich, Gabriel Nigon, Mahir Kabakci, Edibe Gölgeli, Anouk Feurer, Lorenz Amiet, Felix Wehrli, Béla Bartha
-- 24.5485 (LDP): Bruno Lötscher-Steiger, Christian C. Moesch, Christoph Hochuli, Patrick Fischer, Bülent Pekerman, Gabriel Nigon, Daniel Seiler, Lukas Faesch, Stefan Suter, Joël Thüring, Luca Urgese
+- 24.5485 (LDP): Bruno Lötscher-Steiger, Christian C. Moesch, Christoph Hochuli, Patrick Fischer, Bülent Pekerman, Gabriel Nigon, Daniel Seiler, Stefan Suter, Lukas Faesch, Joël Thüring, Luca Urgese
 - 24.5466 (LDP): Franz-Xaver Leonhardt, Raffaela Hanauer, Jean-Luc Perret, Pascal Messerli, Brigitte Kühne, Daniel Hettich, Lisa Mathys
 - 24.5463 (LDP): Annina von Falkenstein, Franz-Xaver Leonhardt, Christoph Hochuli, Silvia Schweizer, Bülent Pekerman, Pascal Messerli, Gabriel Nigon, Lukas Faesch, Lea Wirz
 - 24.5350 (LDP): Jenny Schweizer, Amina Trevisan, Brigitte Gysin, Sasha Mazzotti, Béla Bartha, David Jenny, Heidi Mück
@@ -144,7 +144,7 @@ Stand 30.11.2026
 - 23.5577 (FDP): Niggi Daniel Rechsteiner, Annina von Falkenstein, Patrick Fischer, Jenny Schweizer, Balz Herter, Luca Urgese, Alex Ebi
 - 23.5576 (LDP): Niggi Daniel Rechsteiner, Pascal Messerli, Daniel Seiler
 - 23.5572 (FDP): Niggi Daniel Rechsteiner, Pascal Messerli, Michael Hug
-- 23.5571 (LDP): Niggi Daniel Rechsteiner, Thomas Widmer-Huber, Michela Seggiani, Beat K. Schaller, Laurin Hoppler, Mahir Kabakci, Anouk Feurer, Lukas Faesch, Stefan Suter, Barbara Heer, Balz Herter, David Jenny
+- 23.5571 (LDP): Niggi Daniel Rechsteiner, Thomas Widmer-Huber, Michela Seggiani, Beat K. Schaller, Laurin Hoppler, Mahir Kabakci, Anouk Feurer, Stefan Suter, Lukas Faesch, Barbara Heer, Balz Herter, David Jenny
 - 23.5539 (LDP): Jenny Schweizer, Sasha Mazzotti, Joël Thüring, Béla Bartha, David Jenny
 - 23.5532 (FDP): Christoph Hochuli, Brigitte Kühne, Jérôme Thiriet, Daniel Seiler, Joël Thüring, Lisa Mathys
 - 23.5497 (FDP): Niggi Daniel Rechsteiner, Annina von Falkenstein, Joël Thüring
