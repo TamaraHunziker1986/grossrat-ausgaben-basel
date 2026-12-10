@@ -1,0 +1,192 @@
+Regierungsrat des Kantons Basel-Stadt
+
+An den Grossen Rat
+
+24.5415.02
+
+WSU/P245415
+Basel, 9. Dezember 2026
+Regierungsratsbeschluss vom 8. Dezember 2026
+
+Anzug Daniel Sägesser und Konsorten betreffend «Fernwärme Basel2037» – Kehricht-Saisonspeicher + Wärmepumpen für die Basler Fernwärme
+Der Grosse Rat hat an seiner Sitzung vom 19. Dezember 2024 den nachstehenden Anzug Daniel Sägesser dem Regierungsrat zum Bericht überwiesen:
+«Knapp die Hälfte des Wärmeenergiebedarfs der Basler Fernwärme stellt heute die Kehrichtverbrennungsanlage (KVA) bereit. Deren Kehrichtbunker hat aktuell jedoch nur ein kleines Speichervolumen
+von gerade mal rund 3% der jährlich verwerteten Abfallmenge1. Deshalb und aufgrund des durch das
+Jahr relativ konstant anfallenden Kehrichts wird die KVA ganzjährig auf ungefähr der gleichen Leistung
+betrieben. Während der Heizperiode reicht diese Grundlast der KVA nicht aus, um den Wärmebedarf
+zu decken. In dieser Zeit wird deshalb mit weiteren Heizkraftwerken Wärmeenergie produziert. Bisher
+vor allem mit Erdgas, zunehmend jedoch mit erneuerbaren Holzbrennstoffen. Im Sommer wiederum
+übersteigt die Wärmeproduktion der KVA den Bedarf an Wärmeenergie im Fernwärmenetz. In dieser
+Zeit wird deshalb überschüssige Energie an die Umgebungsluft abgegeben. Gemäss Umweltbericht
+der KVA verpuffen so jährlich ca. 60 GWh Wärmeenergie ungenutzt2.
+Gleichzeitig besteht durch den mittlerweile rasanten Ausbau der Photovoltaik im europäischen Stromnetzverbund während den «Sonne-Monaten» zunehmend ein Überangebot an günstigem erneuerbaren Strom. Dieser Umstand sowie die von der IWB per 1. Oktober 2024 geplante Absenkung der Systemtemperatur des Fernwärmenetzes auf max. 115°C bzw. bei warmer Witterung gar bis auf 75°C3,
+machen einen massiven Ausbau der Wärmepumpen-Kapazität im Heizkraftwerkspark der Basler Fernwärme attraktiv. Die neue, tiefere Systemtemperatur des Fernwärmenetzes wäre während der meisten
+Zeit des Jahres in der technischen Reichweite moderner Wärmepumpen. In dieser Zeit könnten demnach Wärmepumpen hocheffizient, umweltfreundlich und kostengünstig den Grossteil der Wärmeenergie im Fernwärmenetz bereitstellen. In den Wintermonaten könnten diese Wärmepumpen bei günstigen Konditionen (z.B. bei zeitweise grossem Angebot an günstigem Windstrom) den ersten Teil des
+nötigen Temperaturhubs abdecken und so die Spitzenlastkraftwerke entlasten.
+Für die heutige Kehrichtverbrennungsanlage von 1999 ist in den 2030er-Jahren ohnehin altersbedingt
+ein Ersatz geplant. Dieser Umstand und die zuvor genannte Ausgangslage lassen einen Strategiewechsel bei der Wärmeproduktion der Basler Fernwärme sinnvoll erscheinen. Neu sollte die KVA nicht
+mehr als Grundlast-, sondern als Spitzenlastkraftwerk dimensioniert, gebaut und betrieben werden.
+Der Kehricht würde nicht mehr ganzjährig vorzu verwertet, sondern mittels entsprechend ausgebauter
+Speicherinfrastruktur vom Sommer in den Winter gespeichert. Neu würde neben der Kehrichtverbrennung durch entsprechenden Ausbau die Wärmeproduktion durch Wärmepumpen als zweite grosse
+Säule etabliert.
+Die Anzugsstellenden bitten den Regierungsrat, zusammen mit den IWB dieses Konzept zu prüfen
+und über die Erkenntnisse zu berichten. Der Bericht sollte insbesondere Aufschluss über folgende
+Fragen liefern:
+
+Publiziert am 11. Dezember 2026 auf: grosserrat.bs.ch
+
+Seite 1/5
+
+Regierungsrat des Kantons Basel-Stadt
+
+Welche ökologischen, ökonomischen und technischen Chancen, Risiken, Herausforderungen, Vorund Nachteile bietet das vorgeschlagene Konzept «Saisonale Kehrichtspeicherung + Konzipierung
+und Betrieb der neuen KVA als Spitzenlastkraftwerk + Wärmepumpen als zweiter grosser Pfeiler der
+Wärmeproduktion»?
+a)
+im Vergleich zur bisherigen (teilfossilen) Wärmeproduktionsstrategie.
+b)
+im Vergleich zu anderen denkbaren 100%-erneuerbaren Wärmeproduktionsstrategien (z.B. mit
+grösserem Anteil Holzbrennstoffe, Biogas etc.)
+Sollte der Regierungsrat bei der Prüfung dieser Fragen zum Schluss kommen, dass eine Umsetzung
+des vorgeschlagenen Konzeptes vorteilhaft sein sollte, ist er gebeten, mittels Ratschlag z.H. des Grossen Rates, den Bau und Betrieb der dafür notwendigen Infrastruktur vorzuschlagen und die entsprechenden finanziellen und personellen Ressourcen zu beantragen.
+1 https://www.iwb.ch/dam/jcr:142ef54f-e392-469a-82d6-f3bd521b8943/iwb_KVA_broschuere_0320.pdf Seite 8
+2 https://www.iwb.ch/dam/jcr:930f985f-44ab-442e-a88f-c85ec3163d0d/iwb-kva-umweltbericht-2023.pdf Seite 8
+3 https://www.iwb.ch/servicecenter/bau-anlagenprojekte/temperaturabsenkung
+
+Daniel Sägesser, Lisa Mathys, Raffaela Hanauer, Beat Braun, Franz-Xaver Leonhardt, Lukas Bollack,
+Brigitte Kühne, Jean-Luc Perret, Pascal Messerli, Semseddin Yilmaz, Nicole Strahm-Lavanchy, Daniel Hettich, Raphael Fuhrer»
+
+Wir berichten zu diesem Anzug wie folgt:
+
+1.
+
+Ausgangslage
+
+Kehrichtverwertungsanlagen (KVA) haben die Aufgabe, brennbare Abfälle, die nicht stofflich verwertet werden können, thermisch zu verwerten. Dabei müssen sie so betrieben werden, dass mindestens 55% des Energiegehalts ausserhalb der Anlage genutzt werden. Die KVA Basel erfüllt
+diese Vorgabe mit einem Energienutzungsgrad von rund 75% deutlich. Sie ist zudem ein wichtiger
+Bestandteil der Wärmeversorgung der Stadt Basel und deckt knapp die Hälfte des Fernwärmebedarfs. In erster Linie dient die Anlage jedoch der Erfüllung des gesetzlichen Entsorgungsauftrags:
+Sie gewährleistet die sichere, wirtschaftliche und umweltgerechte Entsorgung des Siedlungsabfalls
+aus den Kantonen Basel-Stadt und Basel-Landschaft, dem unteren Fricktal, dem Schwarzbubenland und dem Landkreis Lörrach. Mit der Anbindung der Anlage an das Fernwärmenetz der Stadt
+Basel sind die Voraussetzungen für eine optimale Nutzung der entstehenden Abwärme bereits sehr
+gut.
+Das Abfallaufkommen im Einzugsgebiet der KVA und der Wärmebedarf unterliegen saisonalen
+Schwankungen, allerdings in entgegengesetzter Richtung: Im Sommer fällt mehr Abfall an, während der Wärmebedarf im Winter deutlich höher ist. Für eine wirtschaftliche und umweltgerechte
+Entsorgung sollte die KVA möglichst gleichmässig über das ganze Jahr betrieben werden. Die
+IWB als Betreiberin der KVA Basel setzen bereits heute verschiedene Massnahmen um, um überschüssige Wärme möglichst zu vermeiden oder sie anderweitig sinnvoll zu nutzen.
+Da in den Sommermonaten deutlich weniger Heizwärme benötigt wird, entsteht von Mai bis September regelmässig ein Wärmeüberschuss von rund 65 GWh. Dies entspricht der Energiemenge,
+die bei der Verbrennung von rund 20'000 Tonnen Kehricht entsteht. Ein Teil dieses Sommerüberschusses kann mittels Absorptionskältemaschinen zur Kälteproduktion eingesetzt werden. Heute
+sind bereits rund zehn solche Anlagen in Betrieb. Die Absorptionstechnologie ist aber technisch
+und wirtschaftlich bedingt nicht an allen Standorten geeignet.
+Ursprünglich war geplant, die KVA Basel bereits bis zum Jahr 2037 durch eine neue Anlage zu
+ersetzen. Angesichts der grossen Planungsunschärfen im Hinblick auf die langfristigen, künftigen
+Abfallmengen und nach umfassenden Abklärungen und der Bewertung von unterschiedlichen Optionen (v.a. Neubau KVA IV vs. Ertüchtigung und Weiterbetrieb der KVA III), hat IWB im vergangenen Jahr entschieden, auf einen Neubau bis 2037 zu verzichten und stattdessen die aktuelle
+KVA III durch gezielte Investitionen für den Weiterbetrieb bis 2050 zu ertüchtigen.
+
+Seite 2/5
+
+Regierungsrat des Kantons Basel-Stadt
+
+2.
+
+Saisonale Kehrichtspeicherung
+
+Um die Frage zu klären, welche ökologischen, ökonomischen und technischen Chancen, Risiken,
+Herausforderungen sowie Vor- und Nachteile eine saisonale Kehrichtspeicherung mit sich bringt,
+hat die IWB verschiedene Studien und Berechnungen durchgeführt. Entscheidend sind zwei Aspekte: Erstens die Möglichkeit, den anfallenden Kehricht grundsätzlich saisonal speichern zu können. Zweitens die saisonal schwankende Wärmeproduktion effektiv zu nutzen.
+Saisonale Kehrichtspeicherung
+Grundsätzlich ist eine saisonale Zwischenlagerung von bestimmten Abfällen möglich. Lagerfähig
+sind tendenziell trockene, zerkleinerte Abfälle aus Industrie- und Gewerbe. Nicht geeignet ist
+z. B. Hauskehricht oder nasse Industrie- und Gewerbeabfälle, da bei deren Lagerung brennbare
+Gase aus der Vergärung von organischem Material entstehen können. Rund 40 bis 50% der gesamten Abfallmenge (230'000 Tonnen) sind grundsätzlich lagerfähig. Somit könnten in den fünf
+Sommermonaten theoretisch bis zu 50'000 Tonnen Abfall gelagert werden. Notwendig für die Vermeidung des Sommerüberschuss wären rund 20'000 Tonnen. Diese müssten in den Sommermonaten aus den für die KVA Basel bestimmten Abfallmengen separiert und gelagert werden.
+Für die Lagerung der Abfälle sind geeignete Flächen notwendig, welche den kantonalen Anforderungen an Umwelt- und Brandschutz (Löschwasserrückhalt) genügen sowie hinsichtlich ihrer Lage
+auch gut mit Elektrofahrzeugen oder der Bahn erreichbar sind. Am Standort der heutigen
+KVA Basel wäre das nicht möglich.
+Nach heutigem Stand der Technik ist die Ballierung die technisch und wirtschaftlich effizienteste
+Methode, um Kehricht saisonal zwischenzulagern. Dabei wird der Abfall zu kompakten Ballen gepresst und verpackt. Das Verfahren könnte auch ergänzend zum bestehenden Kehrichtbunker eingesetzt werden. Die Kosten für die Ballierung, Flächenmiete und zusätzliche Logistikaufwände betragen nach ersten Abschätzungen 90 bis 110 Franken pro Tonne.
+Anlagentechnische Voraussetzungen
+Die heutige KVA III wird idealerweise mit einer konstanten Last betrieben. Sie verbrennt dann kontinuierlich rund 20'000 Tonnen Kehricht pro Monat. Im Sommer und während den notwendigen Revisionszeiten kann die Last jedoch auf eine monatliche Verbrennung von etwa
+13’000-14'000 Tonnen reduziert werden. Es könnten also in den fünf Sommermonaten die zur Vermeidung des Sommerüberschuss notwendigen 20'000 Tonnen eingespart werden. In den
+Wintermonaten kann die Anlage zusätzlich zum vertraglich gelieferten Kehricht rund
+12'000 bis 15'000 Tonnen zusätzliche Menge verbrennen. Diese Menge wird heute in den Wintermonaten zusätzlich am Markt akquiriert.
+Realistisch ist also mit der bestehenden Anlage eine Reduktion des Sommerüberschusses um
+12'000 bis 15'000 Tonnen, das entspricht rund 60% bis 75% Reduktion (Sommerüberschuss) ohne
+besondere anlagentechnische Veränderungen. Berücksichtigt man die Ballierungs-, Lager und
+Transportkosten ergibt sich dafür ein Mehraufwand von rund 1.6 Millionen Franken. Hinzu kommt
+ein Einnahmenverlust von rund 0.8 bis 1.2 Mio. Franken, da die zusätzlich im Winter akquirierte
+Menge Kehricht wegfällt.
+Für die vollständige Vermeidung des Sommerüberschusses wäre ein Neubau der KVA notwendig.
+Dieser ist, wie eingangs dargelegt, ab 2050 vorgesehen. IWB wird bei der Konzeption dieser Anlage die vollständige Reduktion des Sommerüberschusses anstreben. Eine Auslegung der Anlage
+auf den «Winterbetrieb», also kompletten Stillstand in den fünf Sommermonaten setzt Lagerkapazitäten von rund 100'000 Tonnen Kehricht voraus. Dazu müsste auch an sich nicht lagerfähiger
+Siedlungsabfall lagerfähig gemacht werden, was die Lagerkosten gegenüber den oben dargestellten Angaben deutlich erhöhen würde. Weitere Kosten entstünden aus der Anlagenkonzeption
+und die Einbindung ins Fernwärmenetz, die auf eine insgesamt höhere Verbrennungsleistung ausgelegt werden müsste, da sie die 230'000 Tonnen, die derzeit jährlich verbrannt werden, dann in
+
+Seite 3/5
+
+Regierungsrat des Kantons Basel-Stadt
+
+den sieben Herbst- und Wintermonaten verarbeiten müsste. Aus heutiger Sicht ist dies nicht wirtschaftlich umsetzbar. Die Kehrichtgebühr müsste entsprechend deutlich erhöht werden.
+
+3.
+
+Wärmepumpen
+
+Neben den Wärmepumpen, die in privaten Haushalten und bei Betrieben eingesetzt werden, spielen Grosswärmepumpen eine zentrale Rolle bei der Dekarbonisierung der Fernwärme. Die IWB
+plant im Rahmen des Ausbaus der Produktionskapazität um rund 300 GWh pro Jahr primär den
+Einsatz solcher Anlagen. Der Einsatz dieser Anlagen ist als sogenannte Mittellast-Anlagen vorgesehen, da weiterhin kontinuierlich Kehricht zur Entsorgung anfällt und ein kontinuierlicher Betrieb
+der KVA Basel die wirtschaftlichste Entsorgung des Kehrichts gewährleistet.
+Ein möglicher Standort einer grossen Wärmepumpe ist die ARA Basel (ProRheno AG). Dort könnte
+die Abwärme des gereinigten Abwassers für die Fernwärmeproduktion genutzt werden. Ein wesentlicher Vorteil dieses Standorts besteht darin, dass die Temperatur des Abwassers insbesondere im Winter höher ist als jene der Umgebungsluft oder des Rheinwassers. Dadurch kann Umweltwärme effizienter genutzt und mit Wärmepumpen auf ein nutzbares Temperaturniveau
+angehoben werden.
+Mit dem Aufbau mehrerer Grosswärmepumpen würde es möglich, künftig auch in den Sommermonaten ausreichende fossilfreie Produktionskapazitäten bereitzustellen, so dass die KVA Basel im
+Sommer nicht für die Grundversorgung mit Warmwasser in Betrieb sein müsste. Sinnvoll wäre dies
+jedoch nur, wenn die Abfallmengen wegen der verstärkten Abfallvermeidung und Kreislaufwirtschaft oder wegen veränderten Abfallströmen signifikant zurückgehen würden und die KVA Basel
+dadurch nicht mehr voll ausgelastet wäre. Nach aktuellem Stand ist nicht davon auszugehen, dass
+dies in den nächsten Jahrzehnten eintreten wird.
+In den Sommermonaten steht Umweltwärme grundsätzlich in grosser Menge zur Verfügung. Für
+die Dekarbonisierung der Fernwärme ist jedoch entscheidend, dass auch im Winter ausreichend
+Wärmequellen mit möglichst hohen Eingangstemperaturen verfügbar sind, um einen effizienten
+Betrieb der Wärmepumpen sicherzustellen.
+
+4.
+
+Fazit
+
+Die KVA Basel erfüllt die Aufgabe, Abfälle, die nicht stofflich verwertet werden können und brennbar
+sind, thermisch zu verwerten. Dabei spielt sie eine zentrale Rolle in der städtischen Energieversorgung und erreicht einen hohen Energienutzungsgrad. Gleichzeitig ist ihre Wärmeproduktion saisonal nur begrenzt verschiebbar. Eine relevante Verschiebung von Kehrichtmengen vom Sommer in
+den Winter mit entsprechender Verlagerung der Energiegewinnung ist zwar technisch möglich,
+wäre jedoch mit erheblichen Investitionen, logistischen Herausforderungen und eingeschränkter
+Vermarktung von Verbrennungskapazität verbunden. Steigende Abfallgebühren wären die Folge.
+Der Regierungsrat betrachtet dieses Konzept darum eher als ergänzende Option, denn als strategische Hauptlösung, zumal die IWB einen Masterplan für die Dekarbonisierung der Fernwärme bis
+2035 vorgelegt hat.
+Gemäss der Planung sind in Basel Grosswärmepumpen eine zentrale Säule für die Dekarbonisierung der Fernwärme. Sie ermöglichen die Nutzung bislang ungenutzter Umwelt- und Abwärmepotenziale. Insbesondere durch die bereits erfolgte Absenkung der Fernwärmetemperaturen wurden
+entscheidende Voraussetzungen für deren effizienten Einsatz geschaffen. Dadurch wird es möglich, auch niedrig temperierte Wärmequellen wirtschaftlich in das System zu integrieren und die
+Abhängigkeit von fossilen Energiequellen schrittweise zu reduzieren. Gleichzeitig erhöht der Aufbau mehrerer Grosswärmepumpen die Flexibilität des Gesamtsystems zu wirtschaftlich tragbaren
+Kosten.
+
+Seite 4/5
+
+Regierungsrat des Kantons Basel-Stadt
+
+Da die KVA voraussichtlich erst 2050 ersetzt wird, verzichtet der Regierungsrat darauf, im Rahmen
+dieser Anzugsbeantwortung einen Ratschlag für den Bau und Betrieb der dafür erforderlichen Infrastruktur auszuarbeiten.
+
+5.
+
+Antrag
+
+Aufgrund dieses Berichts beantragen wir, den Anzug Daniel Sägesser und Konsorten betreffend
+«Fernwärme Basel2037» – Kehricht-Saisonspeicher + Wärmepumpen für die Basler Fernwärme
+abzuschreiben.
+
+Im Namen des Regierungsrates des Kantons Basel-Stadt
+
+Dr. Conradin Cramer
+Regierungspräsident
+
+Barbara Schüpbach-Guggenbühl
+Staatsschreiberin
+
+Seite 5/5
+
+
