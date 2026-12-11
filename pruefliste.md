@@ -506,12 +506,12 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100396/000000396867.pdf
 - einmalig: Fr. 31'895'000  
   «Zur Finanzierung der Mehr- und Zusatzkosten sowie der Vorhalteleistungen der baselstädtischen Spitäler, Pflegeheime und Spitex im Rahmen der COVID-19-Bekämpfung wird für das Jahr 2022 ein Nachtragskredit in der Höhe von Fr. 31'895'000 bewilligt (Gesundheitsdepartement, Dienststelle Gesundheitsversorgung, Kostenartengruppe 36 Staatsbeiträge).»
 
-## 2022-03-23 20.0651 Ratschlag zu einer Teilrevision des Gesetzes über die direkten Steuern vom 12. April 2000 (Steuergesetz)
-Beschluss: https://grosserrat.bs.ch/dokumente/100396/000000396865.pdf
-- keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
-
 ## 2022-03-23 21.0785 Ratschlag betreffend Teilrevision des Gesetzes über Freizeitgärten
 Beschluss: https://grosserrat.bs.ch/dokumente/100397/000000397562.pdf
+- keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
+
+## 2022-03-23 20.0651 Ratschlag zu einer Teilrevision des Gesetzes über die direkten Steuern vom 12. April 2000 (Steuergesetz)
+Beschluss: https://grosserrat.bs.ch/dokumente/100396/000000396865.pdf
 - keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
 
 ## 2022-04-27 21.1475 Siebter Bericht über die Leistungs-, Kosten- und Prämienentwicklung sowie die Massnahmen zur Dämpfung der Höhe der Gesundheitskosten gemäss § 67 Abs. 2 des Gesundheitsgesetzes
@@ -522,22 +522,6 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100397/000000397093.pdf
 Beschluss: https://grosserrat.bs.ch/dokumente/100397/000000397095.pdf
 - keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
 
-## 2022-04-27 18.0408 Ratschlag Staatsbeitrag für aufsuchende Angebote "Home Treatment bei High Utilizer" und "Home Treatment bei Übergangsbehandlung nach stationärer Behandlung" der Universitären Psychiatrischen Kliniken Basel (UPK) von 2018 bis 2021
-Beschluss: https://grosserrat.bs.ch/dokumente/100397/000000397092.pdf
-- einmalig: Fr. 4'404'616  
-  «Für die Fortführung der beiden aufsuchenden Angebote Home Treatment bei High Utilizer und Home Treatment bei Übergangsbehandlung nach stationärer Behandlung der Universitären Psychiatrischen Kliniken Basel (UPK) werden für die Jahre 2022 bis 2024 Ausgaben von Fr. 4’404’616 bewilligt.»
-- einmalig: Fr. 1'200'000  
-  «Für den Testbetrieb Übergangspflege im Adullam Pflegezentrum Basel werden für leistungsbezogene Finanzhilfen für die Jahre 2022 bis 2024 maximal Fr. 1’200’000 bewilligt.»
-- einmalig: Fr. 1'677'207  
-  «Für das Pilotprojekt zur integrierten Behandlung und Betreuung von geriatrischen multimorbiden Patientinnen und Patienten in der Universitären Altersmedizin Felix Platter (UAFP) wird für die Jahre 2023 bis 2025 eine Ausgabe von Fr. 1’677’207 bewilligt.»
-
-## 2022-04-27 22.0143 Ratschlag betreffend Ausgabenbewilligung für die Verlängerung der Leistungsvereinbarung mit der Basler Personenschifffahrt AG (BPG) für die Jahre 2022 bis 2023 und Gewährung eines nachrangigen, bedingt rückzahlbaren Darlehens an die Basler Personenschifffahrt AG (BPG) für die Jahre 2022 bis 2023
-Beschluss: https://grosserrat.bs.ch/dokumente/100397/000000397096.pdf
-- einmalig: Fr. 1'012'000  
-  «- Fr. 1‘012‘000 (inkl. MWST) als Beitrag an die Betriebskosten der BPG für die Jahre 2022 und 2023,»
-- darlehen: Fr. 1'800'000  
-  «- Fr. 1‘800‘000 in Form eines unverzinslichen, bedingt rückzahlbaren nachrangigen Darlehens zum Ausgleich von Fehlbeträgen als Folge der Betriebseinschränkungen aufgrund der COVID-19-Pandemie, zur Finanzierung von nicht verschiebbaren betrieblichen Ersatzinvestitionen sowie für einen finanziellen Handlungsspielraum für unvorhergesehene betriebliche Einschränkungen (Darlehen im Verwaltungsvermögen)»
-
 ## 2022-04-27 21.0414 Ratschlag betreffend Massnahmenprogramm zur Förderung der integrierten Versorgung im Kanton Basel-Stadt 2022-2025
 Beschluss: https://grosserrat.bs.ch/dokumente/100397/000000397091.pdf
 - einmalig: Fr. 4'404'616  
@@ -547,7 +531,23 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100397/000000397091.pdf
 - einmalig: Fr. 1'677'207  
   «Für das Pilotprojekt zur integrierten Behandlung und Betreuung von geriatrischen multimorbiden Patientinnen und Patienten in der Universitären Altersmedizin Felix Platter (UAFP) wird für die Jahre 2023 bis 2025 eine Ausgabe von Fr. 1’677’207 bewilligt.»
 
-(gleicher Beschluss wie 18.0408, nicht doppelt gezählt)
+## 2022-04-27 18.0408 Ratschlag Staatsbeitrag für aufsuchende Angebote "Home Treatment bei High Utilizer" und "Home Treatment bei Übergangsbehandlung nach stationärer Behandlung" der Universitären Psychiatrischen Kliniken Basel (UPK) von 2018 bis 2021
+Beschluss: https://grosserrat.bs.ch/dokumente/100397/000000397092.pdf
+- einmalig: Fr. 4'404'616  
+  «Für die Fortführung der beiden aufsuchenden Angebote Home Treatment bei High Utilizer und Home Treatment bei Übergangsbehandlung nach stationärer Behandlung der Universitären Psychiatrischen Kliniken Basel (UPK) werden für die Jahre 2022 bis 2024 Ausgaben von Fr. 4’404’616 bewilligt.»
+- einmalig: Fr. 1'200'000  
+  «Für den Testbetrieb Übergangspflege im Adullam Pflegezentrum Basel werden für leistungsbezogene Finanzhilfen für die Jahre 2022 bis 2024 maximal Fr. 1’200’000 bewilligt.»
+- einmalig: Fr. 1'677'207  
+  «Für das Pilotprojekt zur integrierten Behandlung und Betreuung von geriatrischen multimorbiden Patientinnen und Patienten in der Universitären Altersmedizin Felix Platter (UAFP) wird für die Jahre 2023 bis 2025 eine Ausgabe von Fr. 1’677’207 bewilligt.»
+
+(gleicher Beschluss wie 21.0414, nicht doppelt gezählt)
+## 2022-04-27 22.0143 Ratschlag betreffend Ausgabenbewilligung für die Verlängerung der Leistungsvereinbarung mit der Basler Personenschifffahrt AG (BPG) für die Jahre 2022 bis 2023 und Gewährung eines nachrangigen, bedingt rückzahlbaren Darlehens an die Basler Personenschifffahrt AG (BPG) für die Jahre 2022 bis 2023
+Beschluss: https://grosserrat.bs.ch/dokumente/100397/000000397096.pdf
+- einmalig: Fr. 1'012'000  
+  «- Fr. 1‘012‘000 (inkl. MWST) als Beitrag an die Betriebskosten der BPG für die Jahre 2022 und 2023,»
+- darlehen: Fr. 1'800'000  
+  «- Fr. 1‘800‘000 in Form eines unverzinslichen, bedingt rückzahlbaren nachrangigen Darlehens zum Ausgleich von Fehlbeträgen als Folge der Betriebseinschränkungen aufgrund der COVID-19-Pandemie, zur Finanzierung von nicht verschiebbaren betrieblichen Ersatzinvestitionen sowie für einen finanziellen Handlungsspielraum für unvorhergesehene betriebliche Einschränkungen (Darlehen im Verwaltungsvermögen)»
+
 ## 2022-05-11 21.1234 Ratschlag Ersatzstandort für Rechtsmedizin
 Beschluss: https://grosserrat.bs.ch/dokumente/100397/000000397243.pdf
 - einmalig: Fr. 37'150'000  
@@ -794,6 +794,11 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100403/000000403800.pdf
 Beschluss: https://grosserrat.bs.ch/dokumente/100403/000000403798.pdf
 - keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
 
+## 2023-01-11 20.0716 Ratschlag betreffend Bewilligung der Staatsbeiträge 2021-25 für den Verein Agglo Basel und betreffend Ergänzung des Bau- und Planungsgesetzes als kantonale Rechtsgrundlage für das Agglomerationsprogramm
+Beschluss: https://grosserrat.bs.ch/dokumente/100403/000000403808.pdf
+- einmalig: Fr. 594'000  
+  «Für den Verein Agglo Basel wird die Ausgabenbewilligung für die Jahre 2021-2025 gemäss GRB Nr. 20/42/14G vom 14. Oktober 2020 von Fr. 3'130'000 um Fr. 594'000 auf Fr. 3'724’000, nicht indexiert, erhöht: Aufgabenbereich Agglomerationsprogramm: um Fr. 175'000 pro Jahr ab 2023 Aufgabenbereich S-Bahn: um Fr. 23'000 pro Jahr ab 2023»
+
 ## 2023-01-11 22.0860 Ausgabenbericht betreffend Staatsbeitrag des Kantons Basel-Stadt an den Trinationalen Eurodistrict Basel (TEB) und die Infobest Palmrain für die Jahre 2023 bis 2025
 Beschluss: https://grosserrat.bs.ch/dokumente/100403/000000403804.pdf
 - befristet: Fr. 276'423  
@@ -805,16 +810,6 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100403/000000403804.pdf
 Beschluss: https://grosserrat.bs.ch/dokumente/100403/000000403806.pdf
 - einmalig: Fr. 12'900'000  
   «Für den Fall der erfolgreichen Kandidatur der Schweiz mit Basel als Host City und einer der Hauptaustragungsorte für die UEFA Women’s EURO 2025 wird für die Planung, Organisation und Durchführung des Turniers eine Rahmenausgabenbewilligung von insgesamt Fr. 12'900'000 zulasten der Erfolgsrechnung bewilligt (Index 104.2 Punkte, Stand August 2022, Basler Index der Konsumentenpreise (BIK), Basis Deze»
-
-## 2023-01-11 20.0716 Ratschlag betreffend Bewilligung der Staatsbeiträge 2021-25 für den Verein Agglo Basel und betreffend Ergänzung des Bau- und Planungsgesetzes als kantonale Rechtsgrundlage für das Agglomerationsprogramm
-Beschluss: https://grosserrat.bs.ch/dokumente/100403/000000403808.pdf
-- einmalig: Fr. 594'000  
-  «Für den Verein Agglo Basel wird die Ausgabenbewilligung für die Jahre 2021-2025 gemäss GRB Nr. 20/42/14G vom 14. Oktober 2020 von Fr. 3'130'000 um Fr. 594'000 auf Fr. 3'724’000, nicht indexiert, erhöht: Aufgabenbereich Agglomerationsprogramm: um Fr. 175'000 pro Jahr ab 2023 Aufgabenbereich S-Bahn: um Fr. 23'000 pro Jahr ab 2023»
-
-## 2023-01-18 22.1334 Ratschlag betreffend Ersatz von Oberflurwertstoffsammelstellen durch Unterfluranlagen
-Beschluss: https://grosserrat.bs.ch/dokumente/100403/000000403885.pdf
-- einmalig: Fr. 4'170'000  
-  «Für den Ersatz der bestehenden Oberflurwertstoffsammelstellen durch Unterfluranlagen wird eine einmalige Ausgabe von Fr. 4'170'000 zu Lasten der Investitionsrechnung des Bau- und Verkehrsdepartements, Tiefbauamt, bewilligt.»
 
 ## 2023-01-18 22.1438 Ratschlag betreffend Ausgabenbewilligung zur Erneuerung und Aufwertung der Grünanlage «Verkehrsgarten Wasgenring»
 Beschluss: https://grosserrat.bs.ch/dokumente/100403/000000403886.pdf
@@ -831,6 +826,11 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100403/000000403886.pdf
 Beschluss: https://grosserrat.bs.ch/dokumente/100403/000000403884.pdf
 - einmalig: Fr. 1'531'890  
   «Für die Umsetzung von Massnahmen zur Pandemiebekämpfung im Bereich Covid-Tests werden für das Jahr 2023 Ausgaben zulasten der Erfolgsrechnung des Gesundheitsdepartements in Höhe von Fr. 1’531'890 bewilligt.»
+
+## 2023-01-18 22.1334 Ratschlag betreffend Ersatz von Oberflurwertstoffsammelstellen durch Unterfluranlagen
+Beschluss: https://grosserrat.bs.ch/dokumente/100403/000000403885.pdf
+- einmalig: Fr. 4'170'000  
+  «Für den Ersatz der bestehenden Oberflurwertstoffsammelstellen durch Unterfluranlagen wird eine einmalige Ausgabe von Fr. 4'170'000 zu Lasten der Investitionsrechnung des Bau- und Verkehrsdepartements, Tiefbauamt, bewilligt.»
 
 ## 2023-02-08 22.5563 Bericht des Ratsbüros betreffend Teilrevision des Gesetzes über die Geschäftsordnung des Grossen Rates (GO) und der Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rates (AB) sowie Bericht zum Anzug Barbara Heer und Konsorten betreffend «virtuelle Teilnahme an Grossratssitzungen für Mitglieder des Grossen Rats während des gesetzlichen Mutter- resp. Vaterschaftsurlaubs» sowie Bericht zum Anzug André Auderset und Konsorten betreffend «Effiziensteigerung der Ratsarbeit»
 Beschluss: https://grosserrat.bs.ch/dokumente/100405/000000405166.pdf
@@ -1001,6 +1001,10 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100405/000000405869.pdf
 Beschluss: https://grosserrat.bs.ch/dokumente/100405/000000405866.pdf
 - keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
 
+## 2023-11-08 23.1353 Zahl der den Wahlkreisen der Stadt Basel und den Gemeinden Bettingen und Riehen im Grossen Rat zustehenden Sitze, Wahlen 2024
+Beschluss: https://grosserrat.bs.ch/dokumente/100406/000000406051.pdf
+- keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
+
 ## 2023-11-08 23.0398 Bewilligung von Staatsbeiträgen im Bereich Basler Clubförderung für die Jahre 2023-2026
 Beschluss: https://grosserrat.bs.ch/dokumente/100406/000000406052.pdf
 - befristet: Fr. 2'895'000  
@@ -1011,10 +1015,6 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100406/000000406052.pdf
   «Für Infrastrukturbeiträge an Betriebe der Clubkultur wird eine Rahmenausgabenbewilligung von Fr. 320’000 (Fr. 80’000 p. a.) für den Zeitraum von 2023 bis 2026 zu Lasten der Erfolgsrechnung des Präsidialdepartements (Abteilung Kultur) bewilligt. Dabei können Förderentscheide bis 31. Dezember 2026 getroffen werden und daraus resultierte Ausgaben bis 31. Dezember 2029 getätigt werden.»
 - befristet: Fr. 394'000  
   «Für die Finanzierung der Personalkosten für die Stelle eine/s Beauftragte/n für Club- und Festivalkultur im Präsidialdepartement, Abteilung Kultur, werden Ausgaben in der Höhe von Fr. 394’000 für die Jahre 2023–2026 bewilligt (Fr. 98'500 p. a.).»
-
-## 2023-11-08 23.1353 Zahl der den Wahlkreisen der Stadt Basel und den Gemeinden Bettingen und Riehen im Grossen Rat zustehenden Sitze, Wahlen 2024
-Beschluss: https://grosserrat.bs.ch/dokumente/100406/000000406051.pdf
-- keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
 
 ## 2023-11-08 23.1277 Bewilligung von Staatsbeiträgen an den Basler Kunstverein für die Jahre 2024 bis 2027
 Beschluss: https://grosserrat.bs.ch/dokumente/100406/000000406054.pdf
@@ -1048,12 +1048,12 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100406/000000406314.pdf
 - einmalig: Fr. 500'000  
   «- Fr. 500’000 als Erhöhung der Ausgabenbewilligung für die Projektierung von Massnahmen zur Umsetzung des BehiG von Fr. 2'310’000 auf Fr. 2'810’000 zu Lasten der Investitionsrechnung des BVD, Investitionsbereich 2 «Öffentlicher Verkehr»»
 
-## 2023-12-06 23.0506 Ratschlag «Areal Zur Eiche» Zonenänderung, Festsetzung eines Bebauungsplans, Änderung Lärmempfindlichkeitsstufenplan, Änderung Wohnanteilplan sowie neue Bau- und Strassenlinien und neue Baugrenzen im Bereich Innerer Egliseeweg, Riehenstrasse, Säckingerstrasse, Laufenburgerstrasse (Areal Zur Eiche)
-Beschluss: https://grosserrat.bs.ch/dokumente/100406/000000406315.pdf
-- keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
-
 ## 2023-12-06 23.1094 Ratschlag des RR betreffend Übertragung einer Staatsliegenschaft vom Verwaltungsvermögen ins Finanzvermögen (Entwidmung) und einer Liegenschaft vom Finanzvermögen ins Verwaltungsvermögen (Widmung)
 Beschluss: https://grosserrat.bs.ch/dokumente/100406/000000406311.pdf
+- keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
+
+## 2023-12-06 23.0506 Ratschlag «Areal Zur Eiche» Zonenänderung, Festsetzung eines Bebauungsplans, Änderung Lärmempfindlichkeitsstufenplan, Änderung Wohnanteilplan sowie neue Bau- und Strassenlinien und neue Baugrenzen im Bereich Innerer Egliseeweg, Riehenstrasse, Säckingerstrasse, Laufenburgerstrasse (Areal Zur Eiche)
+Beschluss: https://grosserrat.bs.ch/dokumente/100406/000000406315.pdf
 - keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
 
 ## 2023-12-13 23.0318 Änderung des Gesetzes betreffend Förder- und Hilfeleistungen für Kinder und Jugendliche (Kinder- und Jugendgesetz, KJG)
@@ -1544,6 +1544,13 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100408/000000408995.pdf
 - befristet: Fr. 15'853'568  
   «Für die Kaserne Basel werden für die Jahre 2025 bis 2028 Ausgaben von insgesamt Fr. 15'853’568 (Fr. 3'963’392 p.a.) bewilligt.»
 
+## 2025-01-15 24.0798 Bewilligung der Ausgaben für die Entschädigung der Umkleidezeit der Mitarbeitenden der kantonalen Verwaltung am Arbeitsort
+Beschluss: https://grosserrat.bs.ch/dokumente/100409/000000409169.pdf
+- einmalig: Fr. 3'756'000  
+  «Für die Entschädigung der Umkleidezeit am Arbeitsort der Mitarbeitenden werden für die Jahre 2025, 2026, 2027 Ausgaben in der Höhe von insgesamt Fr. 3’756'000 zu Lasten der Erfolgsrechnung des Justiz- und Sicherheitsdepartements bewilligt.»
+- einmalig: Fr. 530'000  
+  «Für die Entschädigung der Umkleidezeit am Arbeitsort der Mitarbeitenden wird dem Justiz- und Sicherheitsdepartement (Kantonspolizei Basel-Stadt und Rettung Basel-Stadt, Dienststellen 5060 und 5090, jeweils Kostenartengruppe 30) für das Jahr 2025 ein Nachtragskredit von Fr. 530'000 bewilligt.»
+
 ## 2025-01-15 24.1595 Zehnter Bericht über die Leistungs-, Kosten- und Prämienentwicklung sowie die Massnahmen zur Dämpfung der Höhe der Gesundheitskosten gemäss § 67 Abs. 2 des Gesundheitsgesetzes
 Beschluss: https://grosserrat.bs.ch/dokumente/100409/000000409171.pdf
 - keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
@@ -1552,13 +1559,6 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100409/000000409171.pdf
 Beschluss: https://grosserrat.bs.ch/dokumente/100409/000000409179.pdf
 - befristet: Fr. 340'000  
   «Für das Talentförderungsprogramm in der dualen Ausbildung «Unternehmer Campus» werden dem Gewerbeverband Basel-Stadt für die Jahre 2024 bis 2027 Ausgaben von insgesamt Fr. 340‘000 (Fr. 85‘000 p.a.) bewilligt.»
-
-## 2025-01-15 24.0798 Bewilligung der Ausgaben für die Entschädigung der Umkleidezeit der Mitarbeitenden der kantonalen Verwaltung am Arbeitsort
-Beschluss: https://grosserrat.bs.ch/dokumente/100409/000000409169.pdf
-- einmalig: Fr. 3'756'000  
-  «Für die Entschädigung der Umkleidezeit am Arbeitsort der Mitarbeitenden werden für die Jahre 2025, 2026, 2027 Ausgaben in der Höhe von insgesamt Fr. 3’756'000 zu Lasten der Erfolgsrechnung des Justiz- und Sicherheitsdepartements bewilligt.»
-- einmalig: Fr. 530'000  
-  «Für die Entschädigung der Umkleidezeit am Arbeitsort der Mitarbeitenden wird dem Justiz- und Sicherheitsdepartement (Kantonspolizei Basel-Stadt und Rettung Basel-Stadt, Dienststellen 5060 und 5090, jeweils Kostenartengruppe 30) für das Jahr 2025 ein Nachtragskredit von Fr. 530'000 bewilligt.»
 
 ## 2025-01-15 24.1334 Rahmenausgabenbewilligung Kulturvermittlung Basel-Stadt für die Jahre 2025-2028/2030
 Beschluss: https://grosserrat.bs.ch/dokumente/100409/000000409155.pdf
@@ -2117,14 +2117,14 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413536.pdf (korrigier
 - wiederkehrend: Fr. 65'000  
   «korrigiert»
 
-## 2026-10-14 25.1395 Schweizerisches Tropen- und Public Health-Institut (Swiss TPH): Bericht zum Leistungsjahr 2024
-Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413590.pdf
-- keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
-
 ## 2026-10-14 26.0872 Bewilligung eines Beitrags an den Kanton Jura zur Deckung einer Zahlungslücke im Finanzausgleich
 Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413532.pdf
 - einmalig: Fr. 8'974'745  
   «Für einen Beitrag an den Kanton Jura zur Deckung einer Zahlungslücke im Finanzausgleich aufgrund des Kantonswechsels von Moutier wird eine Ausgabe in der Höhe von Fr. 8'974'745 zu Lasten der Erfolgsrechnung des Finanzdepartements, Finanzverwaltung Allgemein, bewilligt.»
+
+## 2026-10-14 25.1395 Schweizerisches Tropen- und Public Health-Institut (Swiss TPH): Bericht zum Leistungsjahr 2024
+Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413590.pdf
+- keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
 
 ## 2026-10-21 26.0645 Staatsbeitrag an die Regio Basiliensis (Interkantonale Koordinationsstelle IKRB) sowie an das Gemeinsame Sekretariat der Deutsch-französisch-schweizerischen Oberrheinkonferenz (ORK) für die Jahre 2027-2030; Partnerschaftliches Geschäft
 Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413628.pdf
@@ -2157,24 +2157,26 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413188.pdf
 - keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
 
 ## 2026-12-09 26.5470 Veröffentlichung von Personendaten auf den digitalen Plattformen des Grossen Rates sowie Änderung der Offenlegung der Interessenbindungen; Änderung des Gesetzes über die Geschäftsordnung des Grossen Rates (GO) und der Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rates (AB)
-Beschluss: nicht gefunden
+Beschluss: https://grosserrat.bs.ch/dokumente/100414/000000414089.pdf
 - keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
 
 ## 2026-12-09 25.0921 Förderung des Ausbaus der Photovoltaik-Infrastruktur an Gebäuden im Kanton Basel-Stadt ("Solaroffensive") und Teilrevisionen Bau- und Planungsgesetz (BPG) und Energiegesetz Basel-Stadt (EnG)
-Beschluss: https://grosserrat.bs.ch/dokumente/100410/000000410607.pdf
-- keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
-
-## 2026-12-09 26.0598 Pilotprojekt für eine Reduktion der Sozialhilfekosten durch gezielten Einsatz von zusätzlichen Personalressourcen - Implementierung in den Regelbetrieb der Sozialhilfe ab 2028
-Beschluss: https://grosserrat.bs.ch/dokumente/100412/000000412734.pdf
-- keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
-
-## 2026-12-09 26.1078 Staatsbeitrag in Form einer Finanzhilfe an die Rheumaliga beider Basel für die Jahre 2027 - 2030
-Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413184.pdf
+Beschluss: https://grosserrat.bs.ch/dokumente/100414/000000414124.pdf
 - keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
 
 ## 2026-12-09 26.1322 Rahmenausgabenbewilligung für den Kunstkredit des Kantons Basel-Stadt für die Jahre 2027-2030/2033
 Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413552.pdf
 - keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
+
+## 2026-12-09 26.0598 Pilotprojekt für eine Reduktion der Sozialhilfekosten durch gezielten Einsatz von zusätzlichen Personalressourcen - Implementierung in den Regelbetrieb der Sozialhilfe ab 2028
+Beschluss: https://grosserrat.bs.ch/dokumente/100414/000000414144.pdf
+- wiederkehrend: Fr. 975'000  
+  «Der Sozialhilfe werden für die Implementierung des erfolgreichen Pilotprojekts «Reduktion der Sozialhilfekosten durch gezielten Einsatz von zusätzlichen Personalressourcen» in den Regelbetrieb ab 2028 wiederkehrende Ausgaben in der Höhe von insgesamt 975’000 Franken pro Jahr bewilligt.»
+
+## 2026-12-09 26.1078 Staatsbeitrag in Form einer Finanzhilfe an die Rheumaliga beider Basel für die Jahre 2027 - 2030
+Beschluss: https://grosserrat.bs.ch/dokumente/100414/000000414145.pdf
+- befristet: Fr. 340'000  
+  «Für den Staatsbeitrag an die Rheumaliga beider Basel werden für die Jahre 2027 bis 2030 Ausgaben in der Höhe von insgesamt Fr. 340'000 (jährlich Fr. 85'000) bewilligt.»
 
 ## 2021-04-21 20.5488 Budgetpostulat für 2021 Christian C. Moesch betreffend Präsidialdepartement, Statistisches Amt, Personal- und Sach- und Betriebsaufwand (Fachstelle OGD) (Budgetpostulat)
 Dokument: https://grosserrat.bs.ch/dokumente/100394/000000394249.pdf
