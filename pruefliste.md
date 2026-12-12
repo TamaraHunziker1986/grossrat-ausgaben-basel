@@ -794,11 +794,6 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100403/000000403800.pdf
 Beschluss: https://grosserrat.bs.ch/dokumente/100403/000000403798.pdf
 - keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
 
-## 2023-01-11 20.0716 Ratschlag betreffend Bewilligung der Staatsbeiträge 2021-25 für den Verein Agglo Basel und betreffend Ergänzung des Bau- und Planungsgesetzes als kantonale Rechtsgrundlage für das Agglomerationsprogramm
-Beschluss: https://grosserrat.bs.ch/dokumente/100403/000000403808.pdf
-- einmalig: Fr. 594'000  
-  «Für den Verein Agglo Basel wird die Ausgabenbewilligung für die Jahre 2021-2025 gemäss GRB Nr. 20/42/14G vom 14. Oktober 2020 von Fr. 3'130'000 um Fr. 594'000 auf Fr. 3'724’000, nicht indexiert, erhöht: Aufgabenbereich Agglomerationsprogramm: um Fr. 175'000 pro Jahr ab 2023 Aufgabenbereich S-Bahn: um Fr. 23'000 pro Jahr ab 2023»
-
 ## 2023-01-11 22.0860 Ausgabenbericht betreffend Staatsbeitrag des Kantons Basel-Stadt an den Trinationalen Eurodistrict Basel (TEB) und die Infobest Palmrain für die Jahre 2023 bis 2025
 Beschluss: https://grosserrat.bs.ch/dokumente/100403/000000403804.pdf
 - befristet: Fr. 276'423  
@@ -810,6 +805,16 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100403/000000403804.pdf
 Beschluss: https://grosserrat.bs.ch/dokumente/100403/000000403806.pdf
 - einmalig: Fr. 12'900'000  
   «Für den Fall der erfolgreichen Kandidatur der Schweiz mit Basel als Host City und einer der Hauptaustragungsorte für die UEFA Women’s EURO 2025 wird für die Planung, Organisation und Durchführung des Turniers eine Rahmenausgabenbewilligung von insgesamt Fr. 12'900'000 zulasten der Erfolgsrechnung bewilligt (Index 104.2 Punkte, Stand August 2022, Basler Index der Konsumentenpreise (BIK), Basis Deze»
+
+## 2023-01-11 20.0716 Ratschlag betreffend Bewilligung der Staatsbeiträge 2021-25 für den Verein Agglo Basel und betreffend Ergänzung des Bau- und Planungsgesetzes als kantonale Rechtsgrundlage für das Agglomerationsprogramm
+Beschluss: https://grosserrat.bs.ch/dokumente/100403/000000403808.pdf
+- einmalig: Fr. 594'000  
+  «Für den Verein Agglo Basel wird die Ausgabenbewilligung für die Jahre 2021-2025 gemäss GRB Nr. 20/42/14G vom 14. Oktober 2020 von Fr. 3'130'000 um Fr. 594'000 auf Fr. 3'724’000, nicht indexiert, erhöht: Aufgabenbereich Agglomerationsprogramm: um Fr. 175'000 pro Jahr ab 2023 Aufgabenbereich S-Bahn: um Fr. 23'000 pro Jahr ab 2023»
+
+## 2023-01-18 22.1334 Ratschlag betreffend Ersatz von Oberflurwertstoffsammelstellen durch Unterfluranlagen
+Beschluss: https://grosserrat.bs.ch/dokumente/100403/000000403885.pdf
+- einmalig: Fr. 4'170'000  
+  «Für den Ersatz der bestehenden Oberflurwertstoffsammelstellen durch Unterfluranlagen wird eine einmalige Ausgabe von Fr. 4'170'000 zu Lasten der Investitionsrechnung des Bau- und Verkehrsdepartements, Tiefbauamt, bewilligt.»
 
 ## 2023-01-18 22.1438 Ratschlag betreffend Ausgabenbewilligung zur Erneuerung und Aufwertung der Grünanlage «Verkehrsgarten Wasgenring»
 Beschluss: https://grosserrat.bs.ch/dokumente/100403/000000403886.pdf
@@ -826,11 +831,6 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100403/000000403886.pdf
 Beschluss: https://grosserrat.bs.ch/dokumente/100403/000000403884.pdf
 - einmalig: Fr. 1'531'890  
   «Für die Umsetzung von Massnahmen zur Pandemiebekämpfung im Bereich Covid-Tests werden für das Jahr 2023 Ausgaben zulasten der Erfolgsrechnung des Gesundheitsdepartements in Höhe von Fr. 1’531'890 bewilligt.»
-
-## 2023-01-18 22.1334 Ratschlag betreffend Ersatz von Oberflurwertstoffsammelstellen durch Unterfluranlagen
-Beschluss: https://grosserrat.bs.ch/dokumente/100403/000000403885.pdf
-- einmalig: Fr. 4'170'000  
-  «Für den Ersatz der bestehenden Oberflurwertstoffsammelstellen durch Unterfluranlagen wird eine einmalige Ausgabe von Fr. 4'170'000 zu Lasten der Investitionsrechnung des Bau- und Verkehrsdepartements, Tiefbauamt, bewilligt.»
 
 ## 2023-02-08 22.5563 Bericht des Ratsbüros betreffend Teilrevision des Gesetzes über die Geschäftsordnung des Grossen Rates (GO) und der Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rates (AB) sowie Bericht zum Anzug Barbara Heer und Konsorten betreffend «virtuelle Teilnahme an Grossratssitzungen für Mitglieder des Grossen Rats während des gesetzlichen Mutter- resp. Vaterschaftsurlaubs» sowie Bericht zum Anzug André Auderset und Konsorten betreffend «Effiziensteigerung der Ratsarbeit»
 Beschluss: https://grosserrat.bs.ch/dokumente/100405/000000405166.pdf
@@ -1001,10 +1001,6 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100405/000000405869.pdf
 Beschluss: https://grosserrat.bs.ch/dokumente/100405/000000405866.pdf
 - keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
 
-## 2023-11-08 23.1353 Zahl der den Wahlkreisen der Stadt Basel und den Gemeinden Bettingen und Riehen im Grossen Rat zustehenden Sitze, Wahlen 2024
-Beschluss: https://grosserrat.bs.ch/dokumente/100406/000000406051.pdf
-- keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
-
 ## 2023-11-08 23.0398 Bewilligung von Staatsbeiträgen im Bereich Basler Clubförderung für die Jahre 2023-2026
 Beschluss: https://grosserrat.bs.ch/dokumente/100406/000000406052.pdf
 - befristet: Fr. 2'895'000  
@@ -1015,6 +1011,10 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100406/000000406052.pdf
   «Für Infrastrukturbeiträge an Betriebe der Clubkultur wird eine Rahmenausgabenbewilligung von Fr. 320’000 (Fr. 80’000 p. a.) für den Zeitraum von 2023 bis 2026 zu Lasten der Erfolgsrechnung des Präsidialdepartements (Abteilung Kultur) bewilligt. Dabei können Förderentscheide bis 31. Dezember 2026 getroffen werden und daraus resultierte Ausgaben bis 31. Dezember 2029 getätigt werden.»
 - befristet: Fr. 394'000  
   «Für die Finanzierung der Personalkosten für die Stelle eine/s Beauftragte/n für Club- und Festivalkultur im Präsidialdepartement, Abteilung Kultur, werden Ausgaben in der Höhe von Fr. 394’000 für die Jahre 2023–2026 bewilligt (Fr. 98'500 p. a.).»
+
+## 2023-11-08 23.1353 Zahl der den Wahlkreisen der Stadt Basel und den Gemeinden Bettingen und Riehen im Grossen Rat zustehenden Sitze, Wahlen 2024
+Beschluss: https://grosserrat.bs.ch/dokumente/100406/000000406051.pdf
+- keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
 
 ## 2023-11-08 23.1277 Bewilligung von Staatsbeiträgen an den Basler Kunstverein für die Jahre 2024 bis 2027
 Beschluss: https://grosserrat.bs.ch/dokumente/100406/000000406054.pdf
