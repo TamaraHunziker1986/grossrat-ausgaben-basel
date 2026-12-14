@@ -1,19 +1,19 @@
 # Prüfliste FDP/LDP
 
-Stand 07.12.2026
+Stand 14.12.2026
 
 ## Vermerke zu Motionen, Anzügen und Budgetpostulaten (Häufigkeit)
 
 - Überweisung an RR Frist: DATUM: 229
 - erledigt / nicht überwiesen: 229
 - Überweisung an RR: 209
-- erledigt abgeschrieben: 190
+- erledigt abgeschrieben: 195
 - stehen lassen Frist: DATUM: 161
-- Überweisung an RR zur Stellungnahme Frist: DATUM: 99
+- Überweisung an RR zur Stellungnahme Frist: DATUM: 102
 - Überweisung an RR zur Stellungnahme innert drei Monaten: 90
 - stehen lassen: 61
-- (leer): 50
-- Nicht überwiesen / erledigt: 38
+- (leer): 42
+- Nicht überwiesen / erledigt: 41
 - Nicht überwiesen: 33
 - Überweisung an RR zur Stellungnahme innert drei Monaten Frist: DATUM: 28
 - Überweisung als Motion Frist: DATUM: 27
@@ -47,6 +47,7 @@ Stand 07.12.2026
 
 ## Vorstösse von FDP und LDP ohne Themenzuordnung
 
+- 26.5566 (LDP): Schriftliche Anfrage Philip Karger betreffend Kleinstnutzung auf öffentlichem Grund
 - 26.5045 (LDP): Interpellation Nr. 11 Annina von Falkenstein betreffend Korrespondenztonalität und Portopolitik des Kantons
 - 25.5534 (LDP): Interpellation Nr. 128 Michael Hug betreffend Beschäftigungslage im Kanton Basel-Stadt
 - 25.5521 (LDP): Schriftliche Anfrage Philip Karger betreffend Elias Frank-Haus in Basel
@@ -165,7 +166,7 @@ Stand 07.12.2026
 
 ## Zusätzliche Auswertungen
 
-- Ausgaben: 237 Geschäfte aus docs/data.json, 124 mit Abstimmungsdaten
+- Ausgaben: 239 Geschäfte aus docs/data.json, 126 mit Abstimmungsdaten
 - Wahlen: 2020: FDP 8.39 %, LDP 14.07 %, Sitze 7/14, total 100; 2024: FDP 7.94 %, LDP 12.36 %, Sitze 7/12, total 100
 - Kommissionen: 2021: 17 Gremien mit FDP/LDP; 2025: 17 Gremien mit FDP/LDP
-- Wortmeldungen: 61 Protokolle gelesen, nicht verfügbar: 2026-09-09, 2026-10-14, 2026-11-11
+- Wortmeldungen: 61 Protokolle gelesen, nicht verfügbar: 2026-09-09, 2026-10-14, 2026-11-11, 2026-12-09
