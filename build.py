@@ -390,6 +390,11 @@ EMPF_ALIAS = {"theatergenossenschaft basel": "theater basel", "sinfonieorchester
 def empfaenger_von(titel):
     t = re.sub(r"\s+", " ", titel).replace("«", "").replace("»", "").replace('"', "")
     t = re.sub(r"^(Ratschlag|Bericht|Ausgabenbericht|Schreiben des RR)( betreffend| zum Ratschlag betreffend| zur| für)?\s*", "", t)
+    if re.search(r"gemeinwirtschaftlichen", t):
+        if re.search(r"UKBB|Kinderspital", t):
+            return "Universitäts-Kinderspital beider Basel (GWL)", "gwl ukbb"
+        if re.search(r"Spitäl", t):
+            return "Baselstädtische Spitäler (GWL)", "gwl spitäler"
     e = None
     m = re.search(r"(?:Staatsbeitr\w*|Finanzhilfe\w*|Globalbeitr\w*|Betriebsbeitr\w*|Leistungsauftrag|Subvention\w*)"
                   r"(?:[^,;:]*?)\b(?:an|zugunsten|für) (?:den |die |das |dem |der )?(.+?)(?=" + EMPF_STOPP + ")", t)
