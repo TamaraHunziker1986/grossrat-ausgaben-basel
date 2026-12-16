@@ -355,7 +355,7 @@ BEREICHE = [
     ("Soziales", r"Sozial|Familie|Jugend|Kinder|Integration|Frauen|Beratung|Asyl|Behindert|Alter\b|Senior|Wohnen|Obdach|"
                  r"Gassenküche|Opferhilfe|Gleichstellung"),
     ("Verkehr und Umwelt", r"BVB|Verkehr|ÖV|öffentlichen Verkehr|Velo|Tram|Bus\b|Energie|Klima|Umwelt|Natur|Stadtgärtnerei"),
-    ("Wirtschaft und Standort", r"\bWirtschaft|Standort|Innovation|Messe|Tourismus|Regio|Start-up|Gewerbe"),
+    ("Wirtschaft und Standort", r"\bWirtschaft|Standortf|Standortmarketing|Standortpaket|Innovation|Messe|Tourismus|Regio|Start-up|Gewerbe"),
 ]
 
 
