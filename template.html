@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Was der Grosse Rat ausgibt | FDP.Die Liberalen Basel-Stadt</title>
+<title>Was der Grosse Rat ausgibt | FDP Basel-Stadt</title>
 <meta name="description" content="Alle Ausgaben, die der Grosse Rat Basel-Stadt seit dem 1. Januar 2026 bewilligt hat, mit dem Stimmverhalten der Parteien.">
 <link rel="icon" href="fdp-logo.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -83,6 +83,16 @@ h3.unter{font-size:22px;margin-top:12px}
 .zaehler-chf{font-size:.45em;color:var(--hellblau);vertical-align:.45em;margin-right:.1em}
 .zaehler-text{font-family:Jost,Arial,sans-serif;font-weight:700;font-size:clamp(17px,2.2vw,22px);margin-top:10px}
 .zaehler-text span{color:var(--hellblau)}
+details.abst{margin-top:6px}
+details.abst summary{cursor:pointer;color:var(--blau);font-weight:600;font-size:13.5px}
+table.mini{margin-top:6px;font-size:13px;border:1px solid var(--linie)}
+table.mini td{padding:5px 6px}
+table.mini tr.strittig td{background:#fff6d6}
+.chip.verloren{outline:2px solid var(--magenta);outline-offset:1px}
+.chip.r-mehrkosten{color:var(--nein)}
+.chip.r-einsparung{color:var(--ja)}
+.chip.r-kostenneutral,.chip.r-offen{color:var(--text)}
+.art{font-weight:700;color:var(--blau)}
 .filter{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 16px}
 .filter label{font-size:14px;font-weight:600;display:flex;flex-direction:column;gap:4px}
 .filter select,.filter input{font:inherit;font-size:15px;padding:8px 10px;border:1px solid var(--linie);border-radius:3px;min-width:200px;color:var(--text);background:#fff}
@@ -124,7 +134,7 @@ footer strong{font-family:Jost,Arial,sans-serif;font-size:17px}
     <div class="zaehler-zahl"><span class="zaehler-chf">CHF</span> <span id="zaehler">0</span></div>
     <div class="zaehler-text" id="zaehler-text">bewilligte Ausgaben seit Februar 2021</div>
   </div>
-  <p>Alle Ausgaben, die der Grosse Rat Basel-Stadt seit Beginn der Legislatur im Februar 2021 bewilligt hat, und wie die Parteien dazu abgestimmt haben. Die Übersicht wird nach jeder Sitzung nachgeführt.</p>
+  <p>Alle Ausgaben und Staatsbeiträge, die der Grosse Rat Basel-Stadt bewilligt hat, und wie die Parteien dazu abgestimmt haben. Die Übersicht wird nach jeder Sitzung nachgeführt.</p>
   <p class="stand" id="stand"></p>
   <label class="zeitraum">Zeitraum <select id="f-zeitraum"></select></label>
 </div></div>
@@ -132,47 +142,56 @@ footer strong{font-family:Jost,Arial,sans-serif;font-size:17px}
 <div class="wrap"><div class="kacheln" id="kacheln"></div></div>
 
 <main class="wrap">
+  <section id="beitraege">
+    <h2>Staatsbeiträge pro Jahr</h2>
+    <p class="lead">Staatsbeiträge und Leistungsaufträge werden meist für vier Jahre bewilligt und danach erneuert. Die Säulen zeigen, wie viel der Kanton im jeweiligen Jahr an Beiträgen zahlt, die der Grosse Rat seit 2017 bewilligt hat. Ein Klick auf eine Säule zeigt die Beiträge.</p>
+    <div class="filter"><label>Bereich<select id="f-bereich"></select></label></div>
+    <div class="chartbox"><div class="chart" id="chart-beitraege" role="img" aria-label="Säulendiagramm der Staatsbeiträge pro Jahr"></div><div class="chart-x" id="chart-beitraege-x" aria-hidden="true"></div></div><div class="detail" id="chart-beitraege-detail"></div>
+    <p class="klein" id="beitraege-hinweis"></p>
+    <h3 class="unter">Beiträge im Vergleich zur Vorperiode</h3>
+    <p class="lead">Empfänger, deren Beitrag der Grosse Rat seit 2017 mindestens zweimal bewilligt hat, mit dem Betrag pro Jahr in der neuesten und in der vorherigen Periode.</p>
+    <div class="tabelle"><table id="t-perioden"></table></div>
+  </section>
+
   <section id="jahre">
-    <h2>Ausgaben pro Jahr</h2>
-    <p class="lead">Einmalige und befristete Ausgaben, die der Grosse Rat im jeweiligen Jahr bewilligt hat, in Franken. <span id="jahre-hinweis"></span> Ein Klick auf eine Säule zeigt die Geschäfte.</p>
-    <div class="chartbox"><div class="chart" id="chart-jahre" role="img" aria-label="Säulendiagramm der bewilligten Ausgaben pro Jahr"></div><div class="chart-x" id="chart-jahre-x" aria-hidden="true"></div></div><div class="detail" id="chart-jahre-detail"></div>
-    <h3 class="unter">Wiederkehrende Ausgaben, aufsummiert</h3>
-    <p class="lead">Jede neue wiederkehrende Ausgabe belastet auch alle folgenden Budgets. Die Säulen zeigen, wie viel die seit Februar 2021 neu beschlossenen wiederkehrenden Ausgaben Ende des jeweiligen Jahres zusammen pro Jahr kosten. Ein Klick auf eine Säule zeigt die Geschäfte.</p>
-    <div class="chartbox"><div class="chart" id="chart-kumuliert" role="img" aria-label="Säulendiagramm der aufsummierten wiederkehrenden Ausgaben"></div><div class="chart-x" id="chart-kumuliert-x" aria-hidden="true"></div></div><div class="detail" id="chart-kumuliert-detail"></div>
+    <h2>Einmalige Ausgaben pro Jahr</h2>
+    <p class="lead">Investitionen, Projekte und Beschaffungen, die der Grosse Rat im jeweiligen Jahr bewilligt hat, ohne Staatsbeiträge. <span id="jahre-hinweis"></span> Ein Klick auf eine Säule zeigt die Geschäfte.</p>
+    <div class="chartbox"><div class="chart" id="chart-jahre" role="img" aria-label="Säulendiagramm der einmaligen Ausgaben pro Jahr"></div><div class="chart-x" id="chart-jahre-x" aria-hidden="true"></div></div><div class="detail" id="chart-jahre-detail"></div>
   </section>
 
   <section id="parteien">
     <h2>Wer die Ausgaben mitträgt</h2>
-    <p class="lead">Eine Partei hat einer Ausgabe zugestimmt, wenn die Mehrheit ihrer anwesenden Ratsmitglieder in der Schlussabstimmung Ja gestimmt hat. Enthaltungen zählen nicht als Zustimmung. Dazu kommen die Kostenfolgen der Vorstösse, die Ratsmitglieder der Partei eingereicht haben und die der Grosse Rat überwiesen hat. Sie sind separat ausgewiesen, weil ein Teil davon später in einer Ausgabenbewilligung wieder auftaucht. <span id="abst-hinweis"></span></p>
+    <p class="lead">«Ja in der Schlussabstimmung»: Die Mehrheit der anwesenden Ratsmitglieder der Partei hat dem Geschäft als Ganzes zugestimmt. Viele Unterschiede zeigen sich aber vorher, bei Anträgen auf Erhöhungen oder Kürzungen. «In der Minderheit» zählt deshalb die Geschäfte, bei denen die Partei in mindestens einer Abstimmung unterlegen ist. <span id="abst-hinweis"></span></p>
     <div class="gruppen" id="gruppen"></div>
   </section>
 
   <section id="sitzungen">
-    <h2>Ausgaben pro Sitzung</h2>
-    <p class="lead">Einmalige und befristete Ausgaben, die an der jeweiligen Sitzung bewilligt wurden, in Franken. Ein Klick auf eine Säule zeigt die Geschäfte.</p>
-    <div class="chartbox"><div class="chart" id="chart" role="img" aria-label="Säulendiagramm der bewilligten Ausgaben pro Sitzung"></div><div class="chart-x" id="chartx" aria-hidden="true"></div></div><div class="detail" id="chart-detail"></div>
+    <h2>Bewilligte Beträge pro Sitzung</h2>
+    <p class="lead">Einmalige Ausgaben und mehrjährige Staatsbeiträge (Gesamtbetrag), die an der jeweiligen Sitzung bewilligt wurden, in Franken. Ein Klick auf eine Säule zeigt die Geschäfte.</p>
+    <div class="chartbox"><div class="chart" id="chart" role="img" aria-label="Säulendiagramm der bewilligten Beträge pro Sitzung"></div><div class="chart-x" id="chartx" aria-hidden="true"></div></div><div class="detail" id="chart-detail"></div>
   </section>
 
   <section id="geschaefte">
     <h2>Alle bewilligten Ausgaben</h2>
-    <p class="lead">Ratschläge und Ausgabenberichte der Regierung, denen der Grosse Rat zugestimmt hat. Ein Klick auf den Titel führt zum Geschäft, der Betrag zum Grossratsbeschluss.</p>
+    <p class="lead">Ratschläge und Ausgabenberichte der Regierung, denen der Grosse Rat zugestimmt hat. Ein Klick auf den Titel führt zum Geschäft, der Betrag zum Grossratsbeschluss. Unter «Abstimmungen» sind alle Abstimmungen zum Geschäft mit Link zum Protokoll aufgeführt.</p>
     <div class="filter">
+      <label>Art<select id="f-art"><option value="">Alle</option><option value="einmalig">Einmalige Ausgaben</option><option value="beitrag">Staatsbeiträge</option></select></label>
       <label>Sitzung<select id="f-sitzung"></select></label>
       <label>Departement<select id="f-dep"></select></label>
       <label>Suche<input id="f-suche" type="search" placeholder="Stichwort"></label>
       <label>Stimmverhalten Partei<select id="f-stimm-partei"><option value="">Alle Parteien</option></select></label>
-      <label>hat gestimmt<select id="f-stimm"><option value="nein">Nein</option><option value="ja">Ja</option><option value="enthaltung">Enthaltung</option><option value="geteilt">geteilt</option></select></label>
+      <label>hat<select id="f-stimm"><option value="nein">Nein gestimmt (Schlussabstimmung)</option><option value="ja">Ja gestimmt (Schlussabstimmung)</option><option value="enthaltung">sich enthalten (Schlussabstimmung)</option><option value="minderheit">in mind. einer Abstimmung verloren</option></select></label>
     </div>
     <div class="tabelle"><table id="t-ausgaben"></table></div>
     <div class="mehr" id="mehr-ausgaben"></div>
   </section>
 
   <section id="vorstoesse">
-    <h2>Überwiesene Vorstösse</h2>
-    <p class="lead">Motionen, Anzüge und Budgetpostulate, die der Grosse Rat überwiesen hat, mit ihrer Kostenfolge. «Bewilligt» heisst, der Grosse Rat hat die Ausgaben zur Umsetzung bereits beschlossen. «Beziffert» und «geschätzt» sind Angaben der Regierung aus ihren Stellungnahmen und Berichten. «Offen» heisst, dass bisher keine Kosten genannt wurden.</p>
+    <h2>Überwiesene Vorstösse und ihre Kostenfolge</h2>
+    <p class="lead">Motionen, Anzüge und Budgetpostulate seit Februar 2021, die der Grosse Rat überwiesen hat. Die Einordnung stützt sich auf die Stellungnahmen und Berichte der Regierung: «Mehrkosten», «Einsparung» oder «kostenneutral». «Offen» heisst, dass die Regierung bisher nichts dazu sagt. Beträge stehen nur dort, wo sie in einem Dokument genannt sind.</p>
     <div class="filter">
       <label>Partei<select id="f-partei"></select></label>
-      <label>Kosten<select id="f-kosten"><option value="mit">Nur mit Kostenfolge</option><option value="">Alle überwiesenen</option></select></label>
+      <label>Kostenfolge<select id="f-richtung"><option value="">Alle</option><option value="mehrkosten">Mehrkosten</option><option value="einsparung">Einsparung</option><option value="kostenneutral">kostenneutral</option><option value="offen">offen</option></select></label>
     </div>
     <div class="tabelle"><table id="t-vorstoesse"></table></div>
     <div class="mehr" id="mehr-vorstoesse"></div>
@@ -180,16 +199,16 @@ footer strong{font-family:Jost,Arial,sans-serif;font-size:17px}
 
   <section id="methode" class="methode">
     <h2>So entstehen die Zahlen</h2>
-    <p>Grundlage sind die offenen Daten des Grossen Rates auf data.bs.ch: Geschäfte, Vorgänge, Dokumente, Abstimmungsergebnisse und Ratsmitglieder. Gezählt werden Ratschläge und Ausgabenberichte, denen der Grosse Rat seit dem 1. Februar 2021 zugestimmt hat. Budget, Rechnung, Nachtragskredite, Kreditübertragungen, Bürgschaften und Garantien sind nicht enthalten, ebenso Investitionen, die selbständige Betriebe wie die IWB aus eigenen Mitteln tätigen.</p>
-    <p>Die Beträge stammen aus den Grossratsbeschlüssen. Einmalige Ausgaben und befristete Beiträge (etwa ein Staatsbeitrag für vier Jahre) werden mit ihrem Gesamtbetrag im Jahr des Beschlusses gezählt. Unbefristet wiederkehrende Ausgaben sind separat ausgewiesen, als Betrag pro Jahr. Beide Summen dürfen nicht zusammengezählt werden. Bei Geschäften, die Basel-Stadt gemeinsam mit Basel-Landschaft trägt, zählt der Anteil von Basel-Stadt. Darlehen sind beim Geschäft vermerkt, aber nicht im Total enthalten, weil sie zurückbezahlt werden.</p>
-    <p>Für das Stimmverhalten zählt die Schlussabstimmung, falls es eine gibt, sonst die letzte angenommene Abstimmung zum Geschäft an diesem Sitzungstag. Massgebend ist die Parteizugehörigkeit der einzelnen Ratsmitglieder. Das junge grüne bündnis (jgb) ist bei den Grünen mitgezählt. Elektronische Abstimmungsdaten pro Ratsmitglied gibt es in den offenen Daten erst ab Mitte 2023.</p>
-    <p>Bei überwiesenen Vorstössen wird die Kostenfolge aus den Dokumenten zum Vorstoss gelesen, zuerst aus dem neuesten Bericht oder der neuesten Stellungnahme der Regierung. Massgebend ist die erste Kostenangabe im Dokument. Hat der Grosse Rat zur Umsetzung bereits Ausgaben bewilligt, gilt dieser Betrag. Ein Vorstoss zählt zur Partei der Person, die ihn als Erste unterzeichnet hat.</p>
+    <p>Grundlage sind die offenen Daten des Grossen Rates auf data.bs.ch: Geschäfte, Vorgänge, Dokumente, Abstimmungsergebnisse und Ratsmitglieder. Gezählt werden Ratschläge und Ausgabenberichte, denen der Grosse Rat seit 2017 zugestimmt hat. Budget, Rechnung, Nachtragskredite, Kreditübertragungen, Bürgschaften und Garantien sind nicht enthalten, ebenso Investitionen, die selbständige Betriebe wie die IWB aus eigenen Mitteln tätigen.</p>
+    <p>Die Beträge stammen aus den Grossratsbeschlüssen. Staatsbeiträge, Leistungsaufträge und Finanzhilfen werden auf die Jahre ihrer Laufzeit verteilt. Einmalige Ausgaben zählen im Jahr des Beschlusses. Unbefristet wiederkehrende Ausgaben sind separat ausgewiesen, als Betrag pro Jahr. Bei Geschäften, die Basel-Stadt gemeinsam mit Basel-Landschaft trägt, zählt der Anteil von Basel-Stadt. Darlehen sind beim Geschäft vermerkt, aber nicht im Total enthalten, weil sie zurückbezahlt werden. Beiträge, die vor 2017 bewilligt wurden und danach noch liefen, fehlen in den ersten Jahren der Grafik.</p>
+    <p>Elektronische Abstimmungsdaten pro Ratsmitglied gibt es in den offenen Daten erst ab Mitte 2023. Massgebend ist die Parteizugehörigkeit der einzelnen Ratsmitglieder. Das junge grüne bündnis (jgb) ist bei den Grünen mitgezählt. Worum es bei einer einzelnen Abstimmung ging (zum Beispiel ein Antrag auf Erhöhung oder Kürzung), steht im verlinkten Protokoll.</p>
+    <p>Ein Vorstoss zählt zur Partei der Person, die ihn als Erste unterzeichnet hat. Die Einordnung der Kostenfolge wurde anhand der Dokumente der Regierung von Hand geprüft.</p>
     <p>Die Beträge werden automatisch aus den PDF-Beschlüssen gelesen und von Hand geprüft. Rechtlich massgebend sind allein die Beschlüsse des Grossen Rates.</p>
   </section>
 </main>
 
 <footer><div class="wrap">
-  <div><strong>FDP.Die Liberalen Basel-Stadt</strong><br>Herausgeberin dieser Übersicht<br><a href="https://www.fdp-bs.ch">www.fdp-bs.ch</a></div>
+  <div><strong>FDP Basel-Stadt</strong><br>Herausgeberin dieser Übersicht<br><a href="https://www.fdp-bs.ch">www.fdp-bs.ch</a></div>
   <div><strong>Datenquelle</strong><br>Grosser Rat des Kantons Basel-Stadt, <a href="https://grosserrat.bs.ch">grosserrat.bs.ch</a><br>Open Data Basel-Stadt, <a href="https://data.bs.ch">data.bs.ch</a> (CC BY)</div>
   <div><strong>Stand</strong><br><span id="fuss-stand"></span></div>
 </div></footer>
@@ -203,45 +222,63 @@ const kurzDatum = s => { const [y,m,d] = s.split("-"); return `${+d}.${+m}.`; };
 const fr = n => Math.round(n||0).toLocaleString("de-CH",{maximumFractionDigits:0});
 const chf = n => "CHF " + fr(n);
 const chfKurz = n => {
-  if (n >= 1e9) return "CHF " + (n/1e9).toLocaleString("de-CH",{maximumFractionDigits:2}) + " Mrd.";
-  if (n >= 1e6) return "CHF " + (n/1e6).toLocaleString("de-CH",{maximumFractionDigits:1}) + " Mio.";
+  if (Math.abs(n) >= 1e9) return "CHF " + (n/1e9).toLocaleString("de-CH",{maximumFractionDigits:2}) + " Mrd.";
+  if (Math.abs(n) >= 1e6) return "CHF " + (n/1e6).toLocaleString("de-CH",{maximumFractionDigits:1}) + " Mio.";
   return chf(n);
 };
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const ALLE = D.gruppen.flatMap(g => g.parteien);
 const summe = (arr, f) => arr.reduce((s,x) => s + (f(x)||0), 0);
 const anz = (n, ein, mehr) => `${n} ${n === 1 ? ein : mehr}`;
+const ALLE = D.gruppen.flatMap(g => g.parteien);
+const istBeitrag = a => a.kategorie === "beitrag";
+const HEUTE_JAHR = +D.stand.slice(0,4);
 
 // Zeiträume
 const jahre = [...new Set(D.sitzungen.map(s => s.slice(0,4)))].sort().reverse();
 const ZEITRAEUME = [
-  ...jahre.map(j => ({id:j, titel:`Jahr ${j}`, von:`${j}-01-01`, bis:`${j}-12-31`})),
-  {id:"leg25", titel:"Legislatur 2025–2029 (seit Februar 2025)", von:"2025-02-01", bis:"2029-01-31"},
-  {id:"leg21", titel:"Legislatur 2021–2025", von:"2021-02-01", bis:"2025-01-31"},
-  {id:"alle", titel:"Seit Februar 2021", von:"2021-02-01", bis:"2099-12-31"},
+  ...jahre.map(j => ({id:j, titel:`Jahr ${j}`, kurz:j, von:`${j}-01-01`, bis:`${j}-12-31`})),
+  {id:"leg25", titel:"Legislatur 2025–2029 (seit Februar 2025)", kurz:"seit Februar 2025", von:"2025-02-01", bis:"2029-01-31"},
+  {id:"leg21", titel:"Legislatur 2021–2025", kurz:"Legislatur 2021–2025", von:"2021-02-01", bis:"2025-01-31"},
+  {id:"leg17", titel:"Legislatur 2017–2021", kurz:"Legislatur 2017–2021", von:"2017-02-01", bis:"2021-01-31"},
+  {id:"alle", titel:"Seit 2017", kurz:"seit 2017", von:"2017-01-01", bis:"2099-12-31"},
 ];
 const fZ = document.getElementById("f-zeitraum");
 fZ.innerHTML = ZEITRAEUME.map(z => `<option value="${z.id}">${esc(z.titel)}</option>`).join("");
 let Z = ZEITRAEUME[0];
 const imZeitraum = d => d >= Z.von && d <= Z.bis;
 
-function haltung(abst, p){
-  const e = abst && abst.parteien && abst.parteien[p];
+// Abstimmungen
+function haltungIn(v, p){
+  const e = v && v.parteien && v.parteien[p];
   if (!e || (e.J + e.N + e.E) === 0) return null;
   if (e.E > e.J && e.E > e.N) return "enthaltung";
   if (e.J > e.N) return "ja";
   if (e.N > e.J) return "nein";
   return "geteilt";
 }
-function chip(abst, p){
-  const h = haltung(abst, p);
+const haltung = (abst, p) => haltungIn(abst, p);
+function verloren(v, p){
+  const h = haltungIn(v, p); if (h !== "ja" && h !== "nein") return false;
+  const angenommen = (v.ja||0) > (v.nein||0);
+  return (angenommen && h === "nein") || (!angenommen && h === "ja");
+}
+const minderheit = (abst, p) => !!(abst && (abst.alle || [abst]).some(v => verloren(v, p)));
+function chipV(v, p){
+  const h = haltungIn(v, p);
   if (!h) return '<span class="klein">k. A.</span>';
-  const e = abst.parteien[p];
-  const txt = {ja:"Ja", nein:"Nein", geteilt:"geteilt", enthaltung:"Enthaltung"}[h];
-  return `<span class="chip ${h}" title="${p}: ${e.J} Ja, ${e.N} Nein, ${e.E} Enthaltungen">${txt}</span>`;
+  const e = v.parteien[p];
+  const txt = {ja:"Ja", nein:"Nein", geteilt:"geteilt", enthaltung:"Enth."}[h];
+  return `<span class="chip ${h}${verloren(v,p) ? " verloren" : ""}" title="${p}: ${e.J} Ja, ${e.N} Nein, ${e.E} Enthaltungen${verloren(v,p) ? ", unterlegen" : ""}">${txt}</span>`;
+}
+function abstListe(a){
+  const ab = a.abstimmung; if (!ab || !ab.alle || ab.alle.length < 2) return "";
+  return `<details class="abst"><summary>Abstimmungen (${ab.alle.length})</summary><table class="mini"><tbody>
+  ${ab.alle.map(v => `<tr${v.nr === ab.strittig_nr ? ' class="strittig"' : ""}><td>${esc(v.typ||"")}${v.nr === ab.strittig_nr ? " <b>knappste</b>" : ""}<br><span class="klein">${v.ja} : ${v.nein} : ${v.enthaltung ?? 0}, ${(v.ja||0) > (v.nein||0) ? "angenommen" : "abgelehnt"}</span>${v.url ? ` · <a href="${esc(v.url)}" target="_blank" rel="noopener">Protokoll</a>` : ""}</td>
+  ${ALLE.map(p => `<td class="p">${chipV(v,p)}</td>`).join("")}</tr>`).join("")}
+  </tbody></table></details>`;
 }
 
-// Säulendiagramm mit Tooltip
+// Säulendiagramm mit Tooltip und Klick
 const tip = document.getElementById("tip");
 function saeulen(id, items, labelEvery){
   const el = document.getElementById(id), xel = document.getElementById(id + "-x") || document.getElementById(id + "x");
@@ -249,6 +286,7 @@ function saeulen(id, items, labelEvery){
   el.innerHTML = items.map((x,i) => `<div class="s" tabindex="0" data-i="${i}"><b class="wert">${x.label_oben||""}</b><i style="height:${(x.v/max*100).toFixed(2)}%"></i></div>`).join("");
   const every = labelEvery || Math.ceil(items.length / 14);
   if (xel) xel.innerHTML = items.map((x,i) => `<span>${i % every === 0 ? esc(x.label) : ""}</span>`).join("");
+  const det = document.getElementById(id + "-detail"); if (det) det.innerHTML = "";
   el.querySelectorAll(".s").forEach(s => {
     const x = items[+s.dataset.i];
     const show = () => {
@@ -261,53 +299,33 @@ function saeulen(id, items, labelEvery){
     s.addEventListener("mouseenter", show); s.addEventListener("focus", show);
     s.addEventListener("mouseleave", () => tip.style.display = "none"); s.addEventListener("blur", () => tip.style.display = "none");
     const waehle = () => {
-      const det = document.getElementById(id + "-detail");
       const war = s.classList.contains("aktiv");
       el.querySelectorAll(".s").forEach(o => o.classList.remove("aktiv"));
       if (war || !x.liste) { det.innerHTML = ""; return; }
       s.classList.add("aktiv");
-      det.innerHTML = detailTabelle(x.detailTitel || x.label, x.liste, id);
+      det.innerHTML = detailTabelle(x.detailTitel || x.label, x.liste, x.betragSpalte);
       det.querySelector("button").onclick = () => { s.classList.remove("aktiv"); det.innerHTML = ""; };
     };
     s.addEventListener("click", waehle);
     s.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); waehle(); } });
   });
 }
-function detailTabelle(titel, liste, id){
-  const rows = [...liste].sort((a,b) => (b.einmalig + b.jaehrlich) - (a.einmalig + a.jaehrlich));
+function detailTabelle(titel, liste, spalte){
+  const wert = spalte === "beitrag" ? (a => a.beitrag_jahr) : (a => a.einmalig);
+  const rows = [...liste].sort((a,b) => wert(b) - wert(a));
   return `<div class="kopfzeile"><h4>${esc(titel)}: ${anz(rows.length, "Geschäft", "Geschäfte")}</h4><button class="link" type="button">Schliessen</button></div>
-  <div class="tabelle"><table><thead><tr><th>Sitzung</th><th>Geschäft</th><th class="num">Einmalig und befristet</th><th class="num">Wiederkehrend pro Jahr</th></tr></thead><tbody>
-  ${rows.map(a => `<tr><td>${kurzDatum(a.datum)}${a.datum.slice(0,4)}</td><td class="g"><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.titel)}</a><br><span class="klein">${esc(a.departement||"")}</span></td><td class="num">${a.einmalig ? `<a href="${esc(a.beschluss)}" target="_blank" rel="noopener">${fr(a.einmalig)}</a>` : ""}</td><td class="num">${a.jaehrlich ? fr(a.jaehrlich) : ""}</td></tr>`).join("")}
+  <div class="tabelle"><table><thead><tr><th>Sitzung</th><th>Geschäft</th><th class="num">${spalte === "beitrag" ? "Pro Jahr" : "Betrag"}</th>${spalte === "beitrag" ? "<th>Laufzeit</th>" : ""}</tr></thead><tbody>
+  ${rows.map(a => `<tr><td>${kurzDatum(a.datum)}${a.datum.slice(0,4)}</td><td class="g"><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.titel)}</a><br><span class="klein">${esc(a.bereich||"")}${a.departement ? " · " + esc(a.departement) : ""}</span></td><td class="num">${a.beschluss ? `<a href="${esc(a.beschluss)}" target="_blank" rel="noopener">${fr(wert(a))}</a>` : fr(wert(a))}</td>${spalte === "beitrag" ? `<td>${a.beitrag_von}–${a.beitrag_bis}</td>` : ""}</tr>`).join("")}
   </tbody></table></div>`;
 }
 
-// Jahresgrafiken (immer alle Jahre)
+// Grosser Zähler: alles seit Februar 2021
 (function(){
-  const js = [...jahre].reverse();
-  const letzte = D.letzte_sitzung;
-  saeulen("chart-jahre", js.map(j => {
-    const a = D.ausgaben.filter(x => x.datum.startsWith(j));
-    const v = summe(a, x => x.einmalig);
-    return {label: j, v, label_oben: chfKurz(v).replace("CHF ",""), liste: a.filter(x => x.einmalig), detailTitel: `Bewilligte Ausgaben ${j}`,
-      tip: `<strong>${j}</strong><br>${chf(v)}<br>${anz(a.filter(x => x.einmalig).length, "Geschäft", "Geschäfte")}`};
-  }), 1);
-  let kum = 0;
-  saeulen("chart-kumuliert", js.map(j => {
-    kum += summe(D.ausgaben.filter(x => x.datum.startsWith(j)), x => x.jaehrlich);
-    const bis = D.ausgaben.filter(x => x.jaehrlich && x.datum.slice(0,4) <= j);
-    return {label: j, v: kum, label_oben: chfKurz(kum).replace("CHF ",""), liste: bis, detailTitel: `Wiederkehrende Ausgaben, beschlossen bis Ende ${j}`,
-      tip: `<strong>Ende ${j}</strong><br>${chf(kum)} pro Jahr`};
-  }), 1);
-  document.getElementById("jahre-hinweis").textContent =
-    `2021 ab Februar, ${letzte ? letzte.slice(0,4) + " bis " + fmtDatum(letzte) : ""}.`;
-})();
-
-// Grosser Zähler: alle einmaligen und befristeten Ausgaben seit Februar 2021, dazu die wiederkehrenden pro Jahr
-(function(){
-  const ziel = summe(D.ausgaben, a => a.einmalig), jaehrlich = summe(D.ausgaben, a => a.jaehrlich);
+  const seit = D.ausgaben.filter(a => a.datum >= "2021-02-01");
+  const ziel = summe(seit, a => a.einmalig), jaehrlich = summe(seit, a => a.jaehrlich);
   const el = document.getElementById("zaehler");
   document.getElementById("zaehler-text").innerHTML =
-    `bewilligte Ausgaben seit Februar 2021, dazu <span>${esc(chfKurz(jaehrlich))}</span> wiederkehrend, jedes Jahr`;
+    `bewilligt seit Februar 2021 (Investitionen, Projekte und mehrjährige Staatsbeiträge), dazu <span>${esc(chfKurz(jaehrlich))}</span> unbefristet wiederkehrend, jedes Jahr`;
   const dauer = 2600, start = performance.now();
   const schritt = jetzt => {
     const x = Math.min(1, (jetzt - start) / dauer), e = 1 - Math.pow(1 - x, 3);
@@ -317,37 +335,90 @@ function detailTabelle(titel, liste, id){
   if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) el.textContent = fr(ziel);
   else requestAnimationFrame(schritt);
 })();
-
 document.getElementById("fuss-stand").textContent = `Daten abgerufen am ${fmtDatum(D.stand)}`;
+document.getElementById("stand").textContent = D.letzte_sitzung ? `Berücksichtigt bis zur Sitzung vom ${fmtDatum(D.letzte_sitzung)}.` : "";
+
+// Staatsbeiträge pro Jahr (unabhängig vom Zeitraum)
+const BEITRAEGE = D.ausgaben.filter(a => istBeitrag(a) && a.beitrag_von);
+const fB = document.getElementById("f-bereich");
+fB.innerHTML = `<option value="">Alle Bereiche</option>` + [...new Set(BEITRAEGE.map(a => a.bereich))].sort().map(b => `<option>${esc(b)}</option>`).join("");
+function zeichneBeitraege(){
+  const B = BEITRAEGE.filter(a => !fB.value || a.bereich === fB.value);
+  const js = []; for (let j = 2019; j <= HEUTE_JAHR + 1; j++) js.push(j);
+  saeulen("chart-beitraege", js.map(j => {
+    const liste = B.filter(a => a.beitrag_von <= j && a.beitrag_bis >= j);
+    const v = summe(liste, a => a.beitrag_jahr);
+    return {label: String(j), v, label_oben: chfKurz(v).replace("CHF ",""), liste, betragSpalte: "beitrag",
+      detailTitel: `Staatsbeiträge ${j}${fB.value ? ", " + fB.value : ""}`,
+      tip: `<strong>${j}</strong><br>${chf(v)}<br>${anz(liste.length, "Beitrag", "Beiträge")}`};
+  }), 1);
+  document.getElementById("beitraege-hinweis").textContent =
+    `Vor 2021 fehlen Beiträge, die schon vor 2017 bewilligt wurden. ${HEUTE_JAHR + 1} enthält nur, was bereits bewilligt ist.`;
+  // Periodenvergleich
+  const nachEmpf = {};
+  for (const a of B.filter(a => a.empfaenger)) {
+    const k = a.empfaenger.toLowerCase().replace(/[^a-z0-9äöüé]+/g, " ").trim();
+    (nachEmpf[k] = nachEmpf[k] || []).push(a);
+  }
+  const rows = Object.values(nachEmpf).filter(l => l.length >= 2).map(l => {
+    l.sort((a,b) => a.beitrag_von - b.beitrag_von || a.datum.localeCompare(b.datum));
+    const neu = l[l.length-1], alt = l[l.length-2];
+    return {neu, alt, diff: alt.beitrag_jahr ? (neu.beitrag_jahr - alt.beitrag_jahr) / alt.beitrag_jahr : null};
+  }).filter(r => r.neu.beitrag_von !== r.alt.beitrag_von).sort((a,b) => (b.neu.beitrag_jahr - b.alt.beitrag_jahr) - (a.neu.beitrag_jahr - a.alt.beitrag_jahr));
+  const sA = summe(rows, r => r.alt.beitrag_jahr), sN = summe(rows, r => r.neu.beitrag_jahr);
+  document.getElementById("t-perioden").innerHTML = rows.length ? `<thead><tr><th>Empfänger</th><th>Vorperiode</th><th class="num">pro Jahr</th><th>Neue Periode</th><th class="num">pro Jahr</th><th class="num">Veränderung</th></tr></thead><tbody>
+    <tr class="summe"><td colspan="2">Total ${anz(rows.length, "Empfänger", "Empfänger")}</td><td class="num">${fr(sA)}</td><td></td><td class="num">${fr(sN)}</td><td class="num">${sA ? ((sN - sA) / sA * 100).toLocaleString("de-CH",{maximumFractionDigits:1, signDisplay:"always"}) + " %" : ""}</td></tr>
+    ${rows.map(r => `<tr><td class="g">${esc(r.neu.empfaenger)}<br><span class="klein">${esc(r.neu.bereich)}</span></td>
+      <td><a href="${esc(r.alt.url)}" target="_blank" rel="noopener">${r.alt.beitrag_von}–${r.alt.beitrag_bis}</a></td><td class="num">${fr(r.alt.beitrag_jahr)}</td>
+      <td><a href="${esc(r.neu.url)}" target="_blank" rel="noopener">${r.neu.beitrag_von}–${r.neu.beitrag_bis}</a></td><td class="num">${fr(r.neu.beitrag_jahr)}</td>
+      <td class="num">${r.diff === null ? "" : (r.diff * 100).toLocaleString("de-CH",{maximumFractionDigits:1, signDisplay:"always"}) + " %"}</td></tr>`).join("")}</tbody>`
+    : "<tbody><tr><td>Keine Empfänger mit zwei Perioden in diesem Bereich.</td></tr></tbody>";
+}
+fB.addEventListener("change", zeichneBeitraege);
+zeichneBeitraege();
+
+// Einmalige Ausgaben pro Jahr (unabhängig vom Zeitraum)
+(function(){
+  const js = [...jahre].reverse();
+  saeulen("chart-jahre", js.map(j => {
+    const a = D.ausgaben.filter(x => x.datum.startsWith(j) && !istBeitrag(x) && x.einmalig);
+    const v = summe(a, x => x.einmalig);
+    return {label: j, v, label_oben: chfKurz(v).replace("CHF ",""), liste: a, detailTitel: `Einmalige Ausgaben ${j}`,
+      tip: `<strong>${j}</strong><br>${chf(v)}<br>${anz(a.length, "Geschäft", "Geschäfte")}`};
+  }), 1);
+  document.getElementById("jahre-hinweis").textContent = D.letzte_sitzung ? `${D.letzte_sitzung.slice(0,4)} bis ${fmtDatum(D.letzte_sitzung)}.` : "";
+})();
+
+const RICHTUNG = {mehrkosten:"Mehrkosten", einsparung:"Einsparung", kostenneutral:"kostenneutral", offen:"offen"};
 
 function zeichne(){
   const A = D.ausgaben.filter(a => imZeitraum(a.datum));
   const V = D.vorstoesse.filter(v => imZeitraum(v.datum));
   const S = D.sitzungen.filter(imZeitraum);
-
-  document.getElementById("stand").textContent = D.letzte_sitzung
-    ? `Berücksichtigt bis zur Sitzung vom ${fmtDatum(D.letzte_sitzung)}.` : "";
+  const einm = A.filter(a => !istBeitrag(a));
+  const beitr = A.filter(istBeitrag);
 
   document.getElementById("kacheln").innerHTML = [
-    [chfKurz(summe(A, a => a.einmalig)), `einmalige und befristete Ausgaben bewilligt, ${Z.titel.replace("Jahr ","")}`],
-    [chfKurz(summe(A, a => a.jaehrlich)), "neue wiederkehrende Ausgaben, jedes Jahr"],
-    [A.length, A.length === 1 ? "Geschäft mit neuen Ausgaben" : "Geschäfte mit neuen Ausgaben"],
-    [chfKurz(summe(V, v => v.einmalig)), "Kostenfolge überwiesener Vorstösse" + (summe(V, v => v.jaehrlich) ? `, dazu ${chfKurz(summe(V, v => v.jaehrlich))} pro Jahr` : "")],
+    [chfKurz(summe(einm, a => a.einmalig)), `einmalige Ausgaben bewilligt, ${Z.kurz}`],
+    [chfKurz(summe(beitr, a => a.beitrag_jahr)), `pro Jahr: Staatsbeiträge, die ${Z.id.length === 4 ? "in diesem Jahr" : "in diesem Zeitraum"} bewilligt wurden (${anz(beitr.length, "Beitrag", "Beiträge")})`],
+    [chfKurz(summe(A, a => a.jaehrlich)), "neue unbefristete wiederkehrende Ausgaben, jedes Jahr"],
+    [A.length, A.length === 1 ? "Geschäft mit Ausgaben" : "Geschäfte mit Ausgaben"],
   ].map(([z,w]) => `<div class="kachel"><div class="zahl">${z}</div><div class="was">${esc(w)}</div></div>`).join("");
 
-  // Parteien
   const ohne = A.filter(a => !a.abstimmung).length;
   document.getElementById("abst-hinweis").textContent = ohne
-    ? (ohne === 1 ? `Für 1 von ${A.length} Geschäften in diesem Zeitraum gibt es keine elektronischen Abstimmungsdaten; es fehlt im Vergleich.`
-       : `Für ${ohne} von ${A.length} Geschäften in diesem Zeitraum gibt es keine elektronischen Abstimmungsdaten; sie fehlen im Vergleich.`) : "";
+    ? `Für ${ohne} von ${A.length} Geschäften in diesem Zeitraum gibt es keine elektronischen Abstimmungsdaten (vor Mitte 2023); ${ohne === 1 ? "es fehlt" : "sie fehlen"} im Vergleich.` : "";
   const pp = {};
   for (const p of ALLE){
-    const zu = A.filter(a => haltung(a.abstimmung, p) === "ja");
     const mit = A.filter(a => haltung(a.abstimmung, p));
+    const zu = mit.filter(a => haltung(a.abstimmung, p) === "ja");
+    const verl = mit.filter(a => minderheit(a.abstimmung, p));
     const eigene = V.filter(v => v.partei === p);
-    pp[p] = {einm: summe(zu, a => a.einmalig), jahr: summe(zu, a => a.jaehrlich), n: zu.length, m: mit.length,
-      vE: summe(eigene, v => v.einmalig), vJ: summe(eigene, v => v.jaehrlich), nvor: eigene.length,
-      nkost: eigene.filter(v => v.einmalig || v.jaehrlich).length};
+    const z = r => eigene.filter(v => v.richtung === r).length;
+    pp[p] = {einm: summe(zu, a => a.einmalig), n: zu.length, m: mit.length, verl: verl.length,
+      vor: eigene.length, mehr: z("mehrkosten"), spar: z("einsparung"), neutral: z("kostenneutral"),
+      vE: summe(eigene.filter(v => v.richtung === "mehrkosten"), v => v.einmalig), vJ: summe(eigene.filter(v => v.richtung === "mehrkosten"), v => v.jaehrlich),
+      sE: summe(eigene.filter(v => v.richtung === "einsparung"), v => v.einmalig), sJ: summe(eigene.filter(v => v.richtung === "einsparung"), v => v.jaehrlich)};
   }
   const maxE = Math.max(1, ...ALLE.map(p => pp[p].einm));
   document.getElementById("gruppen").innerHTML = D.gruppen.map(g => `
@@ -356,54 +427,55 @@ function zeichne(){
       <div class="partei"><h4>${esc(p)}</h4>
         <div class="balken" aria-hidden="true"><i style="width:${(x.einm/maxE*100).toFixed(1)}%"></i></div>
         <dl>
-          <dt>Zugestimmt, einmalig</dt><dd>${chf(x.einm)}</dd>
-          <dt>Zugestimmt, pro Jahr</dt><dd>${chf(x.jahr)}</dd>
-          <dt>Ja bei Geschäften</dt><dd>${x.n} von ${x.m}</dd>
-          <dt>Überwiesene Vorstösse</dt><dd>${x.nvor}, ${x.nkost} mit Kosten</dd>
-          <dt>Kosten Vorstösse, einmalig</dt><dd>${chf(x.vE)}</dd>
-          <dt>Kosten Vorstösse, pro Jahr</dt><dd>${chf(x.vJ)}</dd>
+          <dt>Ja in der Schlussabstimmung</dt><dd>${x.n} von ${x.m}</dd>
+          <dt>Betrag dieser Geschäfte</dt><dd>${chf(x.einm)}</dd>
+          <dt>In mind. einer Abstimmung verloren</dt><dd>${x.verl} von ${x.m}</dd>
+          <dt>Überwiesene Vorstösse</dt><dd>${x.vor}</dd>
+          <dt>davon mit Mehrkosten</dt><dd>${x.mehr}</dd>
+          <dt>davon mit Einsparung</dt><dd>${x.spar}</dd>
+          <dt>davon kostenneutral</dt><dd>${x.neutral}</dd>
         </dl>
       </div>`; }).join("")}
     </div>`).join("");
 
-  // Sitzungen
-  document.getElementById("chart-detail").innerHTML = "";
   saeulen("chart", S.map(s => {
     const a = A.filter(x => x.datum === s);
     return {label: kurzDatum(s) + (S.length > 25 ? s.slice(2,4) : ""), v: summe(a, x => x.einmalig), liste: a, detailTitel: `Sitzung vom ${fmtDatum(s)}`,
       tip: `<strong>${fmtDatum(s)}</strong><br>${chf(summe(a, x => x.einmalig))}<br>${anz(a.length, "Geschäft", "Geschäfte")}`};
   }));
 
-  // Filter Tabelle
   const fS = document.getElementById("f-sitzung"), fD = document.getElementById("f-dep");
   fS.innerHTML = `<option value="">Alle Sitzungen</option>` + [...S].reverse().filter(s => A.some(a => a.datum===s)).map(s => `<option value="${s}">${fmtDatum(s)}</option>`).join("");
   fD.innerHTML = `<option value="">Alle Departemente</option>` + [...new Set(A.map(a => a.departement).filter(Boolean))].sort().map(d => `<option>${esc(d)}</option>`).join("");
-  alleAusgaben = false;
+  alleAusgaben = false; alleVorstoesse = false;
   zeichneAusgaben(); zeichneVorstoesse();
 }
 
 let alleAusgaben = false;
 function zeichneAusgaben(){
-  const fS = document.getElementById("f-sitzung"), fD = document.getElementById("f-dep"), q = document.getElementById("f-suche").value.trim().toLowerCase();
+  const fS = document.getElementById("f-sitzung").value, fD = document.getElementById("f-dep").value, fA = document.getElementById("f-art").value;
+  const q = document.getElementById("f-suche").value.trim().toLowerCase();
   const sp = document.getElementById("f-stimm-partei").value, sh = document.getElementById("f-stimm").value;
-  const rows = D.ausgaben.filter(a => imZeitraum(a.datum) && (!fS.value || a.datum===fS.value) && (!fD.value || a.departement===fD.value)
-    && (!q || (a.titel + " " + (a.departement||"")).toLowerCase().includes(q))
-    && (!sp || haltung(a.abstimmung, sp) === sh)).sort((a,b) => b.datum.localeCompare(a.datum) || b.einmalig - a.einmalig);
+  const rows = D.ausgaben.filter(a => imZeitraum(a.datum) && (!fS || a.datum===fS) && (!fD || a.departement===fD) && (!fA || a.kategorie===fA)
+    && (!q || (a.titel + " " + (a.departement||"") + " " + (a.empfaenger||"")).toLowerCase().includes(q))
+    && (!sp || (sh === "minderheit" ? minderheit(a.abstimmung, sp) : haltung(a.abstimmung, sp) === sh)))
+    .sort((a,b) => b.datum.localeCompare(a.datum) || b.einmalig - a.einmalig);
   const sicht = alleAusgaben ? rows : rows.slice(0, 40);
-  document.getElementById("t-ausgaben").innerHTML = `<thead><tr><th>Sitzung</th><th>Geschäft</th><th class="num">Einmalig und befristet</th><th class="num">Wiederkehrend pro Jahr</th><th class="num">Ja : Nein : Enth.</th>${ALLE.map(p=>`<th class="p">${esc(p)}</th>`).join("")}</tr></thead><tbody>
-  <tr class="summe"><td colspan="2">Total ${anz(rows.length, "Geschäft", "Geschäfte")}${sp ? ` (${esc(sp)}: ${esc(sh === "enthaltung" ? "Enthaltung" : sh === "geteilt" ? "geteilt" : sh === "ja" ? "Ja" : "Nein")})` : ""}</td><td class="num">${fr(summe(rows, a => a.einmalig))}</td><td class="num">${fr(summe(rows, a => a.jaehrlich))}</td><td colspan="${ALLE.length+1}"></td></tr>
+  const shText = {nein:"Nein", ja:"Ja", enthaltung:"Enthaltung", minderheit:"in mind. einer Abstimmung verloren"}[sh];
+  document.getElementById("t-ausgaben").innerHTML = `<thead><tr><th>Sitzung</th><th>Geschäft</th><th class="num">Betrag</th><th class="num">Wiederkehrend pro Jahr</th><th class="num">Ja : Nein : Enth.</th>${ALLE.map(p=>`<th class="p">${esc(p)}</th>`).join("")}</tr></thead><tbody>
+  <tr class="summe"><td colspan="2">Total ${anz(rows.length, "Geschäft", "Geschäfte")}${sp ? ` (${esc(sp)}: ${esc(shText)})` : ""}</td><td class="num">${fr(summe(rows, a => a.einmalig))}</td><td class="num">${fr(summe(rows, a => a.jaehrlich))}</td><td colspan="${ALLE.length+1}"></td></tr>
   ${sicht.map(a => `<tr><td>${kurzDatum(a.datum)}${a.datum.slice(0,4)}</td>
-    <td class="g"><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.titel)}</a><br><span class="klein">${esc(a.departement||"")}${a.darlehen ? ` · Darlehen ${fr(a.darlehen)} (nicht im Total)` : ""}${a.posten.some(p=>p.art==="befristet") ? " · befristet: " + a.posten.filter(p=>p.art==="befristet").map(p=>`${fr(p.jahresbetrag)} pro Jahr${p.jahre?`, ${p.jahre} Jahre`:""}`).join(", ") : ""}${a.bemerkung ? " · " + esc(a.bemerkung) : ""}</span></td>
+    <td class="g"><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.titel)}</a><br><span class="klein">${istBeitrag(a) ? `<span class="art">Staatsbeitrag</span> ${a.beitrag_von}–${a.beitrag_bis}, ${fr(a.beitrag_jahr)} pro Jahr · ` : ""}${esc(a.bereich||"")}${a.departement ? " · " + esc(a.departement) : ""}${a.darlehen ? ` · Darlehen ${fr(a.darlehen)} (nicht im Total)` : ""}${a.bemerkung ? " · " + esc(a.bemerkung) : ""}</span>${abstListe(a)}</td>
     <td class="num">${a.einmalig ? `<a href="${esc(a.beschluss)}" target="_blank" rel="noopener">${fr(a.einmalig)}</a>` : ""}</td>
     <td class="num">${a.jaehrlich ? fr(a.jaehrlich) : ""}</td>
     <td class="num">${a.abstimmung ? `${a.abstimmung.ja} : ${a.abstimmung.nein} : ${a.abstimmung.enthaltung ?? 0}` : '<span class="klein">k. A.</span>'}</td>
-    ${ALLE.map(p=>`<td class="p">${chip(a.abstimmung,p)}</td>`).join("")}</tr>`).join("")}</tbody>`;
+    ${ALLE.map(p=>`<td class="p">${a.abstimmung ? chipV(a.abstimmung,p) + (minderheit(a.abstimmung,p) && !verloren(a.abstimmung,p) ? '<br><span class="klein" title="in einer anderen Abstimmung zum Geschäft unterlegen">verloren*</span>' : "") : '<span class="klein">k. A.</span>'}</td>`).join("")}</tr>`).join("")}</tbody>`;
   document.getElementById("mehr-ausgaben").innerHTML = rows.length > 40
     ? `<button class="link" id="mehr-a">${alleAusgaben ? "Weniger anzeigen" : `Alle ${rows.length} Geschäfte anzeigen`}</button>` : "";
   const b = document.getElementById("mehr-a"); if (b) b.onclick = () => { alleAusgaben = !alleAusgaben; zeichneAusgaben(); };
 }
 document.getElementById("f-stimm-partei").insertAdjacentHTML("beforeend", ALLE.map(p => `<option>${esc(p)}</option>`).join(""));
-["f-sitzung","f-dep","f-stimm-partei","f-stimm"].forEach(id => document.getElementById(id).addEventListener("change", () => { alleAusgaben = false; zeichneAusgaben(); }));
+["f-sitzung","f-dep","f-art","f-stimm-partei","f-stimm"].forEach(id => document.getElementById(id).addEventListener("change", () => { alleAusgaben = false; zeichneAusgaben(); }));
 document.getElementById("f-suche").addEventListener("input", () => { alleAusgaben = false; zeichneAusgaben(); });
 
 const urh = x => `${esc(x.urheber||"")}${x.partei?` (${esc(x.partei)})`:""}${x.miturheber && x.miturheber.length ? `<br><span class="klein">mit ${x.miturheber.map(m=>esc(m.name)+(m.partei?` (${esc(m.partei)})`:"")).join(", ")}</span>` : ""}`;
@@ -412,25 +484,28 @@ fP.innerHTML = `<option value="alle">Alle Parteien</option>`
   + D.gruppen.map(g=>`<option value="g:${g.id}">${esc(g.titel)}</option>`).join("")
   + ALLE.map(p=>`<option value="p:${esc(p)}">${esc(p)}</option>`).join("");
 let alleVorstoesse = false;
-const STATUS = {bewilligt:"bewilligt", beziffert:"beziffert", "geschätzt":"geschätzt", offen:"offen"};
+function betragV(x){
+  const vz = x.richtung === "einsparung" ? "−" : "";
+  return [x.einmalig ? vz + fr(x.einmalig) : "", x.jaehrlich ? vz + fr(x.jaehrlich) + " pro Jahr" : ""].filter(Boolean).join("<br>");
+}
 function zeichneVorstoesse(){
-  const v = fP.value, mitKosten = document.getElementById("f-kosten").value === "mit";
+  const v = fP.value, r = document.getElementById("f-richtung").value;
   const ok = x => v==="alle" ? true : v.startsWith("g:") ? D.gruppen.find(g=>g.id===v.slice(2)).parteien.includes(x.partei) : x.partei === v.slice(2);
-  const rows = D.vorstoesse.filter(x => imZeitraum(x.datum) && ok(x) && (!mitKosten || x.einmalig || x.jaehrlich))
-    .sort((a,b)=>b.datum.localeCompare(a.datum));
+  const rows = D.vorstoesse.filter(x => imZeitraum(x.datum) && ok(x) && (!r || x.richtung === r)).sort((a,b)=>b.datum.localeCompare(a.datum));
   const sicht = alleVorstoesse ? rows : rows.slice(0,30);
-  document.getElementById("t-vorstoesse").innerHTML = rows.length ? `<thead><tr><th>Sitzung</th><th>Vorstoss</th><th>Eingereicht von</th><th class="num">Einmalig</th><th class="num">Pro Jahr</th><th>Kosten</th></tr></thead><tbody>
-    <tr class="summe"><td colspan="3">Total ${anz(rows.length, "Vorstoss", "Vorstösse")}</td><td class="num">${fr(summe(rows, x => x.einmalig))}</td><td class="num">${fr(summe(rows, x => x.jaehrlich))}</td><td></td></tr>
+  const zaehl = k => rows.filter(x => x.richtung === k).length;
+  document.getElementById("t-vorstoesse").innerHTML = rows.length ? `<thead><tr><th>Sitzung</th><th>Vorstoss</th><th>Eingereicht von</th><th>Kostenfolge</th><th class="num">Betrag</th></tr></thead><tbody>
+    <tr class="summe"><td colspan="3">Total ${anz(rows.length, "Vorstoss", "Vorstösse")}: ${zaehl("mehrkosten")} mit Mehrkosten, ${zaehl("einsparung")} mit Einsparung, ${zaehl("kostenneutral")} kostenneutral, ${zaehl("offen")} offen</td><td></td><td></td></tr>
     ${sicht.map(x=>`<tr><td>${kurzDatum(x.datum)}${x.datum.slice(0,4)}</td><td class="g"><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titel)}</a><br><span class="klein">${esc(x.typ)}, ${esc(x.vermerk)}</span></td><td>${urh(x)}</td>
-      <td class="num">${x.einmalig ? fr(x.einmalig) : ""}</td><td class="num">${x.jaehrlich ? fr(x.jaehrlich) : ""}</td>
-      <td><span class="chip ${x.status==="bewilligt"?"nein":x.status==="offen"?"geteilt":"enthaltung"}">${esc(STATUS[x.status]||x.status)}</span>${x.quelle_url ? `<br><a class="klein" href="${esc(x.quelle_url)}" target="_blank" rel="noopener" title="${esc(x.quelle||"")}">Quelle</a>` : ""}${x.bemerkung?`<br><span class="klein">${esc(x.bemerkung)}</span>`:""}</td></tr>`).join("")}</tbody>`
+      <td><span class="chip r-${x.richtung}">${esc(RICHTUNG[x.richtung]||x.richtung)}</span>${x.quelle_url ? `<br><a class="klein" href="${esc(x.quelle_url)}" target="_blank" rel="noopener">Quelle</a>` : ""}${x.bemerkung?`<br><span class="klein">${esc(x.bemerkung)}</span>`:""}</td>
+      <td class="num">${betragV(x)}</td></tr>`).join("")}</tbody>`
     : "<tbody><tr><td>Keine Vorstösse in dieser Auswahl.</td></tr></tbody>";
   document.getElementById("mehr-vorstoesse").innerHTML = rows.length > 30
     ? `<button class="link" id="mehr-v">${alleVorstoesse ? "Weniger anzeigen" : `Alle ${rows.length} Vorstösse anzeigen`}</button>` : "";
   const b = document.getElementById("mehr-v"); if (b) b.onclick = () => { alleVorstoesse = !alleVorstoesse; zeichneVorstoesse(); };
 }
-document.getElementById("f-kosten").addEventListener("change", () => { alleVorstoesse = false; zeichneVorstoesse(); });
 fP.addEventListener("change", () => { alleVorstoesse = false; zeichneVorstoesse(); });
+document.getElementById("f-richtung").addEventListener("change", () => { alleVorstoesse = false; zeichneVorstoesse(); });
 
 fZ.addEventListener("change", () => { Z = ZEITRAEUME.find(z => z.id === fZ.value); zeichne(); });
 zeichne();
