@@ -356,8 +356,8 @@ function zeichneBeitraege(){
     `Vor 2021 fehlen Beiträge, die schon vor 2017 bewilligt wurden. ${HEUTE_JAHR + 1} enthält nur, was bereits bewilligt ist.`;
   // Periodenvergleich
   const nachEmpf = {};
-  for (const a of B.filter(a => a.empfaenger)) {
-    const k = a.empfaenger.toLowerCase().replace(/[^a-z0-9äöüé]+/g, " ").trim();
+  for (const a of B.filter(a => a.empfaenger_key)) {
+    const k = a.empfaenger_key;
     (nachEmpf[k] = nachEmpf[k] || []).push(a);
   }
   const rows = Object.values(nachEmpf).filter(l => l.length >= 2).map(l => {

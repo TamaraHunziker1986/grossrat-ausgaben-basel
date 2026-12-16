@@ -365,29 +365,71 @@ def bereich_von(text, departement):
             "BVD": "Verkehr und Umwelt"}.get((departement or "").strip(), "Übrige")
 
 
+BEITRAG_TITEL = re.compile(r"Staatsbeitr|Globalbeitr|Leistungsauftrag|Leistungsvereinbarung|Finanzhilfe|Betriebsbeitr|"
+                           r"Betriebskostenbeitr|Fachausschuss|Kulturpauschale|Kunstkredit|Kulturvermittlung|Quartierarbeit|"
+                           r"Clubförderung|gemeinwirtschaftlichen|Programmvereinbarung|Programm- und Strukturförderung|"
+                           r"Staatsbeitragsverhältnis|Regionalpolitik|Massnahmenprogramm|Programm zur", re.I)
+KEIN_BEITRAG_TITEL = re.compile(r"Umgestaltung|Neugestaltung|Aufwertung|Darlehen|Lohngesetz|Teilrevision des|Kanton Jura|"
+                                r"Abgeltung der direkten Mehr|Denkmalsubvention|Erhöhung der Verkehrssicherheit|Neubau|Sanierung", re.I)
+EMPF_STOPP = (r" und betreffend| für den Zeitraum| für die Leistungsperiode| für die Leistungsauftragsperiode| für die Jahre| für die Periode|"
+              r" in den Jahren| für das Jahr| für die Errichtung| für das Angebot| für die Angebote| für die Bereiche|"
+              r" für die Elternberatung| zur Durchführung| für den Betrieb| für die Beitragsperiode| für \d|,| \(|;| 20\d\d|$")
+EMPF_ALIAS = {"theatergenossenschaft basel": "theater basel", "sinfonieorchester basel": "sinfonieorchester basel",
+              "s am schweizerisches architekturmuseum": "schweizerisches architekturmuseum",
+              "verein für das jüdische museum der schweiz": "jüdische museum der schweiz",
+              "musik akademie basel": "musik akademie basel", "basler madrigalisten schweizer kammerchor": "basler madrigalisten",
+              "erlen verein": "erlen basel", "erlen": "erlen basel", "stiftung rheinleben": "rheinleben",
+              "frauenberatungsstelle von familea": "frauenberatungsstelle familea",
+              "frauenberatungsstelle der familea": "frauenberatungsstelle familea",
+              "für das jüdische museum der schweiz": "jüdische museum der schweiz",
+              "pro senectute beider basel für das alter": "pro senectute beider basel"}
+
+
 def empfaenger_von(titel):
-    t = re.sub(r"\s+", " ", titel)
-    m = re.search(r"(?:Staatsbeitr\w*|Finanzhilfe|Globalbeitr\w*|Beitr\w* |Leistungsauftrag|Subvention\w*|Abgeltung\w*)"
-                  r"(?:[^,]*?)\b(?:an|zugunsten|für) (?:den |die |das |dem |der )?(.+?)"
-                  r"(?: für die Jahre| für die Periode| in den Jahren| für das Jahr| für \d|,| \(| 20\d\d|$)", t)
-    if not m:
-        return None
-    e = m.group(1).strip(" .«»\"")
-    e = re.sub(r"^(Verein|Stiftung|Genossenschaft|Verband|Gesellschaft)\s+", "", e, flags=re.I)
-    return e[:80] if len(e) > 2 else None
+    t = re.sub(r"\s+", " ", titel).replace("«", "").replace("»", "").replace('"', "")
+    t = re.sub(r"^(Ratschlag|Bericht|Ausgabenbericht|Schreiben des RR)( betreffend| zum Ratschlag betreffend| zur| für)?\s*", "", t)
+    e = None
+    m = re.search(r"(?:Staatsbeitr\w*|Finanzhilfe\w*|Globalbeitr\w*|Betriebsbeitr\w*|Leistungsauftrag|Subvention\w*)"
+                  r"(?:[^,;:]*?)\b(?:an|zugunsten|für) (?:den |die |das |dem |der )?(.+?)(?=" + EMPF_STOPP + ")", t)
+    if m:
+        e = m.group(1).strip(" .")
+    if not e or re.fullmatch(r"Jahre|Leistungs\w*periode|Zeitraum|Projekt.*|präventive.*|aufsuchende.*|.*Trägerschaften.*", e, re.I):
+        m2 = re.match(r"([A-ZÄÖÜ][^:;]{3,70}?)(?: \([^)]*\))?\s*[:;]", t)
+        e = m2.group(1).strip() if m2 else None
+    if not e:
+        return None, None
+    e = re.sub(r"^(den |die |das )", "", e)
+    key = re.sub(r"\([^)]*\)", "", e.lower())
+    key = re.sub(r"^(verein|stiftung|genossenschaft|gesellschaft des|unternehmen|die|das|den)\s+", "", key)
+    key = re.sub(r"\b(ag|verein)\b", "", key)
+    key = re.sub(r"[^a-z0-9äöüéè]+", " ", key).strip()
+    key = EMPF_ALIAS.get(key, key)
+    return e[:80], key
+
+
+MONATE = "Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember"
 
 
 def laufzeit(text, datum):
-    """Beitragsjahre aus dem Text (z. B. «für die Jahre 2026–2029», «1.8.2023 bis 31.7.2027»)."""
+    """Beitragsjahre aus dem Text (z. B. «für die Jahre 2026–2029», «1. August 2023 bis 31. Juli 2027»)."""
     t = re.sub(r"\s+", " ", text)
-    m = re.search(r"(\d{1,2}\.\s*\d{1,2}\.\s*)?(20\d\d)\s*(?:-|–|bis(?: und mit)?|und)\s*(?:\d{1,2}\.\s*\d{1,2}\.\s*)?(20\d\d)", t)
+    m = re.search(r"(?:\d{1,2}\.\s*(?:\d{1,2}\.|(?:" + MONATE + r"))?\s*|(?:" + MONATE + r")\s+)?(20\d\d)\s*(?:/\d\d)?\s*"
+                  r"(?:-|–|bis(?: und mit)?|und)\s*(\d{1,2}\.\s*(?:\d{1,2}\.|(?:" + MONATE + r"))?\s*|(?:" + MONATE + r")\s+)?(20\d\d)", t)
     if m:
-        a, b = int(m.group(2)), int(m.group(3))
-        start = (m.group(1) or "").replace(" ", "")
-        if start and start not in ("1.1.", "01.01."):
-            b -= 1  # Saison oder Schuljahr (z. B. 1.8.2023 bis 31.7.2027 = vier Jahre)
+        a, b = int(m.group(1)), int(m.group(3))
+        ende = (m.group(2) or "").strip()
+        if ende and not re.search(r"12\.|Dezember", ende):
+            b -= 1  # Saison oder Schuljahr (z. B. 1. August 2023 bis 31. Juli 2027 = vier Jahre)
         if 0 <= b - a < 12:
             return a, b
+    m = re.search(r"\b(20\d\d)\s*[-–]\s*(\d\d)\b(?!\d|\.)", t)
+    if m:
+        a = int(m.group(1)); b = 2000 + int(m.group(2))
+        if 0 <= b - a < 12:
+            return a, b
+    m = re.search(r"für das Jahr (20\d\d)", t)
+    if m:
+        return int(m.group(1)), int(m.group(1))
     return None
 
 
@@ -762,7 +804,9 @@ def main():
             continue
         dep = re.sub(r"^\d+\s*", "", g.get("departement_ges") or "") or None
         text_alle = v["titel_ges"] + " " + " ".join(p["quelle"] for p in posten)
-        beitrag = bool(BEITRAG.search(text_alle)) and not re.search(r"Investition|Neubau|Sanierung|Umbau|Erneuerung", v["titel_ges"], re.I)
+        beitrag = bool(BEITRAG_TITEL.search(v["titel_ges"])) and not KEIN_BEITRAG_TITEL.search(v["titel_ges"])
+        empf, empf_key = empfaenger_von(v["titel_ges"]) if beitrag else (None, None)
+        bereich = bereich_von(v["titel_ges"], None) if bereich_von(v["titel_ges"], None) != "Übrige" else bereich_von(text_alle, dep)
         lz = laufzeit(v["titel_ges"], datum) or laufzeit(" ".join(p["quelle"] for p in posten), datum)
         jahre_lz = (lz[1] - lz[0] + 1) if lz else next((p["jahre"] for p in posten if p.get("jahre")), None)
         beitrag_jahr = round(einm / jahre_lz) if beitrag and jahre_lz else (einm if beitrag else 0)
@@ -770,13 +814,13 @@ def main():
         bis = lz[1] if lz else ((von + (jahre_lz or 1) - 1) if beitrag else None)
         if beitrag:
             pruef.append(f"→ Staatsbeitrag: {von}–{bis}, Fr. {beitrag_jahr:,} pro Jahr".replace(",", "'")
-                         + f", Bereich {bereich_von(text_alle, dep)}, Empfänger {empfaenger_von(v['titel_ges'])}"
+                         + f", Bereich {bereich}, Empfänger {empf}"
                          + ("" if lz else " (Laufzeit nicht im Text gefunden)"))
         eintrag = {
             "signatur": sig, "datum": datum, "titel": v["titel_ges"], "typ": v.get("ga_rr_gr"),
             "kategorie": "beitrag" if beitrag else "einmalig", "beitrag_jahr": beitrag_jahr,
             "beitrag_von": von if beitrag else None, "beitrag_bis": bis if beitrag else None,
-            "bereich": bereich_von(text_alle, dep), "empfaenger": empfaenger_von(v["titel_ges"]) if beitrag else None,
+            "bereich": bereich, "empfaenger": empf, "empfaenger_key": empf_key,
             "departement": dep, "url": v.get("url_ges") or g.get("url_ges"),
             "beschluss": url, "posten": posten, "einmalig": einm, "jaehrlich": jaehrl, "darlehen": darlehen(posten),
             "korrigiert": korr, "bemerkung": bem, "abstimmung": abst,
