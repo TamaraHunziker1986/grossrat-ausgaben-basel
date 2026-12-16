@@ -136,13 +136,14 @@ footer strong{font-family:Jost,Arial,sans-serif;font-size:17px}
 <main class="wrap">
   <section id="stimmverhalten">
     <h2>Stimmverhalten</h2>
-    <p class="lead">Wie oft hat die Mehrheit der FDP-Fraktion gleich gestimmt wie die Mehrheit einer anderen Fraktion? Als Haltung einer Fraktion gilt die häufigste Stimme ihrer Mitglieder: Ja, Nein oder Enthaltung. Gleiche Haltung heisst also auch: beide haben sich mehrheitlich enthalten.</p>
-    <div class="legende"><span><i style="background:var(--fdp)"></i>FDP stimmt gleich wie …</span><span><i style="background:var(--ldp)"></i>LDP stimmt gleich wie …</span></div>
-    <div class="bars" id="bars-ueberein"></div>
-    <div class="zwei" style="margin-top:28px">
-      <div class="box"><h3>Geschlossenheit</h3><p class="klein">Anteil der Abstimmungen, in denen alle anwesenden Mitglieder der Fraktion gleich gestimmt haben, Enthaltungen eingeschlossen.</p><dl id="dl-geschlossen"></dl></div>
-      <div class="box"><h3>Auf der Seite der Mehrheit</h3><p class="klein">Anteil der Abstimmungen, in denen die Fraktionsmehrheit so gestimmt hat, wie der Rat entschieden hat.</p><dl id="dl-gewinner"></dl></div>
-    </div>
+    <p class="lead">Als Haltung einer Fraktion gilt in jeder Abstimmung die häufigste Stimme ihrer Mitglieder: Ja, Nein oder Enthaltung. Die Tabellen zeigen beide Legislaturen nebeneinander, unabhängig von der Auswahl oben, damit die Entwicklung sichtbar wird.</p>
+    <div class="box" id="fdp-ldp-box" style="margin-bottom:24px"></div>
+    <h3 class="unter">Übereinstimmung mit den anderen Fraktionen</h3>
+    <p class="klein">Anteil der Abstimmungen, in denen FDP bzw. LDP gleich gestimmt hat wie die jeweilige Fraktion. «±» ist die Veränderung in Prozentpunkten von 2021–2025 zur laufenden Legislatur.</p>
+    <div class="tabelle"><table id="t-ueberein"></table></div>
+    <h3 class="unter">Geschlossenheit und Mehrheitsseite</h3>
+    <p class="klein">Geschlossenheit: Anteil der Abstimmungen, in denen alle anwesenden Mitglieder der Fraktion gleich gestimmt haben, Enthaltungen eingeschlossen. Mehrheitsseite: Anteil der Abstimmungen, in denen die Fraktionsmehrheit so gestimmt hat, wie der Rat entschieden hat.</p>
+    <div class="tabelle"><table id="t-geschlossen"></table></div>
   </section>
 
   <section id="differenzen">
@@ -308,21 +309,29 @@ function zeichneKacheln(){
 }
 
 function zeichneStimmverhalten(){
-  const rows = D.parteien.filter(q => q !== "FDP" && q !== "LDP");
-  const ff = paar(s => s.ueberein.FDP.LDP);
-  let html = barPaar("FDP und LDP", pct(...ff), undefined, `${ff[0]} von ${ff[1]}`);
-  html += rows.map(q => {
-    const f = paar(s => s.ueberein.FDP[q]), l = paar(s => s.ueberein.LDP[q]);
-    if (!f[1] && !l[1]) return "";
-    return barPaar(q === "Mitte" ? "Mitte-EVP" : q, pct(...f), pct(...l), `FDP: ${f[0]} von ${f[1]}`, `LDP: ${l[0]} von ${l[1]}`);
-  }).join("");
-  document.getElementById("bars-ueberein").innerHTML = html;
-  const dl = (id, key) => {
-    document.getElementById(id).innerHTML = '<dt class="kopfzeile">Fraktion</dt><dd class="kopfzeile">Anteil</dd><dd class="kopfzeile">Abst.</dd>' +
-      D.parteien.filter(p => paar(s => s[key][p])[1]).map(p => { const v = paar(s => s[key][p]); const st = (p==="FDP"||p==="LDP") ? ' style="color:var(--blau)"' : "";
-        return `<dt${st}>${p==="FDP"||p==="LDP" ? "<b>"+p+"</b>" : (p==="Mitte" ? "Mitte-EVP" : p)}</dt><dd>${fp(pct(...v))}</dd><dd class="klein">${zahl(v[1])}</dd>`; }).join("");
-  };
-  dl("dl-geschlossen", "geschlossen"); dl("dl-gewinner", "gewinner");
+  const LG = D.legislaturen.map(l => l.id);
+  const lab = id => id === LG[0] ? "2021–2025" : "seit 2025";
+  const wert = (id, f) => { const s = D.abstimmungen[id]; const v = s ? f(s) : null; return v && v[1] ? pct(v[0], v[1]) : null; };
+  const delta = (a, b) => (a == null || b == null) ? "" : (() => { const d = Math.round((b - a)*10)/10;
+    return `<span class="${d >= 0 ? "diff-pos" : "diff-neg"}">${d > 0 ? "+" : ""}${d.toLocaleString("de-CH",{minimumFractionDigits:1,maximumFractionDigits:1})}</span>`; })();
+  const name = q => q === "Mitte" ? "Mitte-EVP" : q;
+  // FDP und LDP untereinander
+  const fl = LG.map(id => wert(id, s => s.ueberein.FDP.LDP)), n = LG.map(id => (D.abstimmungen[id]||{}).ueberein?.FDP?.LDP?.[1] || 0);
+  document.getElementById("fdp-ldp-box").innerHTML = `<h3>FDP und LDP untereinander</h3>
+    <p>In <b>${fp(fl[0])}</b> der Abstimmungen 2021–2025 hatten FDP und LDP die gleiche Haltung (${zahl(n[0])} Abstimmungen), seit 2025 in <b>${fp(fl[1])}</b> (${zahl(n[1])} Abstimmungen). Veränderung: ${delta(fl[0], fl[1]) || "–"} Prozentpunkte.</p>`;
+  // andere Fraktionen
+  const rows = D.parteien.filter(q => q !== "FDP" && q !== "LDP" && LG.some(id => (D.abstimmungen[id]?.ueberein?.FDP?.[q]||[0,0])[1]));
+  const zelle = (p, q) => { const v = LG.map(id => wert(id, s => s.ueberein[p][q])); return `<td class="num">${fp(v[0])}</td><td class="num">${fp(v[1])}</td><td class="num">${delta(v[0], v[1])}</td>`; };
+  const sortWert = q => wert(LG.at(-1), s => s.ueberein.FDP[q]) ?? 0;
+  document.getElementById("t-ueberein").innerHTML =
+    `<thead><tr><th>Fraktion</th><th class="num">FDP ${lab(LG[0])}</th><th class="num">FDP ${lab(LG[1])}</th><th class="num">±</th><th class="num">LDP ${lab(LG[0])}</th><th class="num">LDP ${lab(LG[1])}</th><th class="num">±</th></tr></thead><tbody>` +
+    rows.sort((a,b) => sortWert(b) - sortWert(a)).map(q => `<tr><td>${esc(name(q))}</td>${zelle("FDP", q)}${zelle("LDP", q)}</tr>`).join("") + "</tbody>";
+  // Geschlossenheit und Mehrheitsseite
+  const gz = (key, p) => { const v = LG.map(id => wert(id, s => s[key][p])); return `<td class="num">${fp(v[0])}</td><td class="num">${fp(v[1])}</td><td class="num">${delta(v[0], v[1])}</td>`; };
+  const alle = D.parteien.filter(p => LG.some(id => (D.abstimmungen[id]?.geschlossen?.[p]||[0,0])[1]));
+  document.getElementById("t-geschlossen").innerHTML =
+    `<thead><tr><th>Fraktion</th><th class="num">Geschlossen ${lab(LG[0])}</th><th class="num">${lab(LG[1])}</th><th class="num">±</th><th class="num">Mehrheitsseite ${lab(LG[0])}</th><th class="num">${lab(LG[1])}</th><th class="num">±</th></tr></thead><tbody>` +
+    alle.map(p => { const b = p === "FDP" || p === "LDP"; return `<tr${b ? ' style="background:#f3f7fc"' : ""}><td>${b ? "<b>"+p+"</b>" : esc(name(p))}</td>${gz("geschlossen", p)}${gz("gewinner", p)}</tr>`; }).join("") + "</tbody>";
 }
 
 let diffLimit = 40;
