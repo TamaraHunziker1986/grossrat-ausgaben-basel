@@ -301,7 +301,7 @@ function saeulen(id, items, labelEvery){
     const waehle = () => {
       const war = s.classList.contains("aktiv");
       el.querySelectorAll(".s").forEach(o => o.classList.remove("aktiv"));
-      if (war || !x.liste) { det.innerHTML = ""; return; }
+      if (war || !x.liste || !x.liste.length) { det.innerHTML = ""; return; }
       s.classList.add("aktiv");
       det.innerHTML = detailTabelle(x.detailTitel || x.label, x.liste, x.betragSpalte);
       det.querySelector("button").onclick = () => { s.classList.remove("aktiv"); det.innerHTML = ""; };
@@ -400,7 +400,7 @@ function zeichne(){
 
   document.getElementById("kacheln").innerHTML = [
     [chfKurz(summe(einm, a => a.einmalig)), `einmalige Ausgaben bewilligt, ${Z.kurz}`],
-    [chfKurz(summe(beitr, a => a.beitrag_jahr)), `pro Jahr: Staatsbeiträge, die ${Z.id.length === 4 ? "in diesem Jahr" : "in diesem Zeitraum"} bewilligt wurden (${anz(beitr.length, "Beitrag", "Beiträge")})`],
+    [chfKurz(summe(beitr, a => a.einmalig)), `Staatsbeiträge bewilligt, ${Z.kurz} (${anz(beitr.length, "Beitrag", "Beiträge")} über mehrere Jahre, Betrag pro Jahr in der Grafik unten)`],
     [chfKurz(summe(A, a => a.jaehrlich)), "neue unbefristete wiederkehrende Ausgaben, jedes Jahr"],
     [A.length, A.length === 1 ? "Geschäft mit Ausgaben" : "Geschäfte mit Ausgaben"],
   ].map(([z,w]) => `<div class="kachel"><div class="zahl">${z}</div><div class="was">${esc(w)}</div></div>`).join("");
