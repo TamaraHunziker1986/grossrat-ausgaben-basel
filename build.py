@@ -346,6 +346,8 @@ BEITRAG = re.compile(r"Staatsbeitr|Globalbeitr|Leistungsauftrag|Leistungsvereinb
                      r"Betriebsbeitr|Programmvereinbarung|Betriebssubvention|Defizitbeitr|Beiträge? an (den|die|das)\b|"
                      r"Beitrag (an|für) (den|die|das)\b|Abgeltung", re.I)
 BEREICHE = [
+    ("Soziales", r"Kinder- und Jugendarbeit|Kinderbetreuung|Quartiertreff|Quartierarbeit"),
+    ("Gesundheit", r"Spital|Spitäler|Gesundheit|Psychiatr|Klinik|UKBB|Felix Platter|Spitex|Sucht|Palliativ"),
     ("Kultur", r"Kultur|Theater|Museum|Musik|Kunst|Orchester|Sinfonie|Jazz|Festival|Kaserne|Literatur|Film|Tanz|Ballett|"
                r"Oper|Bibliothek|Rockförder|Fondation|Kunsthalle|Kammerorchester|Chor\b|Basel Sinfonietta|Gare du Nord"),
     ("Bildung und Forschung", r"Universit|Hochschul|FHNW|Schul|Bildung|Berufsbildung|Forschung|Tropen|TPH|Weiterbildung"),
@@ -353,7 +355,7 @@ BEREICHE = [
     ("Soziales", r"Sozial|Familie|Jugend|Kinder|Integration|Frauen|Beratung|Asyl|Behindert|Alter\b|Senior|Wohnen|Obdach|"
                  r"Gassenküche|Opferhilfe|Gleichstellung"),
     ("Verkehr und Umwelt", r"BVB|Verkehr|ÖV|öffentlichen Verkehr|Velo|Tram|Bus\b|Energie|Klima|Umwelt|Natur|Stadtgärtnerei"),
-    ("Wirtschaft und Standort", r"Wirtschaft|Standort|Innovation|Messe|Tourismus|Regio|Start-up|Gewerbe"),
+    ("Wirtschaft und Standort", r"\bWirtschaft|Standort|Innovation|Messe|Tourismus|Regio|Start-up|Gewerbe"),
 ]
 
 
@@ -368,7 +370,7 @@ def bereich_von(text, departement):
 BEITRAG_TITEL = re.compile(r"Staatsbeitr|Globalbeitr|Leistungsauftrag|Leistungsvereinbarung|Finanzhilfe|Betriebsbeitr|"
                            r"Betriebskostenbeitr|Fachausschuss|Kulturpauschale|Kunstkredit|Kulturvermittlung|Quartierarbeit|"
                            r"Clubförderung|gemeinwirtschaftlichen|Programmvereinbarung|Programm- und Strukturförderung|"
-                           r"Staatsbeitragsverhältnis|Regionalpolitik|Massnahmenprogramm|Programm zur", re.I)
+                           r"Staatsbeitragsverhältnis|Regionalpolitik|Programm zur", re.I)
 KEIN_BEITRAG_TITEL = re.compile(r"Umgestaltung|Neugestaltung|Aufwertung|Darlehen|Lohngesetz|Teilrevision des|Kanton Jura|"
                                 r"Abgeltung der direkten Mehr|Denkmalsubvention|Erhöhung der Verkehrssicherheit|Neubau|Sanierung", re.I)
 EMPF_STOPP = (r" und betreffend| für den Zeitraum| für die Leistungsperiode| für die Leistungsauftragsperiode| für die Jahre| für die Periode|"
@@ -394,7 +396,7 @@ def empfaenger_von(titel):
     if m:
         e = m.group(1).strip(" .")
     if not e or re.fullmatch(r"Jahre|Leistungs\w*periode|Zeitraum|Projekt.*|präventive.*|aufsuchende.*|.*Trägerschaften.*", e, re.I):
-        m2 = re.match(r"([A-ZÄÖÜ][^:;]{3,70}?)(?: \([^)]*\))?\s*[:;]", t)
+        m2 = re.match(r"([A-ZÄÖÜ][^:;,]{3,70}?)(?: \([^)]*\))?\s*[:;,]", t)
         e = m2.group(1).strip() if m2 else None
     if not e:
         return None, None
