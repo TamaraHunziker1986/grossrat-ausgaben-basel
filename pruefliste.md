@@ -110,7 +110,7 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100385/000000385123.pdf
 - befristet: Fr. 300'000  
   «Fr. 70‘000 Für zusätzliche projektbezogene Leistungen für die Quartiertreffpunkte, Stadtteilsekretariate und die Quartierkoordination werden in den Jahren 2017 bis 2019 Ausgaben in der Höhe von gesamthaft Fr. 300‘000 (Fr. 100‘000 p.a.) bewilligt.»
 
-→ Staatsbeitrag: 2017–2019' Fr. 1'954'000 pro Jahr, Bereich Kultur, Empfänger Betrieb von 15 Quartiertreffpunkten
+→ Staatsbeitrag: 2017–2019' Fr. 1'954'000 pro Jahr, Bereich Soziales, Empfänger Betrieb von 15 Quartiertreffpunkten
 ## 2017-02-08 16.1506 Ratschlag zur Motion Sibylle Benz und Konsorten betreffend gesetzlichen Verankerung der Nachqualifizierungsmöglichkeit für Kindergartenlehrpersonen - Entwurf für die Anpassung des Schulgesetzes
 Beschluss: https://grosserrat.bs.ch/dokumente/100385/000000385235.pdf
 - keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
@@ -631,7 +631,7 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100388/000000388621.pdf
 - einmalig: Fr. 4'171'120  
   «Für die beiden aufsuchenden Angebote „Home Treatment bei High Utilizer“ und „Home Treatment bei Übergangsbehandlung nach stationärer Behandlung“ der Universitären Psychiatrischen Kliniken Basel werden für den Zeitraum 2019 bis 2021 Ausgaben von Fr. 4‘171‘120 bewilligt.»
 
-→ Staatsbeitrag: 2018–2021' Fr. 1'042'780 pro Jahr, Bereich Bildung und Forschung, Empfänger None
+→ Staatsbeitrag: 2018–2021' Fr. 1'042'780 pro Jahr, Bereich Gesundheit, Empfänger None
 ## 2018-11-14 18.0850 Ausgabenbericht betreffend Realisierung des Landschaftsparks Parc des Carrières zwischen Basel, Allschwil, Hégenheim und Saint-Louis
 Beschluss: https://grosserrat.bs.ch/dokumente/100388/000000388619.pdf
 - einmalig: Fr. 450'000  
@@ -784,7 +784,7 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100388/000000388869.pdf
 - befristet: Fr. 11'655'000  
   «- Ausgaben von Fr. 11‘655‘000 (jährlich Fr. 3‘885‘000) für die ungedeckten Kosten der baselstädtischen Spitäler (ohne UKBB) im spitalambulanten Bereich für die Jahre 2019, 2020 und 2021.»
 
-→ Staatsbeitrag: 2019–2021' Fr. 58'635'000 pro Jahr, Bereich Wirtschaft und Standort, Empfänger None
+→ Staatsbeitrag: 2019–2021' Fr. 58'635'000 pro Jahr, Bereich Gesundheit, Empfänger None
 ## 2018-12-20 18.1196 Bericht zum Ratschlag betreffend Rahmenausgabenbewilligung für die Finanzierung der gemeinwirtschaftlichen und ungedeckten Leistungen im Universitären Zentrum für Zahnmedizin Basel (UZB) für die Jahre 2019 - 2021
 Beschluss: https://grosserrat.bs.ch/dokumente/100388/000000388871.pdf
 - einmalig: Fr. 10'380'000  
@@ -825,7 +825,7 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100388/000000388965.pdf
 - befristet: Fr. 21'429'000  
   «Der Regierungsrat wird ermächtigt, für die gemeinwirtschaftlichen und ungedeckten Leistungen im Universitäts-Kinderspital beider Basel (UKBB) für die Jahre 2019 bis 2021 Ausgaben von insgesamt Fr. 21‘429‘000 (jährlich Fr. 7‘143‘000) zu tätigen.»
 
-→ Staatsbeitrag: 2019–2021' Fr. 7'143'000 pro Jahr, Bereich Bildung und Forschung, Empfänger None
+→ Staatsbeitrag: 2019–2021' Fr. 7'143'000 pro Jahr, Bereich Gesundheit, Empfänger None
 ## 2019-01-16 18.1308 Ausgabenbericht betreffend Bewilligung von Staatsbeiträgen an das Vorstadttheater Basel für die Jahre 2019-2022
 Beschluss: https://grosserrat.bs.ch/dokumente/100389/000000389066.pdf
 - befristet: Fr. 1'080'000  
@@ -1316,7 +1316,7 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100391/000000391892.pdf
 - befristet: Fr. 400'000  
   «Für zusätzliche projektbezogene Leistungen für die Quartiertreffpunkte, Stadtteilsekretariate und die Quartierkoordination wird in den Jahren 2020 bis 2023 eine Rahmenausgabe in der Höhe von gesamthaft Fr. 400‘000 (Fr. 100‘000 pro Jahr) bewilligt.»
 
-→ Staatsbeitrag: 2020–2023' Fr. 2'144'500 pro Jahr, Bereich Kultur, Empfänger Betrieb von 15 Quartiertreffpunkten
+→ Staatsbeitrag: 2020–2023' Fr. 2'144'500 pro Jahr, Bereich Soziales, Empfänger Betrieb von 15 Quartiertreffpunkten
 ## 2020-05-13 19.1799 Ausgabenbericht betreffend Bewilligung von Ausgaben für die Realisierung des Projekts "EDOKID - Einführung eines elektronischen schulärztlichen Dossiers im Kinder- und Jugendgesundheitsdienst"
 Beschluss: https://grosserrat.bs.ch/dokumente/100391/000000391893.pdf
 - einmalig: Fr. 448'200  
@@ -1508,7 +1508,7 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100392/000000392739.pdf
 - darlehen: Fr. 755'000  
   «Das zinslose Darlehen von Fr. 755‘000 (Stand 31.12.2019, Amortisation p.a. Fr. 5‘000) wird in Erneuerung des Grossratsbeschlusses vom 10. Dezember 1953 weitergeführt.»
 
-→ Staatsbeitrag: 2021–2024' Fr. 13'633'000 pro Jahr, Bereich Kultur, Empfänger None
+→ Staatsbeitrag: 2021–2024' Fr. 13'633'000 pro Jahr, Bereich Kultur, Empfänger Musik-Akademie Basel
 ## 2020-10-14 18.0652 Bericht zu den Ergebnissen der Generellen Aufgabenüberprüfung für die Legislatur 2017-2021 und Bericht zu einem Anzug
 Beschluss: https://grosserrat.bs.ch/dokumente/100392/000000392721.pdf
 - keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
@@ -2045,7 +2045,7 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100396/000000396086.pdf
 - befristet: Fr. 30'220'000  
   «Für die Finanzierung der gemeinwirtschaftlichen Leistungen und ungedeckten Kosten (GWL) des Universitäts-Kinderspitals beider Basel (UKBB) werden für die Jahre 2022–2025 Ausgaben von insgesamt Fr. 30’220’000 (jährlich Fr. 7’555’000) bewilligt.»
 
-→ Staatsbeitrag: 2022–2025' Fr. 7'555'000 pro Jahr, Bereich Bildung und Forschung, Empfänger None
+→ Staatsbeitrag: 2022–2025' Fr. 7'555'000 pro Jahr, Bereich Gesundheit, Empfänger None
 ## 2021-12-08 21.0675 Ausgabenbericht betreffend Erneuerung des Staatsbeitrags an die Beratungsstelle der Stiftung Rheinleben in Basel für die Jahre 2022-2025
 Beschluss: https://grosserrat.bs.ch/dokumente/100396/000000396089.pdf
 - befristet: Fr. 1'040'000  
@@ -2095,7 +2095,7 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100396/000000396085.pdf
 - einmalig: Fr. 243'248'000  
   «Zustimmung Für die Finanzierung der gemeinwirtschaftlichen Leistungen und ungedeckten Kosten der baselstädtischen Spitäler werden für die Jahre 2022 – 2025 Ausgaben von insgesamt Fr. 243’248’000 (für die Jahre 2022 und 2023 insgesamt Fr. 121’216’000 sowie für die Jahre 2024 und 2025 insgesamt Fr. 122’032’000) bewilligt. Dieser Betrag setzt sich wie folgt zusammen:»
 
-→ Staatsbeitrag: 2022–2025' Fr. 60'812'000 pro Jahr, Bereich Wirtschaft und Standort, Empfänger None
+→ Staatsbeitrag: 2022–2025' Fr. 60'812'000 pro Jahr, Bereich Gesundheit, Empfänger None
 ## 2021-12-08 21.1284 Ratschlag betreffend Ausgabenbewilligung zur Neugestaltung der Grünanlage «Erlenmattpark, 3. Etappe»
 Beschluss: https://grosserrat.bs.ch/dokumente/100396/000000396094.pdf
 - einmalig: Fr. 2'900'000  
@@ -2224,7 +2224,7 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100397/000000397091.pdf
 - einmalig: Fr. 1'677'207  
   «Für das Pilotprojekt zur integrierten Behandlung und Betreuung von geriatrischen multimorbiden Patientinnen und Patienten in der Universitären Altersmedizin Felix Platter (UAFP) wird für die Jahre 2023 bis 2025 eine Ausgabe von Fr. 1’677’207 bewilligt.»
 
-→ Staatsbeitrag: 2022–2025' Fr. 1'820'456 pro Jahr, Bereich Bildung und Forschung, Empfänger None
+→ Staatsbeitrag: 2022–2025' Fr. 1'820'456 pro Jahr, Bereich Gesundheit, Empfänger None
 ## 2022-04-27 22.0143 Ratschlag betreffend Ausgabenbewilligung für die Verlängerung der Leistungsvereinbarung mit der Basler Personenschifffahrt AG (BPG) für die Jahre 2022 bis 2023 und Gewährung eines nachrangigen, bedingt rückzahlbaren Darlehens an die Basler Personenschifffahrt AG (BPG) für die Jahre 2022 bis 2023
 Beschluss: https://grosserrat.bs.ch/dokumente/100397/000000397096.pdf
 - einmalig: Fr. 1'012'000  
@@ -2883,7 +2883,6 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100407/000000407158.pdf
 - einmalig: Fr. 9'353'000  
   «Es wird ein Gesamtbetrag von Fr. 9’353’000 für die Umsetzung von Klimaanpassungs- und Hitzeschutzmassnahmen gemäss dem Stadtklimakonzept des Kantons Basel-Stadt bewilligt. Diese Ausgabe teilt sich wie folgt auf:»
 
-→ Staatsbeitrag: 2025–2025' Fr. 9'353'000 pro Jahr, Bereich Verkehr und Umwelt, Empfänger Stadtklimakonzept (Laufzeit nicht im Text gefunden)
 ## 2024-04-10 23.1067 Ausgabenbewilligung für den Bau der Neubauten Primarschule Walkeweg sowie Übertragung der Schulhausparzelle vom Finanz- ins Verwaltungsvermögen (Widmung)
 Beschluss: https://grosserrat.bs.ch/dokumente/100407/000000407160.pdf
 - einmalig: Fr. 51'058'000  
@@ -2954,7 +2953,7 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100407/000000407436.pdf
 - befristet: Fr. 174'000  
   «Für den Spielboden Klybeck werden für die Jahre 2025 bis 2027 Ausgaben von insgesamt Fr. 174'000 (Fr. 58'000 pro Jahr), zuzüglich allfälliger Teuerung gemäss § 12 des Staatsbeitragsgesetzes (StBG) vom 11. Dezember 2013, bewilligt.»
 
-→ Staatsbeitrag: 2024–2027' Fr. 8'847'847 pro Jahr, Bereich Kultur, Empfänger offene Kinder- und Jugendarbeit
+→ Staatsbeitrag: 2024–2027' Fr. 8'847'847 pro Jahr, Bereich Soziales, Empfänger offene Kinder- und Jugendarbeit
 ## 2024-05-15 23.1576 Investitionsbeitrag an die Sanierung der Johanneskirche
 Beschluss: https://grosserrat.bs.ch/dokumente/100407/000000407437.pdf
 - einmalig: Fr. 940'000  
@@ -3237,7 +3236,7 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100408/000000408894.pdf
 - einmalig: Fr. 1'468'205  
   «Für die Fortführung der beiden aufsuchenden Angebote «Home Treatment bei High Utilizer» und «Home Treatment bei Übergangsbehandlung nach stationärer Behandlung» der Universitären Psychiatrischen Kliniken Basel werden für das Jahr 2025 Ausgaben von insgesamt Fr. 1’468’205 bewilligt.»
 
-→ Staatsbeitrag: 2025–2025' Fr. 1'468'205 pro Jahr, Bereich Bildung und Forschung, Empfänger Modellprojekte Home Treatment High Utilizer und Home Treatment bei Übergangsbeha
+→ Staatsbeitrag: 2025–2025' Fr. 1'468'205 pro Jahr, Bereich Gesundheit, Empfänger Modellprojekte Home Treatment High Utilizer und Home Treatment bei Übergangsbeha
 ## 2024-12-11 24.0710 Finanzhilfen für präventive und niederschwellige Tagesstrukturangebote der Stiftung Rheinleben für die Jahre 2025 bis 2028
 Beschluss: https://grosserrat.bs.ch/dokumente/100408/000000408887.pdf
 - befristet: Fr. 5'849'200  
@@ -3460,7 +3459,7 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100411/000000411149.pdf
 - einmalig: Fr. 43'680'000  
   «Fr. 10’925’000 (insgesamt Fr. 43’680'000 für die Jahre 2026–2029) bewilligt. Die Rahmenausgabenbewilligung steht unter dem Vorbehalt einer analogen Beschlussfassung durch den Landrat des Kantons Basel-Landschaft.»
 
-→ Staatsbeitrag: 2026–2029' Fr. 19'098'750 pro Jahr, Bereich Bildung und Forschung, Empfänger None
+→ Staatsbeitrag: 2026–2029' Fr. 19'098'750 pro Jahr, Bereich Gesundheit, Empfänger None
 ## 2025-11-12 24.1916 Beschaffung eines ABC-Lastkraftwagens für die Feuerwehr Basel-Stadt
 Beschluss: https://grosserrat.bs.ch/dokumente/100411/000000411151.pdf
 - einmalig: Fr. 1'310'000  
@@ -3553,7 +3552,7 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100411/000000411601.pdf
 - einmalig: Fr. 39'390'000  
   «d. Ausgaben von Fr. 39’390’000 für weitere klassische gemeinwirtschaftliche Leistungen in den Jahren 2026–2029 (2026: Fr. 9’712'000; 2027: Fr. 9’776'000; 2028: Fr. 9’951'000; 2029: Fr. 9’951’000).»
 
-→ Staatsbeitrag: 2026–2029' Fr. 63'951'500 pro Jahr, Bereich Wirtschaft und Standort, Empfänger None
+→ Staatsbeitrag: 2026–2029' Fr. 63'951'500 pro Jahr, Bereich Gesundheit, Empfänger None
 ## 2025-12-18 25.1325 Bewilligung von Staatsbeiträgen an Gare du Nord für die Jahre 2026 bis 2029
 Beschluss: https://grosserrat.bs.ch/dokumente/100411/000000411603.pdf
 - befristet: Fr. 3'180'000  

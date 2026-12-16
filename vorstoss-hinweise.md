@@ -1030,12 +1030,6 @@ Automatisch gefundene Sätze aus Vorstoss, Stellungnahmen und Berichten der Regi
 - **mehrkosten** (Schreiben des RR, 2026-09-23): Ein solcher Pilotversuch würde 200'000 bis 300'000 Franken kosten (AppKosten, Projektleitung, Wirkungskontrolle, Markierung/Signalisation).  
   https://grosserrat.bs.ch/?dnr=24.5466.02
 
-## 24.5415 | SP | Anzug Daniel Sägesser und Konsorten betreffend «Fernwärme Basel2037» - Kehricht-Saisonspeicher + Wärmepumpen für die Basler Fernwärme
-- **einsparung** (Schreiben des RR, 2026-12-09): Es könnten also in den fünf Sommermonaten die zur Vermeidung des Sommerüberschuss notwendigen 20'000 Tonnen eingespart werden.  
-  https://grosserrat.bs.ch/?dnr=24.5415.02
-- **mehrkosten** (Schreiben des RR, 2026-12-09): Berücksichtigt man die Ballierungs-, Lager und Transportkosten ergibt sich dafür ein Mehraufwand von rund 1.6 Millionen Franken.  
-  https://grosserrat.bs.ch/?dnr=24.5415.02
-
 ## 24.5263 | SP | Anzug Georg Mattmüller und Konsorten betreffend bedarfsgerechte Gesundheitsversorgung von Menschen mit Behinderungen
 - **einsparung** (Schreiben des RR, 2026-12-09): Dieser zeigt sich gemäss Umfragen in einer erhöhten Zufriedenheit von Patientinnen und Patienten wie auch unter den Mitarbeitenden des USB. Zudem führen die umgesetzten Massnahmen im USB zu Zeitersparnis für das Gesundheitspersonal.  
   https://grosserrat.bs.ch/?dnr=24.5263.02
