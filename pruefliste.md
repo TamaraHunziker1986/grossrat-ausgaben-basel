@@ -784,7 +784,7 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100388/000000388869.pdf
 - befristet: Fr. 11'655'000  
   «- Ausgaben von Fr. 11‘655‘000 (jährlich Fr. 3‘885‘000) für die ungedeckten Kosten der baselstädtischen Spitäler (ohne UKBB) im spitalambulanten Bereich für die Jahre 2019, 2020 und 2021.»
 
-→ Staatsbeitrag: 2019–2021' Fr. 58'635'000 pro Jahr, Bereich Gesundheit, Empfänger None
+→ Staatsbeitrag: 2019–2021' Fr. 58'635'000 pro Jahr, Bereich Gesundheit, Empfänger Baselstädtische Spitäler (GWL)
 ## 2018-12-20 18.1196 Bericht zum Ratschlag betreffend Rahmenausgabenbewilligung für die Finanzierung der gemeinwirtschaftlichen und ungedeckten Leistungen im Universitären Zentrum für Zahnmedizin Basel (UZB) für die Jahre 2019 - 2021
 Beschluss: https://grosserrat.bs.ch/dokumente/100388/000000388871.pdf
 - einmalig: Fr. 10'380'000  
@@ -825,7 +825,7 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100388/000000388965.pdf
 - befristet: Fr. 21'429'000  
   «Der Regierungsrat wird ermächtigt, für die gemeinwirtschaftlichen und ungedeckten Leistungen im Universitäts-Kinderspital beider Basel (UKBB) für die Jahre 2019 bis 2021 Ausgaben von insgesamt Fr. 21‘429‘000 (jährlich Fr. 7‘143‘000) zu tätigen.»
 
-→ Staatsbeitrag: 2019–2021' Fr. 7'143'000 pro Jahr, Bereich Gesundheit, Empfänger None
+→ Staatsbeitrag: 2019–2021' Fr. 7'143'000 pro Jahr, Bereich Gesundheit, Empfänger Universitäts-Kinderspital beider Basel (GWL)
 ## 2019-01-16 18.1308 Ausgabenbericht betreffend Bewilligung von Staatsbeiträgen an das Vorstadttheater Basel für die Jahre 2019-2022
 Beschluss: https://grosserrat.bs.ch/dokumente/100389/000000389066.pdf
 - befristet: Fr. 1'080'000  
@@ -2045,7 +2045,7 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100396/000000396086.pdf
 - befristet: Fr. 30'220'000  
   «Für die Finanzierung der gemeinwirtschaftlichen Leistungen und ungedeckten Kosten (GWL) des Universitäts-Kinderspitals beider Basel (UKBB) werden für die Jahre 2022–2025 Ausgaben von insgesamt Fr. 30’220’000 (jährlich Fr. 7’555’000) bewilligt.»
 
-→ Staatsbeitrag: 2022–2025' Fr. 7'555'000 pro Jahr, Bereich Gesundheit, Empfänger None
+→ Staatsbeitrag: 2022–2025' Fr. 7'555'000 pro Jahr, Bereich Gesundheit, Empfänger Universitäts-Kinderspital beider Basel (GWL)
 ## 2021-12-08 21.0675 Ausgabenbericht betreffend Erneuerung des Staatsbeitrags an die Beratungsstelle der Stiftung Rheinleben in Basel für die Jahre 2022-2025
 Beschluss: https://grosserrat.bs.ch/dokumente/100396/000000396089.pdf
 - befristet: Fr. 1'040'000  
@@ -2095,7 +2095,7 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100396/000000396085.pdf
 - einmalig: Fr. 243'248'000  
   «Zustimmung Für die Finanzierung der gemeinwirtschaftlichen Leistungen und ungedeckten Kosten der baselstädtischen Spitäler werden für die Jahre 2022 – 2025 Ausgaben von insgesamt Fr. 243’248’000 (für die Jahre 2022 und 2023 insgesamt Fr. 121’216’000 sowie für die Jahre 2024 und 2025 insgesamt Fr. 122’032’000) bewilligt. Dieser Betrag setzt sich wie folgt zusammen:»
 
-→ Staatsbeitrag: 2022–2025' Fr. 60'812'000 pro Jahr, Bereich Gesundheit, Empfänger None
+→ Staatsbeitrag: 2022–2025' Fr. 60'812'000 pro Jahr, Bereich Gesundheit, Empfänger Baselstädtische Spitäler (GWL)
 ## 2021-12-08 21.1284 Ratschlag betreffend Ausgabenbewilligung zur Neugestaltung der Grünanlage «Erlenmattpark, 3. Etappe»
 Beschluss: https://grosserrat.bs.ch/dokumente/100396/000000396094.pdf
 - einmalig: Fr. 2'900'000  
@@ -3459,7 +3459,7 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100411/000000411149.pdf
 - einmalig: Fr. 43'680'000  
   «Fr. 10’925’000 (insgesamt Fr. 43’680'000 für die Jahre 2026–2029) bewilligt. Die Rahmenausgabenbewilligung steht unter dem Vorbehalt einer analogen Beschlussfassung durch den Landrat des Kantons Basel-Landschaft.»
 
-→ Staatsbeitrag: 2026–2029' Fr. 19'098'750 pro Jahr, Bereich Gesundheit, Empfänger None
+→ Staatsbeitrag: 2026–2029' Fr. 19'098'750 pro Jahr, Bereich Gesundheit, Empfänger Universitäts-Kinderspital beider Basel (GWL)
 ## 2025-11-12 24.1916 Beschaffung eines ABC-Lastkraftwagens für die Feuerwehr Basel-Stadt
 Beschluss: https://grosserrat.bs.ch/dokumente/100411/000000411151.pdf
 - einmalig: Fr. 1'310'000  
@@ -3552,7 +3552,7 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100411/000000411601.pdf
 - einmalig: Fr. 39'390'000  
   «d. Ausgaben von Fr. 39’390’000 für weitere klassische gemeinwirtschaftliche Leistungen in den Jahren 2026–2029 (2026: Fr. 9’712'000; 2027: Fr. 9’776'000; 2028: Fr. 9’951'000; 2029: Fr. 9’951’000).»
 
-→ Staatsbeitrag: 2026–2029' Fr. 63'951'500 pro Jahr, Bereich Gesundheit, Empfänger None
+→ Staatsbeitrag: 2026–2029' Fr. 63'951'500 pro Jahr, Bereich Gesundheit, Empfänger Baselstädtische Spitäler (GWL)
 ## 2025-12-18 25.1325 Bewilligung von Staatsbeiträgen an Gare du Nord für die Jahre 2026 bis 2029
 Beschluss: https://grosserrat.bs.ch/dokumente/100411/000000411603.pdf
 - befristet: Fr. 3'180'000  
