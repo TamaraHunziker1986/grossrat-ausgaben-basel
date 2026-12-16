@@ -32,7 +32,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 DOCS = ROOT / "docs"
 CACHE = ROOT / "cache"
-START = "2021-02-01"  # Beginn der Legislatur 2021-2025
+START = "2017-01-01"  # Ausgaben und Staatsbeiträge ab 2017 (für den Vergleich der Beitragsperioden)
+START_VORSTOESSE = "2021-02-01"  # Vorstösse ab Beginn der Legislatur 2021-2025
 API = "https://data.bs.ch/api/explore/v2.1/catalog/datasets"
 GR = "https://grosserrat.bs.ch"
 UA = "grossrat-ausgaben-basel (GitHub Actions; FDP Basel-Stadt)"
@@ -341,6 +342,98 @@ def kosten_aus_text(text):
     return out
 
 
+BEITRAG = re.compile(r"Staatsbeitr|Globalbeitr|Leistungsauftrag|Leistungsvereinbarung|Finanzhilfe|Subvention|Trägerbeitr|"
+                     r"Betriebsbeitr|Programmvereinbarung|Betriebssubvention|Defizitbeitr|Beiträge? an (den|die|das)\b|"
+                     r"Beitrag (an|für) (den|die|das)\b|Abgeltung", re.I)
+BEREICHE = [
+    ("Kultur", r"Kultur|Theater|Museum|Musik|Kunst|Orchester|Sinfonie|Jazz|Festival|Kaserne|Literatur|Film|Tanz|Ballett|"
+               r"Oper|Bibliothek|Rockförder|Fondation|Kunsthalle|Kammerorchester|Chor\b|Basel Sinfonietta|Gare du Nord"),
+    ("Bildung und Forschung", r"Universit|Hochschul|FHNW|Schul|Bildung|Berufsbildung|Forschung|Tropen|TPH|Weiterbildung"),
+    ("Gesundheit", r"Spital|Gesundheit|Pflege|Psychiatr|Klinik|UKBB|Felix Platter|Spitex|Sucht|Palliativ"),
+    ("Soziales", r"Sozial|Familie|Jugend|Kinder|Integration|Frauen|Beratung|Asyl|Behindert|Alter\b|Senior|Wohnen|Obdach|"
+                 r"Gassenküche|Opferhilfe|Gleichstellung"),
+    ("Verkehr und Umwelt", r"BVB|Verkehr|ÖV|öffentlichen Verkehr|Velo|Tram|Bus\b|Energie|Klima|Umwelt|Natur|Stadtgärtnerei"),
+    ("Wirtschaft und Standort", r"Wirtschaft|Standort|Innovation|Messe|Tourismus|Regio|Start-up|Gewerbe"),
+]
+
+
+def bereich_von(text, departement):
+    for name, muster in BEREICHE:
+        if re.search(muster, text, re.I):
+            return name
+    return {"PD": "Kultur", "ED": "Bildung und Forschung", "GD": "Gesundheit", "WSU": "Soziales",
+            "BVD": "Verkehr und Umwelt"}.get((departement or "").strip(), "Übrige")
+
+
+def empfaenger_von(titel):
+    t = re.sub(r"\s+", " ", titel)
+    m = re.search(r"(?:Staatsbeitr\w*|Finanzhilfe|Globalbeitr\w*|Beitr\w* |Leistungsauftrag|Subvention\w*|Abgeltung\w*)"
+                  r"(?:[^,]*?)\b(?:an|zugunsten|für) (?:den |die |das |dem |der )?(.+?)"
+                  r"(?: für die Jahre| für die Periode| in den Jahren| für das Jahr| für \d|,| \(| 20\d\d|$)", t)
+    if not m:
+        return None
+    e = m.group(1).strip(" .«»\"")
+    e = re.sub(r"^(Verein|Stiftung|Genossenschaft|Verband|Gesellschaft)\s+", "", e, flags=re.I)
+    return e[:80] if len(e) > 2 else None
+
+
+def laufzeit(text, datum):
+    """Beitragsjahre aus dem Text (z. B. «für die Jahre 2026–2029», «1.8.2023 bis 31.7.2027»)."""
+    t = re.sub(r"\s+", " ", text)
+    m = re.search(r"(\d{1,2}\.\s*\d{1,2}\.\s*)?(20\d\d)\s*(?:-|–|bis(?: und mit)?|und)\s*(?:\d{1,2}\.\s*\d{1,2}\.\s*)?(20\d\d)", t)
+    if m:
+        a, b = int(m.group(2)), int(m.group(3))
+        start = (m.group(1) or "").replace(" ", "")
+        if start and start not in ("1.1.", "01.01."):
+            b -= 1  # Saison oder Schuljahr (z. B. 1.8.2023 bis 31.7.2027 = vier Jahre)
+        if 0 <= b - a < 12:
+            return a, b
+    return None
+
+
+RICHTUNG = [
+    ("kostenneutral", re.compile(r"kostenneutral|haushaltsneutral|budgetneutral|keine (zusätzlichen |finanziellen )?(Mehr)?kosten|"
+                                 r"ohne (zusätzliche |finanzielle )?(Mehr)?kosten|keine finanziellen Auswirkungen|"
+                                 r"keine (zusätzlichen )?Mittel|keine Mehrausgaben", re.I)),
+    ("einsparung", re.compile(r"Einsparung|einsparen|eingespart|Minderausgabe|Minderaufw|Kostensenkung|Entlastung des "
+                              r"(Budgets|Haushalts|Kantons)|entlastet (den|das) (Kanton|Budget|Haushalt)|spart\b|"
+                              r"weniger Ausgaben|tiefere Kosten|Kosten sinken|Ersparnis", re.I)),
+    ("mehrkosten", re.compile(r"Mehrkosten|Mehraufw|Mehrausgaben|zusätzliche(n)? (Kosten|Ausgaben|Mittel|Stellen)|"
+                              r"Kosten von|kostet|würde(n)? .{0,40}kosten|Folgekosten|Personalkosten|Betriebskosten|"
+                              r"Investitionskosten|Kostenfolge|wiederkehrende Kosten|einmalige Kosten", re.I)),
+]
+
+
+def kostenhinweise(text):
+    """Sätze, die etwas über die Kostenfolge sagen: Mehrkosten, Einsparung oder kostenneutral."""
+    t = re.sub(r"\s+", " ", text.replace("\u00ad", ""))
+    t = re.sub(r"(Fr\.|CHF)\s+", r"\1 ", t)
+    out = []
+    for satz in re.split(r"(?<=[a-zäöü\)»0-9]\.)\s+(?=[A-ZÄÖÜ])", t):
+        if len(satz) > 600:
+            continue
+        for richtung, muster in RICHTUNG:
+            if muster.search(satz):
+                if richtung == "mehrkosten" and NICHT_KOSTEN.search(satz):
+                    break
+                werte = [betrag(m) for m in AMT.finditer(satz)]
+                out.append({"richtung": richtung, "satz": satz.strip(), "betrag": next((w for w in werte if w >= 1000), None),
+                            "wiederkehrend": bool(WIEDERKEHREND.search(satz))})
+                break
+    return out
+
+
+def lade_einordnung():
+    f = ROOT / "vorstoesse-einordnung.csv"
+    out = {}
+    if f.exists():
+        with f.open(encoding="utf-8") as fh:
+            for row in csv.DictReader((l for l in fh if not l.startswith("#")), delimiter=";"):
+                if (row.get("signatur") or "").strip():
+                    out[row["signatur"].strip()] = row
+    return out
+
+
 def pdf_text(url):
     CACHE.mkdir(exist_ok=True)
     (CACHE / "pdf").mkdir(exist_ok=True)
@@ -452,6 +545,8 @@ def main():
         if typ in ("Ratschlag", "Ausgabenbericht", "Bericht") and re.match(r"Zus?t?immung", verm, re.I):
             if not NICHT_AUSGABEN.search(titel):
                 ausgaben_v[sig] = v
+        elif day(v["siz_datum"]) < START_VORSTOESSE:
+            continue
         elif "Budgetpostulat" in typ and re.match(
                 r"(Zustimmung|(Vollständig |teilweise )?erfüllt|Vorgezogenes Budgetpostulat (teilweise )?erfüllt)", verm, re.I) \
                 and not re.search(r"nicht erfüllt|abgelehnt|zurückgezogen", verm, re.I):
@@ -535,30 +630,17 @@ def main():
     abst_sig = sorted(ausgaben_v) + sorted(postulat_v)
     for part in chunks(abst_sig, 40):
         rows = export("100186", f'datum>="{START}" and ' + in_list("signatur_ges", part),
-                      "datum,signatur_ges,abst_nr,typ,anz_j,anz_n,anz_e,fraktion,mitglied_name,gr_uni_nr,entscheid_mitglied")
+                      "datum,signatur_ges,abst_nr,typ,anz_j,anz_n,anz_e,fraktion,mitglied_name,gr_uni_nr,entscheid_mitglied,"
+                      "url_abstimmung_dok")
         for r in rows:
             stimmen.setdefault(r["signatur_ges"], []).append(r)
 
-    def abstimmung(sig, datum):
-        rows = [r for r in stimmen.get(sig, []) if day(r.get("datum")) == datum and r.get("typ") != "Eventual Abstimmung"]
-        if not rows:
-            return None
-        nrs = {}
-        for r in rows:
-            nrs.setdefault(r["abst_nr"], []).append(r)
-        # Der Beschluss wurde angenommen: nur Abstimmungen mit Ja-Mehrheit kommen in Frage
-        angenommen = [n for n, rs in nrs.items() if (rs[0].get("anz_j") or 0) > (rs[0].get("anz_n") or 0)]
-        if not angenommen:
-            return None
-        schluss = [n for n in angenommen if nrs[n][0].get("typ") == "Schlussabstimmung"]
-        nr = max(schluss or angenommen, key=lambda n: int(re.sub(r"\D", "", str(n)) or 0))
-        rs = nrs[nr]
+    def zaehle(rs):
         proPartei = {}
         for r in rs:
             p = (partei_von.get(str(r.get("gr_uni_nr") or "")) or partei_von.get(name_key(r.get("mitglied_name")))
                  or partei_norm(r.get("fraktion")))
             if r.get("fraktion") and partei_norm(r["fraktion"]) in ("SP", "BastA!", "GLP", "FDP", "LDP", "SVP"):
-                # bei Fraktionen aus einer einzigen Partei gilt die Fraktion
                 p = p or partei_norm(r["fraktion"])
             if not p:
                 continue
@@ -567,8 +649,27 @@ def main():
             if k in e:
                 e[k] += 1
         r0 = rs[0]
-        return {"nr": str(nr), "typ": r0.get("typ"), "ja": r0.get("anz_j"), "nein": r0.get("anz_n"),
-                "enthaltung": r0.get("anz_e"), "parteien": proPartei}
+        return {"nr": str(r0.get("abst_nr")), "typ": r0.get("typ"), "ja": r0.get("anz_j"), "nein": r0.get("anz_n"),
+                "enthaltung": r0.get("anz_e"), "parteien": proPartei, "url": r0.get("url_abstimmung_dok")}
+
+    def abstimmung(sig, datum):
+        rows = [r for r in stimmen.get(sig, []) if day(r.get("datum")) == datum]
+        if not rows:
+            return None
+        nrs = {}
+        for r in rows:
+            nrs.setdefault(r["abst_nr"], []).append(r)
+        nummer = lambda n: int(re.sub(r"\D", "", str(n)) or 0)
+        alle = [zaehle(nrs[n]) for n in sorted(nrs, key=nummer)]
+        # Schlussabstimmung: angenommen, keine Eventualabstimmung; sonst die letzte angenommene
+        angenommen = [a for a in alle if (a["ja"] or 0) > (a["nein"] or 0) and a["typ"] != "Eventual Abstimmung"]
+        if not angenommen:
+            return None
+        schluss = [a for a in angenommen if a["typ"] == "Schlussabstimmung"]
+        haupt = (schluss or angenommen)[-1]
+        # umstrittenste Abstimmung: knappstes Resultat
+        strittig = min(alle, key=lambda a: abs((a["ja"] or 0) - (a["nein"] or 0)))
+        return {**haupt, "alle": alle, "strittig_nr": strittig["nr"]}
 
     from collections import Counter
     bp_vermerke = Counter((v.get("ga_rr_gr"), re.sub(r"\d{1,2}\.\d{1,2}\.\d{4}", "DATUM", v.get("vermerk") or ""))
@@ -659,9 +760,24 @@ def main():
             if not frueher["abstimmung"] and abst:
                 frueher["abstimmung"] = abst
             continue
+        dep = re.sub(r"^\d+\s*", "", g.get("departement_ges") or "") or None
+        text_alle = v["titel_ges"] + " " + " ".join(p["quelle"] for p in posten)
+        beitrag = bool(BEITRAG.search(text_alle)) and not re.search(r"Investition|Neubau|Sanierung|Umbau|Erneuerung", v["titel_ges"], re.I)
+        lz = laufzeit(v["titel_ges"], datum) or laufzeit(" ".join(p["quelle"] for p in posten), datum)
+        jahre_lz = (lz[1] - lz[0] + 1) if lz else next((p["jahre"] for p in posten if p.get("jahre")), None)
+        beitrag_jahr = round(einm / jahre_lz) if beitrag and jahre_lz else (einm if beitrag else 0)
+        von = lz[0] if lz else (int(datum[:4]) + 1 if beitrag else None)
+        bis = lz[1] if lz else ((von + (jahre_lz or 1) - 1) if beitrag else None)
+        if beitrag:
+            pruef.append(f"→ Staatsbeitrag: {von}–{bis}, Fr. {beitrag_jahr:,} pro Jahr".replace(",", "'")
+                         + f", Bereich {bereich_von(text_alle, dep)}, Empfänger {empfaenger_von(v['titel_ges'])}"
+                         + ("" if lz else " (Laufzeit nicht im Text gefunden)"))
         eintrag = {
             "signatur": sig, "datum": datum, "titel": v["titel_ges"], "typ": v.get("ga_rr_gr"),
-            "departement": re.sub(r"^\d+\s*", "", g.get("departement_ges") or "") or None, "url": v.get("url_ges") or g.get("url_ges"),
+            "kategorie": "beitrag" if beitrag else "einmalig", "beitrag_jahr": beitrag_jahr,
+            "beitrag_von": von if beitrag else None, "beitrag_bis": bis if beitrag else None,
+            "bereich": bereich_von(text_alle, dep), "empfaenger": empfaenger_von(v["titel_ges"]) if beitrag else None,
+            "departement": dep, "url": v.get("url_ges") or g.get("url_ges"),
             "beschluss": url, "posten": posten, "einmalig": einm, "jaehrlich": jaehrl, "darlehen": darlehen(posten),
             "korrigiert": korr, "bemerkung": bem, "abstimmung": abst,
         }
@@ -698,6 +814,10 @@ def main():
         })
 
     print("Kostenfolgen der Vorstösse lesen", file=sys.stderr)
+    einordnung = lade_einordnung()
+    hinweise_md = ["# Kostenhinweise zu überwiesenen Vorstössen", "",
+                   "Automatisch gefundene Sätze aus Vorstoss, Stellungnahmen und Berichten der Regierung. "
+                   "Geprüfte Einordnung in vorstoesse-einordnung.csv.", ""]
     vorstoesse = []
     for sig, v in sorted(vorstoss_v.items(), key=lambda x: x[1]["siz_datum"]):
         g = geschaefte.get(sig, {})
@@ -706,64 +826,56 @@ def main():
         if k and (k.get("ausschliessen") or "").strip().lower() in ("ja", "x", "1"):
             continue
         titel = v["titel_ges"]
-        kosten = {"einmalig": 0, "jaehrlich": 0, "status": "offen", "quelle": None, "quelle_url": None, "datum": None}
-        # 1. Hat der Grosse Rat zur Umsetzung bereits Ausgaben bewilligt? Dann ist die Kostenfolge fix.
+        e = {"richtung": "offen", "einmalig": 0, "jaehrlich": 0, "quelle_url": None, "bemerkung": None}
+        # 1. Hat der Grosse Rat zur Umsetzung bereits Ausgaben bewilligt?
         thema = re.split(r"\bbetreffend\b", titel, 1)
         thema = thema[1].strip()[:45].lower() if len(thema) > 1 else None
         umsetzung = [a for a in ausgaben if thema and len(thema) > 15 and thema in a["titel"].lower()]
         if umsetzung:
             u = umsetzung[-1]
-            kosten.update(einmalig=u["einmalig"], jaehrlich=u["jaehrlich"], status="bewilligt",
-                          quelle=f"Ausgabenbewilligung {u['signatur']}: {u['titel']}", quelle_url=u["url"], datum=u["datum"])
-        else:
-            # 2. Sonst: Kostenangaben aus Stellungnahmen und Berichten der Regierung (neuestes Dokument zuerst)
-            docs = sorted(dokumente.get(sig, []), key=lambda d: d.get("dokudatum") or "", reverse=True)
-            for d in docs:
-                url = d.get("url_dok")
-                if not url:
-                    continue
-                try:
-                    angaben = kosten_aus_text(pdf_text(url))
-                except Exception as e:  # noqa: BLE001
-                    print(f"  {sig}: {e}", file=sys.stderr)
-                    continue
-                if angaben:
-                    # Automatisch gefundene Kostenangaben sind oft Kontext (Vergleichszahlen, frühere Beschlüsse).
-                    # Sie erscheinen nur in der Prüfliste; auf die Seite kommen sie erst nach Prüfung via korrekturen.csv.
-                    erst = angaben[0]
-                    kosten.update(status="offen", quelle=erst["satz"], quelle_text=erst["satz"], quelle_url=url, datum=day(d.get("dokudatum")),
-                                  kandidat=f"{erst['betrag']:,}".replace(",", "'") + (" pro Jahr" if erst["wiederkehrend"] else ""))
-                    break
-        if k:
-            kosten.update(einmalig=zahl(k.get("einmalig")), jaehrlich=zahl(k.get("jaehrlich")),
-                          status=(k.get("status") or "beziffert").strip() or "beziffert")
-        elif kosten["status"] == "offen":
-            kosten.update(quelle=None, quelle_url=kosten["quelle_url"] if kosten.get("kandidat") else None)
-        if kosten.get("kandidat") and not k:
-            pruef.append(f"## Vorstoss {sig} {titel[:120]} (Kostenhinweis prüfen: Fr. {kosten['kandidat']})")
-            pruef.append(f"Quelle: {kosten['quelle_url']}  \n«{(kosten.get('quelle_text') or '')[:400]}»")
-            pruef.append("")
-            kosten["quelle_url"] = None
-        elif kosten["status"] != "offen":
-            pruef.append(f"## Vorstoss {sig} {titel[:120]}")
-            pruef.append(f"Kosten: {kosten['status']}, einmalig {kosten['einmalig']:,}, pro Jahr {kosten['jaehrlich']:,}".replace(",", "'")
-                         + (f"  \n  «{kosten['quelle'][:400]}» ({kosten['quelle_url']})" if kosten["quelle"] else ""))
-            pruef.append("")
+            e.update(richtung="mehrkosten", einmalig=u["einmalig"], jaehrlich=u["jaehrlich"], quelle_url=u["url"],
+                     bemerkung=f"vom Grossen Rat bewilligt ({u['signatur']})")
+        # 2. Hinweise aus den Dokumenten für die Prüfung sammeln
+        funde = []
+        for d in sorted(dokumente.get(sig, []), key=lambda d: d.get("dokudatum") or "", reverse=True):
+            url = d.get("url_dok")
+            if not url:
+                continue
+            try:
+                for h in kostenhinweise(pdf_text(url)):
+                    funde.append({**h, "url": url, "dok": d.get("titel_dok"), "datum": day(d.get("dokudatum"))})
+            except Exception as ex:  # noqa: BLE001
+                print(f"  {sig}: {ex}", file=sys.stderr)
+        if funde and sig not in einordnung:
+            hinweise_md.append(f"## {sig} | {partei or '?'} | {titel[:140]}")
+            for h in funde[:6]:
+                hinweise_md.append(f"- **{h['richtung']}** ({h['dok']}, {h['datum']}): {h['satz'][:420]}  \n  {h['url']}")
+            hinweise_md.append("")
+        # 3. Geprüfte Einordnung von Hand hat Vorrang
+        o = einordnung.get(sig)
+        if o:
+            e.update(richtung=(o.get("richtung") or "offen").strip(), einmalig=zahl(o.get("einmalig")),
+                     jaehrlich=zahl(o.get("jaehrlich")), quelle_url=(o.get("quelle_url") or "").strip() or None,
+                     bemerkung=(o.get("bemerkung") or "").strip() or None)
+        elif k and (zahl(k.get("einmalig")) or zahl(k.get("jaehrlich"))):
+            e.update(richtung="mehrkosten", einmalig=zahl(k.get("einmalig")), jaehrlich=zahl(k.get("jaehrlich")),
+                     bemerkung=k.get("bemerkung"))
         vorstoesse.append({
             "signatur": sig, "datum": day(v["siz_datum"]), "titel": titel, "typ": v.get("ga_rr_gr"),
             "vermerk": re.sub(r"\s*Frist:.*", "", v.get("vermerk") or ""),
             "url": v.get("url_ges") or g.get("url_ges"), "urheber": name, "partei": partei, "miturheber": mit,
-            "einmalig": kosten["einmalig"], "jaehrlich": kosten["jaehrlich"], "status": kosten["status"],
-            "quelle": (kosten["quelle"] or "")[:500] or None, "quelle_url": kosten["quelle_url"],
-            "bemerkung": (k or {}).get("bemerkung"),
+            "richtung": e["richtung"], "einmalig": e["einmalig"], "jaehrlich": e["jaehrlich"],
+            "quelle_url": e["quelle_url"], "bemerkung": e["bemerkung"], "hinweise": len(funde),
         })
+    (ROOT / "vorstoss-hinweise.md").write_text("\n".join(hinweise_md) + "\n", encoding="utf-8")
     # Budgetpostulate sind Vorstösse mit fixer Kostenfolge (Budgeterhöhung)
     for b in postulate:
         vorstoesse.append({
             "signatur": b["signatur"], "datum": b["datum"], "titel": b["titel"], "typ": "Budgetpostulat",
             "vermerk": "Budgeterhöhung bewilligt", "url": b["url"], "urheber": b["urheber"], "partei": b["partei"],
             "miturheber": b["miturheber"], "einmalig": b["betrag"] or 0, "jaehrlich": 0,
-            "status": "bewilligt" if b["betrag"] else "offen", "quelle": None, "quelle_url": None, "bemerkung": None,
+            "richtung": "mehrkosten", "quelle_url": None, "hinweise": 0,
+            "bemerkung": None if b["betrag"] else "Betrag im Beschluss nicht genannt",
         })
 
     ohne_partei = [v for v in vorstoesse if not v["partei"]]
@@ -773,6 +885,7 @@ def main():
     daten = {
         "stand": heute,
         "start": START,
+        "start_vorstoesse": START_VORSTOESSE,
         "letzte_sitzung": sitzungen[-1] if sitzungen else None,
         "sitzungen": sitzungen,
         "gruppen": GRUPPEN,
