@@ -1,0 +1,63 @@
+# Geprüfte Einordnung der Kostenfolge überwiesener Vorstösse. richtung: mehrkosten, einsparung, kostenneutral (sonst offen).
+# Beträge in Franken, nur wenn in einem Dokument genannt. quelle_url: Dokument mit der Angabe.
+signatur;richtung;einmalig;jaehrlich;quelle_url;bemerkung
+19.5512;kostenneutral;;;https://grosserrat.bs.ch/?dnr=19.5512.07/23.1773.01;Vorgabe der Motion: kostenneutral
+20.5252;kostenneutral;;;https://grosserrat.bs.ch/?dnr=20.5252.02;Vorgabe des Anzugs: kostenneutral
+20.5266;mehrkosten;;;https://grosserrat.bs.ch/?dnr=20.5266.03;laut Regierung beträchtliche Mehrkosten
+20.5343;mehrkosten;;1600000;https://grosserrat.bs.ch/dokumente/100407/000000407803.pdf;geschätzt: Fördergruppen an der Primarschule, rund 1,6 Mio. pro Jahr
+21.5027;mehrkosten;30000000;500000;https://grosserrat.bs.ch/?dnr=21.5027.04;geschätzt: Investition rund 30 Mio., Betrieb rund 0,5 Mio. pro Jahr; Regierung rät ab
+21.5028;mehrkosten;;;https://grosserrat.bs.ch/?dnr=21.5028.04;laut Regierung bedeutende Mehrkosten
+21.5221;mehrkosten;48000;;https://grosserrat.bs.ch/dokumente/100413/000000413035.pdf;pro Befragung 38'000 bis 48'000 Franken laut Regierung
+21.5235;mehrkosten;;;https://grosserrat.bs.ch/dokumente/100404/000000404002.pdf;laut Regierung rund 15 Prozent Mehrkosten bei einer Neuausschreibung
+21.5319;mehrkosten;1200000;741000;https://grosserrat.bs.ch/dokumente/100408/000000408444.pdf;beziffert: Beschaffung 1,2 Mio., Betrieb 741'000 Franken pro Jahr
+21.5422;mehrkosten;;;https://grosserrat.bs.ch/dokumente/100406/000000406622.pdf;gleicher Bericht wie Anzug 21.5513 (545'600 Franken pro Jahr, dort gezählt)
+21.5424;mehrkosten;;;https://grosserrat.bs.ch/?dnr=21.5424.02;laut Regierung nur Kosten für den ÖV
+21.5474;mehrkosten;;;https://grosserrat.bs.ch/?dnr=21.5474.03;vier zusätzliche Stellen im Budget 2022
+21.5508;mehrkosten;;;https://grosserrat.bs.ch/dokumente/100406/000000406610.pdf;geschätzte Mehrkosten für Tagesferien von Privatschulkindern
+21.5510;mehrkosten;;;https://grosserrat.bs.ch/dokumente/100411/000000411390.pdf;Ausgabenbewilligung für WC-Anlagen
+21.5513;mehrkosten;;545600;https://grosserrat.bs.ch/dokumente/100406/000000406623.pdf;beziffert: Zusatzausgaben laut Bericht der Regierung
+21.5638;mehrkosten;400000;2245000;https://grosserrat.bs.ch/dokumente/100408/000000408881.pdf;beziffert: 12 Stellen BVD (2,245 Mio.) und 3 Stellen Kantonspolizei, Simulationstool 400'000
+21.5645;mehrkosten;;220000;https://grosserrat.bs.ch/dokumente/100409/000000409506.pdf;beziffert: 200 Stellenprozente
+21.5766;einsparung;;;https://grosserrat.bs.ch/dokumente/100410/000000410711.pdf;laut Regierung Einsparungen, da Lohnfortzahlungspflicht entfällt
+21.5768;mehrkosten;;;https://grosserrat.bs.ch/?dnr=21.5768.03;laut Regierung Mehraufwand für Polizei und Verwaltung
+21.5776;mehrkosten;170000000;;https://grosserrat.bs.ch/?dnr=21.5776.04;geschätzt: Mehrkosten der Tieflage laut Machbarkeitsstudien (plus/minus 30 Prozent)
+22.5037;mehrkosten;;150000;https://grosserrat.bs.ch/?dnr=22.5037.03;geschätzt vom Erziehungsdepartement
+22.5039;mehrkosten;;600000;https://grosserrat.bs.ch/?dnr=22.5039.02;beziffert: neues Nachtangebot
+22.5040;mehrkosten;517000;;https://grosserrat.bs.ch/dokumente/100411/000000411528.pdf;beziffert: Pilotprojekt Stadttauben über vier Jahre (Gegenvorschlag)
+22.5065;mehrkosten;40000000;;https://grosserrat.bs.ch/?dnr=22.5065.04;geschätzt: Baukosten Variante «polysportive Nutzung» rund 40 Mio. (plus/minus 25 Prozent)
+22.5081;mehrkosten;;111000;https://grosserrat.bs.ch/dokumente/100406/000000406611.pdf;geschätzt: Mehrkosten Tagesferien laut Regierung
+22.5121;mehrkosten;;;https://grosserrat.bs.ch/?dnr=22.5121.02;laut Regierung marginale Mehrkosten
+22.5161;kostenneutral;;;https://grosserrat.bs.ch/?dnr=23.1779.01/22.5161.03;laut Regierung keine finanziellen Auswirkungen
+22.5176;mehrkosten;;100000;https://grosserrat.bs.ch/?dnr=22.5176.03;beziffert: Wartungskosten 100'000 Franken pro Jahr, dazu Anschaffung
+22.5217;mehrkosten;;1000000;https://grosserrat.bs.ch/dokumente/100411/000000411289.pdf;geschätzt: rund 1 Mio. pro Jahr laut Regierung
+22.5221;mehrkosten;27200000;;https://grosserrat.bs.ch/?dnr=22.5221.02;geschätzt: fünf Linienschiffe rund 27,2 Mio., dazu Betriebskosten
+22.5245;mehrkosten;;37500000;https://grosserrat.bs.ch/?dnr=22.5245.03;geschätzt: Mehrkosten der öffentlichen Spitäler und des UKBB laut deren Angaben
+22.5256;mehrkosten;1360000;;https://grosserrat.bs.ch/dokumente/100414/000000414172.pdf;beziffert: Pilot 2027–2029, 450'000 Franken Personalkosten pro Jahr
+22.5257;mehrkosten;;;https://grosserrat.bs.ch/dokumente/100414/000000414173.pdf;gleicher Bericht wie Anzug 22.5256 (dort gezählt)
+22.5398;mehrkosten;;3099000;https://grosserrat.bs.ch/?dnr=22.5398.02;geschätzt: 14 zusätzliche Einführungsklassen
+22.5421;mehrkosten;;;https://grosserrat.bs.ch/?dnr=22.5421.03;laut Regierung bedeutende Mehrkosten
+22.5469;mehrkosten;;;https://grosserrat.bs.ch/dokumente/100411/000000411453.pdf;laut Regierung wiederkehrende Mehrkosten für Präventionsangebote
+22.5472;mehrkosten;;1600000;https://grosserrat.bs.ch/?dnr=22.5472.03;beziffert: mindestens 1,6 Mio. pro Jahr für Zulagen, weitere Massnahmen zusätzlich
+22.5473;mehrkosten;;;https://grosserrat.bs.ch/dokumente/100414/000000414174.pdf;gleicher Bericht wie Anzug 22.5256 (dort gezählt)
+22.5517;mehrkosten;;;https://grosserrat.bs.ch/?dnr=22.5517.02;laut Regierung hohe Mehrkosten
+22.5584;mehrkosten;;;https://grosserrat.bs.ch/dokumente/100412/000000412260.pdf;umgesetzt mit den Lohnmassnahmen 2026 (bei den bewilligten Ausgaben gezählt)
+23.5232;mehrkosten;;1700000;https://grosserrat.bs.ch/?dnr=23.5232.02;geschätzt: ausgebautes Busangebot ab 2028
+23.5243;mehrkosten;;700000;https://grosserrat.bs.ch/?dnr=23.5243.02;beziffert: Mehrkosten 0,7 Mio. pro Jahr
+23.5332;mehrkosten;;;https://grosserrat.bs.ch/?dnr=23.5332.02;laut Regierung hohe Erstellungs- und Betriebskosten
+24.5066;mehrkosten;;650000;https://grosserrat.bs.ch/?dnr=24.5066.02;geschätzt: mindestens 650'000 Franken pro Jahr, getragen von den Pflegeheimen
+24.5179;kostenneutral;;;https://grosserrat.bs.ch/?dnr=24.5179.02;laut Regierung keine zusätzlichen Kosten
+24.5206;mehrkosten;;200000;https://grosserrat.bs.ch/?dnr=24.5206.02;geschätzt: rund 0,2 Mio. pro Jahr für Kanton und Gemeinden
+24.5268;mehrkosten;;;https://grosserrat.bs.ch/?dnr=24.5268.02;laut Regierung hohe Investitions- und Betriebskosten
+24.5279;mehrkosten;;7000000;https://grosserrat.bs.ch/?dnr=24.5279.02;geschätzt: zwischen 7 und 170 Mio. pro Jahr je nach Referenzprämie (hier der tiefste Wert)
+24.5280;mehrkosten;;;https://grosserrat.bs.ch/?dnr=24.5280.02;laut Regierung grosse Mehrkosten
+24.5350;mehrkosten;;180000;https://grosserrat.bs.ch/?dnr=24.5350.02;beziffert: höhere Betriebskosten der GGG-Bibliothek
+24.5415;mehrkosten;;;https://grosserrat.bs.ch/?dnr=24.5415.02;laut Regierung Mehraufwand von rund 1,6 Mio. Franken
+24.5422;mehrkosten;250000;;https://grosserrat.bs.ch/?dnr=24.5422.02;geschätzt: Freiwilligenausweis, 200'000 bis 250'000 Franken für die ersten drei Jahre
+25.5147;kostenneutral;;;https://grosserrat.bs.ch/?dnr=25.5147.01;laut Regierung keine zusätzlichen Kosten
+25.5289;mehrkosten;;;https://grosserrat.bs.ch/?dnr=25.5289.02;laut Regierung erheblicher personeller Mehraufwand
+25.5299;kostenneutral;;;https://grosserrat.bs.ch/?dnr=25.5299.02;laut Regierung keine oder nur sehr geringfügige Mehrkosten
+25.5322;kostenneutral;;;https://grosserrat.bs.ch/?dnr=25.5322.01;Vorgabe des Anzugs: ohne zusätzliche Kosten
+25.5394;mehrkosten;;;https://grosserrat.bs.ch/?dnr=25.5394.02;laut Regierung hohe Kosten
+25.5492;mehrkosten;;;https://grosserrat.bs.ch/?dnr=25.5492.02;Ausbau der Schutzplätze und der Finanzierung
+25.5545;kostenneutral;;;https://grosserrat.bs.ch/?dnr=25.5545.02;laut Vorstoss praktisch kostenneutral
+26.5196;mehrkosten;;;https://grosserrat.bs.ch/?dnr=26.5196.01;Projekt mit Gesamtkosten von rund 10,4 Mio.; Beitrag des Kantons offen
