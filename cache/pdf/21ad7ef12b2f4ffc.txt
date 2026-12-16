@@ -1,0 +1,102 @@
+Der Grosse Rat des Kantons Basel-Stadt
+
+Beschluss
+Nr.
+18/38/14G
+Vom 19.09.2018
+P171961
+
+Ratschlag betreffend Teilrevision des Gesetzes über die Industriellen Werke Basel
+(IWB-Gesetz) vom 11. Februar 2009 - Einführung datenschutzrechtlicher
+Grundlagen
+17.1961.02, Bericht der UVEK vom 15.08.2018
+
+://:
+
+Zustimmung
+
+Der Grosse Rat des Kantons Basel Stadt, nach Einsichtnahme in den Ratschlag des
+Regierungsrates Nr. 17.1961.01 vom 19. Dezember 2017 sowie in den Bericht der
+Umwelt-, Verkehrs- und Energiekommission und dem Mitbericht der Justiz-Sicherheitsund Sportkommission Nr. 17.1961.02 vom 15. August 2018, beschliesst:
+I.
+Gesetz über die Industriellen Werke Basel (IWB-Gesetz) vom 11. Februar 2009 1) (Stand
+1. Oktober 2017) wird wie folgt geändert:
+Titel nach § 34 (geändert)
+VII. 3. Videoüberwachung und Einsatz von intelligenten, fernauslesbaren
+Messeinrichtungen
+§ 35a (neu)
+1
+
+Die IWB sind berechtigt, mit Hilfe intelligenter, fernauslesbarer Messeinrichtungen
+(Smart Meter) Personendaten ohne Einwilligung der betroffenen Personen zu bearbeiten,
+soweit dies erforderlich ist für
+a)
+
+1)
+
+die Lieferung von Energie und Wasser (insbesondere für die Erstellung von
+Verbrauchsprognosen, Bilanzgruppenmeldungen, Leistungsnominationen, die
+Energiebeschaffung und das Portfoliomanagement);
+
+SG 772.300
+
+-2 -
+
+b)
+
+die Messung des Energie- und Wasserverbrauchs, der Energieproduktion und der
+Einspeisemenge;
+
+c)
+
+die Abrechnung des Energie- und Wasserverbrauchs und die Vergütung von
+Einspeisemengen;
+
+d)
+
+die Ermittlung des Netzzustandes und die Sicherstellung sicherer, effizienter und
+leistungsstarker Netze;
+
+e)
+
+das Auffinden und Unterbinden von Leistungserschleichungen.
+
+2
+
+Die IWB sind zudem berechtigt, mit Einwilligung der betroffenen Personen
+Personendaten zum Zwecke der Entwicklung und Bereitstellung von
+Energiedienstleistungen zu bearbeiten.
+3
+
+Die Einzelheiten der Datenbearbeitung gemäss Abs. 1 und 2 werden in vom
+Verwaltungsrat zu erlassenden und vom Regierungsrat zu genehmigenden
+Ausführungsbestimmungen für jedes Medium (Elektrizität, Erdgas, Fernwärme und
+Wasser) separat geregelt. Diese Ausführungsbestimmungen zur Datenbearbeitung sind
+der oder dem kantonalen Datenschutzbeauftragten im Rahmen eines
+Vorabkontrollverfahrens vorzulegen.
+4
+Ausserhalb ihres öffentlichen Auftrags sind die IWB überdies berechtigt, über die
+Schnittstellen am Smart Meter Personendaten zu bearbeiten, wenn und soweit die
+betroffene Person sie dazu beauftragt und nach angemessener Information über den
+Zweck und Inhalt der Datenbearbeitung darin schriftlich eingewilligt hat. Die IWB haben
+ausserdem sicherzustellen, dass die erhobenen Personendaten durch angemessene
+technische und organisatorische Massnahmen gegen unbefugtes Bearbeiten geschützt
+werden.
+5
+Die mit Smart Meter erhobenen Personendaten und Persönlichkeitsprofile sind nach
+zwölf Monaten zu vernichten, sofern sie nicht abrechnungsrelevant oder anonymisiert sind
+oder die betroffene Person in eine längere Aufbewahrung einwilligt. Vorbehalten bleibt
+das Bundesrecht.
+II. Änderung anderer Erlasse
+Keine Änderung anderer Erlasse.
+III. Aufhebung anderer Erlasse
+Keine Aufhebung anderer Erlasse.
+IV. Schlussbestimmung
+Diese Änderung ist zu publizieren; sie unterliegt dem Referendum und tritt am fünften Tag
+nach der Publikation des unbenutzten Ablaufs der Referendumsfrist oder im Falle einer
+Volksabstimmung am fünften Tag nach Publikation der Annahme durch die
+Stimmberechtigten in Kraft.
+
+CONVERT_885042c52a554527b7dde31550e8fef9
+
+
