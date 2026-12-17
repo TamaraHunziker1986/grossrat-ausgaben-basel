@@ -1144,13 +1144,13 @@ Automatisch gefundene Sätze aus Vorstoss, Stellungnahmen und Berichten der Regi
 - **kostenneutral** (Stellungnahme des RR, 2025-09-02): Durch den frühzeitigen Ersatz entstehen jedoch Zusatzkosten aufgrund der vorzeitigen Abschreibung der bestehenden Anlage.  Keine Kosteneinsparung für Sportvereine Für die Basler Sportvereine ergibt eine Umstellung auf LED-Technologie keine Kosteneinsparungen.  
   https://grosserrat.bs.ch/?dnr=25.5176.02
 
-## 25.5473 | SP | Anzug Amina Trevisan und Konsorten betreffend Basler Kampagne gegen den Schlaganfall
-- **mehrkosten** (Text Anzug, 2025-10-23): Im Hinblick auf die hohe Anzahl an Schlaganfällen und die hohen Folgekosten – physisch, psychisch, sozial, beruflich und ökonomisch – bitten die Unterzeichnenden den Regierungsrat, mit einer Kampagne das Wissen in der Bevölkerung über die Symptome des Schlaganfalls zu verbessern.3 Die Hirnschlagkampagne informiert über die wichtigsten Symptome und das richtige und rasche Handeln im Notfall (Alarmierung des Notruf 144  
-  https://grosserrat.bs.ch/?dnr=25.5473.01
-
 ## 25.5463 | ? | Anzug der Gesundheits- und Sozialkommission betreffend eine bessere Vernetzung der Gesundheitsakteure
 - **einsparung** (Text Anzug, 2025-10-16): Bestehende Studien zeigen, dass eine engere sektorübergreifende Zusammenarbeit sowohl die Krankheitslast bei Menschen und Tieren senkt, als auch finanzielle Einsparungen ermöglicht und die Umwelt besser schützt.  
   https://grosserrat.bs.ch/?dnr=25.5463.01
+
+## 25.5473 | SP | Anzug Amina Trevisan und Konsorten betreffend Basler Kampagne gegen den Schlaganfall
+- **mehrkosten** (Text Anzug, 2025-10-23): Im Hinblick auf die hohe Anzahl an Schlaganfällen und die hohen Folgekosten – physisch, psychisch, sozial, beruflich und ökonomisch – bitten die Unterzeichnenden den Regierungsrat, mit einer Kampagne das Wissen in der Bevölkerung über die Symptome des Schlaganfalls zu verbessern.3 Die Hirnschlagkampagne informiert über die wichtigsten Symptome und das richtige und rasche Handeln im Notfall (Alarmierung des Notruf 144  
+  https://grosserrat.bs.ch/?dnr=25.5473.01
 
 ## 25.5256 | Grüne | Motion Anina Ineichen und Konsorten betreffend Schaffung einer gesetzlichen Grundlage für die Auslagerung von Informatikdienstleistungen
 - **mehrkosten** (Stellungnahme des RR, 2025-11-26): Ein Gesetzgebungsprozess und, je nach dessen Ausgang, neue Verfahrensschritte, würden die Umsetzung von IT-Projekten verzögern und damit den eigenen Ansprüchen des Kantons in Bezug auf Kundenorientierung, Digitalisierung und IT-Sicherheit entgegenstehen. 7.3 Betriebskontinuität, Stabilität und Kostenfolgen Ein grosser Teil der heutigen IT-Services wird in partnerschaftlichen Betriebsmodellen geführt.  
