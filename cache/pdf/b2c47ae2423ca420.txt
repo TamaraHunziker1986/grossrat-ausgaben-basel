@@ -1,0 +1,100 @@
+Grosser Rat des Kantons Basel-Stadt
+
+Beschluss
+Nr.
+Vom
+
+26/51/12G
+17.12.2026
+P260600
+
+Teilrevision des Gesetzes über die direkten Steuern vom 12. April 2000 (Steuergesetz, StG)
+(Veranlagung mithilfe algorithmischer Systeme)
+26.0600.02, Bericht der WAK vom 03.11.2026
+
+://:
+
+Zustimmung
+
+Gesetz über die direkten Steuern (Steuergesetz, StG)
+Der Grosse Rat des Kantons Basel-Stadt,
+nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 26.0600.01 vom 17. Juni 2026 sowie in den
+Bericht der Wirtschafts- und Abgabekommission Nr. 26.0600.02 vom 29. Oktober 2026,
+beschliesst:
+I.
+Das Gesetz über die direkten Steuern (Steuergesetz, StG) vom 12. April 2000 1) (Stand 1. Januar 2026) wird
+wie folgt geändert:
+Titel nach § 159a (neu)
+(2. Teil/2. Abschn./B./IV.) 4. Veranlagung mithilfe algorithmischer Systeme
+§ 159b (neu)
+1
+Die Veranlagungsverfügung kann mithilfe von algorithmischen Systemen automatisiert vorbereitet und
+erlassen werden. Erfasst sind sowohl Verfügungen, die ausschliesslich automatisiert erlassen werden, als
+auch solche, die durch ein algorithmisches System wesentlich vorbereitet werden, namentlich wenn das
+System einen Entscheidungsvorschlag erzeugt, der ohne eigenständige inhaltliche Prüfung übernommen
+wird.
+2
+Die algorithmischen Systeme prüfen Steuererklärungen von im Kanton Basel-Stadt steuerpflichtigen
+Personen anhand von definierten Regeln (regelbasierte Systeme) oder unter Einsatz von KI-Systemen
+(datenbasierte Systeme bzw. Systeme mit einer lernenden Komponente). KI-Systeme können
+Steuererklärungen analysieren, vergleichen, daraus Muster erkennen sowie Wahrscheinlichkeiten im
+Hinblick auf die zu veranlagende Steuerperiode berechnen.
+1)
+
+SG 640.100
+
+Grosser Rat des Kantons Basel-Stadt
+
+3
+
+Die steuerpflichtigen Personen werden im Rahmen der Aufforderung zur Einreichung der Steuererklärung
+gemäss § 151 Abs. 1 über den möglichen Einsatz und die Funktionsweise der verwendeten KI-Systeme
+informiert. Veranlagungsverfügungen, die mithilfe von KI-Systemen erfolgen, werden entsprechend
+gekennzeichnet.
+4
+Die Steuerverwaltung stellt den Datenschutz und die Informationssicherheit der eingesetzten
+algorithmischen Systeme durch angemessene technische und organisatorische Massnahmen und geeignete
+Kontrollen sicher.
+5
+Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen, insbesondere zum
+Funktionsumfang der algorithmischen Systeme sowie zu den Massnahmen gemäss Abs. 4.
+II. Änderung anderer Erlasse
+Keine Änderung anderer Erlasse.
+III. Aufhebung anderer Erlasse
+Keine Aufhebung anderer Erlasse.
+IV. Schlussbestimmung
+Diese Änderung ist zu publizieren; sie unterliegt dem Referendum und der Regierungsrat bestimmt den
+Zeitpunkt des Inkrafttretens.
+
+Seite 2/3
+
+Grosser Rat des Kantons Basel-Stadt
+
+Gesetz über die direkten Steuern (Steuergesetz, StG)
+Der Grosse Rat des Kantons Basel-Stadt,
+nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 26.0600.01 vom 17. Juni 2026 sowie in den
+Bericht der Wirtschafts- und Abgabekommission Nr. 26.0600.02 vom 29. Oktober 2026,
+beschliesst:
+I.
+Das Gesetz über die direkten Steuern (Steuergesetz, StG) vom 12. April 2000 2) (Stand 1. Januar 2026) wird
+wie folgt geändert:
+§ 66a (neu)
+1
+
+Die Steuerverwaltung veröffentlicht ein Verzeichnis der wegen Verfolgung von öffentlichen oder
+gemeinnützigen Zwecken steuerbefreiten juristischen Personen (§ 66 lit. f).
+II. Änderung anderer Erlasse
+Keine Änderung anderer Erlasse.
+III. Aufhebung anderer Erlasse
+Keine Aufhebung anderer Erlasse.
+IV. Schlussbestimmung
+Diese Änderung ist zu publizieren; sie unterliegt dem Referendum und der Regierungsrat bestimmt den
+Zeitpunkt des Inkrafttretens.
+
+2)
+
+SG 640.100
+
+Seite 3/3
+
+

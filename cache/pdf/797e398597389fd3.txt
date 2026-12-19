@@ -1,0 +1,1831 @@
+Grosser Rat des Kantons Basel-Stadt
+
+Justiz-, Sicherheits- und Sportkommission (JSSK)
+
+An den Grossen Rat
+
+20.5485.05
+24.5209.04
+24.5208.04
+
+Justiz-, Sicherheits- und Sportkommission
+Basel, 11. Dezember 2026
+Kommissionsbeschluss vom 10. Dezember 2026
+
+Bericht der Justiz, Sicherheits- und Sportkommission
+zu einer Teilrevision des Advokaturgesetzes vom 15.05.2002
+sowie
+
+Bericht zur
+Motion Andreas Zappalà und Konsorten betreffend berufsmässige
+Vertretung durch die Interessenverbände an der Schlichtungsstelle
+und eventuell am Mietgericht
+Motion Patrizia Bernasconi und Konsorten betreffend Vertretung in
+Mietstreitigkeiten
+Motion Beda Baumgartner und Konsorten betreffend Vertretung in
+Arbeitsstreitigkeiten
+
+Publiziert am 18. Dezember 2026 auf www.grosserrat.bs.ch
+
+Seite 1/30
+
+Grosser Rat des Kantons Basel-Stadt, Justiz-, Sicherheits- und Sportkommission
+
+Inhalt
+ZUSAMMENFASSUNG…………………………………………………………………………………4
+1.
+
+AUFTRAG UND ANTRAG ....................................................................................... 5
+
+2.
+
+MOTION ZAPPALÀ ................................................................................................. 5
+
+2.1
+
+Motionsforderung .............................................................................................................................................. 6
+
+2.2
+
+Haltung Regierung............................................................................................................................................ 6
+
+2.3
+2024
+
+Stellungnahmen der Gerichte und der Aufsichtskommission über die Anwältinnen und Anwälte,
+7
+
+3.
+
+MOTION BERNASCONI .......................................................................................... 8
+
+3.1
+
+Motionsforderung .............................................................................................................................................. 8
+
+3.2
+
+Haltung Regierung............................................................................................................................................ 9
+
+4.
+
+MOTION BAUMGARTNER ..................................................................................... 9
+
+4.1
+
+Motionsforderung ............................................................................................................................................ 10
+
+4.2
+
+Haltung Regierung.......................................................................................................................................... 11
+
+4.3
+
+Stellungnahme Zivilgericht 2024 .................................................................................................................. 11
+
+5.
+
+AUSGANGSLAGE................................................................................................. 12
+
+5.1
+
+Mietstreitigkeiten ............................................................................................................................................. 12
+
+5.2
+
+Arbeitsstreitigkeiten ........................................................................................................................................ 13
+
+5.3
+Rechtliche Grundlagen .................................................................................................................................. 13
+5.3.1
+Bundesebene ......................................................................................................................................... 13
+5.3.1.1 Zivilprozessordnung .............................................................................................................................. 13
+5.3.1.2 Anwaltsgesetz ........................................................................................................................................ 15
+5.3.2
+Kantonsebene ........................................................................................................................................ 15
+5.3.2.1 Advokaturgesetz .................................................................................................................................... 15
+5.3.2.2 Gerichtsorganisationsgesetz ................................................................................................................ 15
+5.3.2.3 Gesetz über die Staatliche Schlichtungsstelle für Mietstreitigkeiten .............................................. 16
+5.4
+
+Rechtsvergleich .............................................................................................................................................. 16
+
+6.
+
+VORGEHEN DER KOMMISSION .......................................................................... 16
+
+6.1
+
+Beschlüsse der Kommission ......................................................................................................................... 16
+
+6.2
+Erwägungen der Kommission ....................................................................................................................... 17
+6.2.1
+Hearings .................................................................................................................................................. 17
+6.2.2
+Rechtliche Herausforderungen ............................................................................................................ 20
+
+Seite 2/30
+
+Grosser Rat des Kantons Basel-Stadt, Justiz-, Sicherheits- und Sportkommission
+
+6.2.3
+Vorentscheide der Kommission ........................................................................................................... 20
+6.2.3.1 Verzicht auf die Schaffung eines Mietgerichts .................................................................................. 20
+6.2.3.2 Verzicht auf die Einführung von Rechtsagentinnen und Rechtsagenten ...................................... 21
+6.3
+Änderung des Advokaturgesetzes ............................................................................................................... 22
+6.3.1
+Neuer § 4a Verbandsvertretung in Miet- und Arbeitsstreitigkeiten ................................................. 22
+6.3.2
+Ergänzung des § 22 Zuständigkeit des Präsidiums der Aufsichtskommission ............................ 25
+6.3.3
+Stellungnahme Aufsichtskommission über die Anwältinnen und Anwälte zum Gesetzesentwurf
+25
+6.4
+Weitere Diskussionspunkte ........................................................................................................................... 26
+6.4.1
+Anpassung der Strafbestimmung ........................................................................................................ 26
+6.4.2
+Berufsmässige Vertretung im Verfahren vor Steuerrekurskommission ......................................... 27
+6.5
+
+Inkraftsetzung .................................................................................................................................................. 27
+
+7.
+
+FORMALES ........................................................................................................... 27
+
+8.
+
+PRÜFUNGEN......................................................................................................... 27
+
+9.
+
+ANTRAG DER KOMMISSION ............................................................................... 28
+
+Beilagen:
+Entwurf Grossratsbeschluss……………………………………………………………………………..29
+Synopse…………………………………………………………………………………………………….31
+
+Seite 3/30
+
+Grosser Rat des Kantons Basel-Stadt, Justiz-, Sicherheits- und Sportkommission
+
+Zusammenfassung
+Die JSSK teilt die Anliegen der Motionen Zappalà1, Bernasconi2 und Baumgartner3 und
+schlägt dem Grossen Rat zu deren Umsetzung eine Änderung des Advokaturgesetzes vor,
+mit welcher die bis anhin fehlende, aber erforderliche kantonale gesetzliche Grundlage für
+die Wiedereinführung der Verbandsvertretung in Miet- und Arbeitsstreitigkeiten geschaffen
+werden soll.
+Nachdem das Parlament eine weitere Fristverlängerung für den Regierungsrat zur Umsetzung der
+drei Motionen abgelehnt hatte, beauftragte es die JSSK mit Beschluss vom 18. März 2026 direkt
+mit der Umsetzung der drei Motionen betreffend Zulassung beruflich qualifizierter Vertreterinnen
+und Vertreter von Interessenorganisationen in Miet- und Arbeitsstreitigkeiten.
+Angesichts dieser Ausgangslage war es der Kommission ein wichtiges Anliegen, dem
+parlamentarischen Auftrag zur Umsetzung der Motionen, ohne weitere zeitliche Verzögerung, mit
+der Vorlage einer bundesrechtskonformen Lösung nachzukommen.
+Bereits anlässlich der Debatten im Zusammenhang mit der Überweisung der Motionen an den
+Regierungsrat und die JSSK sowie den Zwischenberichten des Regierungsrats hatte sich eine
+breite parlamentarische Unterstützung für die Anliegen der Motionärinnen und Motionären gezeigt
+und auch im Rahmen der von der Kommission durchgeführten Hearings mit den relevanten
+gerichtlichen Behörden, Verbänden und der Advokatenkammer zeichnete sich eine weitgehende
+Zustimmung zur Wiedereinführung der beruflich qualifizierten Vertretung für Verfahren vor den
+Schlichtungsbehörden und dem Arbeitsgericht ab.
+Das System der Verbandsvertretung vor der Mietschlichtungsstelle und vor dem Arbeitsgericht
+hatte unter der kantonalen Zivilprozessordnung sehr lange Bestand und wurde auch unter der
+eidgenössischen Zivilprozessordnung, trotz fehlender gesetzlicher Grundlage, noch bis 2023 resp.
+2024 weitergeführt.
+Bei der Forderung der Motionärinnen und Motionäre handelt es sich insofern nicht eigentlich um
+eine Zulassung neuartiger Personen- oder Berufsgruppen zur beruflich qualifizierten Vertretung in
+mietrechtlichen und arbeitsrechtlichen Streitigkeiten, sondern vielmehr um die Wiederherstellung
+der früheren und über Jahre bewährten Praxis unter neuem Recht.
+Die JSSK schlägt dem Grossen Rat nach eingehender Beratung nunmehr eine Änderung des
+Advokaturgesetzes vor, mit welcher die bis anhin fehlende, aber erforderliche kantonale
+gesetzliche Grundlage für die Verbandsvertretung in Miet- und Arbeitsstreitigkeiten geschaffen
+werden soll. In einem neuen § 4a des Advokaturgesetzes wird die Zulassung der berufsmässigen
+Vertretung in mietrechtlichen und arbeitsrechtlichen Streitigkeiten vor den Schlichtungsstellen
+und bis zu einem Streitwert von 30'000 Franken auch vor Arbeitsgericht durch «beruflich
+qualifizierte Angestellte von Organisationen, die Mitglieder oder deren Kundinnen und Kunden in
+mietrechtlichen oder arbeitsrechtlichen Fragen beraten» (wie z.B. Arbeitgeberverband,
+Gewerkschaftsbund, Hauseigentümerverband, Mieterinnen- und Mieterverband, Schweizerischer
+Verband der Immobilienwirtschaft SVIT etc.), geregelt.
+Die Kommission verzichtet auf die Schaffung eines eigentlichen Mietgerichts, weil dies
+einerseits von den Motionen nicht gefordert wird und andererseits mit einem aufwändigen und
+langwierigen Umbau des gesamten kantonalen Gerichtswesens verbunden wäre und
+voraussichtlich auch sehr viel mehr Administration, Aufwand und praktische Probleme hinsichtlich
+der Besetzung generieren könnte.
+
+1
+
+Motion Andreas Zappalà und Konsorten betreffend berufsmässige Vertretung durch die Interessenverbände an der Schlichtungsstelle und eventuell am
+Mietgericht (20.5485.01)
+2
+Motion Patrizia Bernasconi und Konsorten betreffend Vertretung in Mietstreitigkeiten (24.5209.01)
+3
+Motion Beda Baumgartner und Konsorten betreffend Vertretung in Arbeitsstreitigkeiten (24.5208.01)
+
+Seite 4/30
+
+Grosser Rat des Kantons Basel-Stadt, Justiz-, Sicherheits- und Sportkommission
+
+1.
+
+Auftrag und Antrag
+
+Mit ihrem Bericht beantragt die JSSK dem Grossen Rat eine Teilrevision des
+Advokaturgesetzes, um beruflich qualifizierte Vertretungen durch Interessenorganisationen in
+Miet- und Arbeitsstreitigkeiten zuzulassen. Damit erfüllt die Kommission den Auftrag, den ihr der
+Grosse Rat mit der Überweisung der Motionen Zappalà, Bernasconi und Baumgartner am 18. März
+2026 erteilte und beantragt, die Abschreibung der Motionen als erfüllt.
+
+2.
+
+Motion Zappalà
+
+An seiner Sitzung vom 10. Februar 2021 überwies der Grosse Rat die nachstehende «Motion
+Andreas Zappalà und Konsorten betreffend berufsmässige Vertretung durch die
+Interessenverbände an der Schlichtungsstelle und eventuell am Mietgericht» dem Regierungsrat.
+«Gemäss Art. 68 der Zivilprozessordnung sind zur berufsmässigen Vertretung an Schweizer Gerichten
+Anwältinnen und Anwälte zugelassen, die nach dem Anwaltsgesetz vom 23. Juni 2000 berechtigt sind, Parteien
+vor schweizerischen Gerichten zu vertreten. In Litera b und d verweist die Zivilprozessordnung auf das kantonale
+Recht. So kann dieses unter anderem vorsehen, dass vor der Schlichtungs-behörde patentierte Sachwalterinnen
+und Sachwalter sowie Rechtsagentinnen und Rechtsagenten in Vertretung der Parteien auftreten können. Ebenso
+kann das kantonale Recht es zulassen, dass vor Miet- und Arbeitsgerichten beruflich qualifizierte Vertreterinnen
+und Vertreter auftreten können. Zu einer Schlichtungsverhandlung müssen die Parteien gemäss Art. 204 ZPO
+persönlich erscheinen, sofern sie nicht ausserkantonalen oder ausländischen Wohnsitz haben. Vom persönlichen
+Erscheinen befreit ist auch eine Partei, die wegen Krankheit, Alter oder anderen wichtigen Gründen verhindert ist
+oder als vermietende Partei die Liegenschaftsverwaltung delegiert. Bei persönlicher Teilnahme an der Verhandlung kann sich eine Partei von einer Rechtsbeiständin, einem Rechtsbeistand oder einer Vertrauensperson
+begleiten lassen.
+Von dieser Begleitmöglichkeit machen viele Vermietende ohne Liegenschaftsverwaltung und Mietende Gebrauch,
+indem sie sich durch eine Vertreterin oder einen Vertreter ihrer Interessenorganisation begleiten lassen. Schwierig
+wird die Situation, wenn eine persönliche Teilnahme nicht möglich ist und kein gesetzlicher Dispensationsgrund
+vorliegt. Die Vertrauensperson seiner Interessenorganisation kann nicht delegiert werden, da das kantonale
+Rechtes nicht vorsieht. Vor Inkrafttreten der eidgenössischen Zivilprozessordnung war es in Basel gang und gäbe,
+dass sich die Parteien durch ihre Interessenorganisationen nicht nur begleiten, sondern auch vertreten lassen
+konnten. Die heutige Unmöglichkeit liegt in erster Linie aber nicht an der Zivilprozessordnung selbst, welche eine
+Vertretung zulassen würde, sondern an der kantonalen Gesetzgebung, welche eine Schlichtungsbehörde als
+Gericht bezeichnet, sofern diese richterliche Aufgabe übernimmt, welche die berufsmässige Vertretung an den
+Gerichten den im Anwaltsregister eingetragenen Anwältinnen und Anwälten vorbehält und welche keine der oben
+zitierten Möglichkeiten vorsieht. Diese aktuelle Situation ist stossend, da Mietende und Vermietende ihre
+Streitigkeit in vielen Fällen nicht über kostspielige Anwältinnen und Anwälte regeln möchten, sondern sich am
+liebsten durch eine Vertrauensperson ihrer Interessenorganisation vertreten lassen möchten.
+Aus diesem Grund bitten die Motionäre den Regierungsrat, die gesetzlichen Grundlagen so anzupassen, dass
+eine berufsmässige Vertretung der Mietenden und Vermietenden vor der staatlichen Schlichtungsstelle für
+Mietstreitigkeiten durch ihre Mieter- und Vermieterorganisation resp. einer von ihnen angestellten Person möglich
+ist. Dass die Vertretungsmöglichkeit auf die Mietgerichte ausgeweitet werden soll, erachten die Motionäre als
+wünschenswert, überlassen die Beurteilung hingegen dem Regierungsrat.
+Andreas Zappalà, Beat Leuthardt, Jeremy Stephenson, Balz Herter, Luca Urgese, Michelle Lachenmeier, Ursula
+Metzger, René Brigger, Pascal Messerli, Edibe Gölgeli»
+
+Mit Stellungnahme vom 5. Mai 2021 (20.5485.02) erklärte der Regierungsrat die Motion als
+rechtlich zulässig und beantragte die Überweisung als Anzug.
+Anlässlich seiner Sitzung vom 9. Juni 2021 überwies der Grosse Rat dem Regierungsrat die Motion
+zur Ausarbeitung einer Vorlage.
+Mit Beschluss vom 24. September 2025 hiess der Grosse Rat die vom Regierungsrat im
+Zwischenbericht vom 11. Juni 2025 (20.5485.03) beantragte Erstreckung der Frist zur Erfüllung
+gut.
+Die im Zwischenbericht des Regierungsrats vom 11. Februar 2026 (20.5485.04) beantragte
+erneute Erstreckung der Frist bis zum 12. März 2027 lehnte der Grosse Rat mit Beschluss vom
+18. März 2026 ab und überwies die Motion an die Justiz-, Sicherheits- und Sportkommission.
+
+Seite 5/30
+
+Grosser Rat des Kantons Basel-Stadt, Justiz-, Sicherheits- und Sportkommission
+
+2.1
+
+Motionsforderung
+
+Die Motion Zappalà verlangt vom Regierungsrat eine Anpassung der gesetzlichen Grundlagen,
+damit «eine berufsmässige Vertretung der Mietenden und Vermietenden vor der staatlichen
+Schlichtungsstelle für Mietstreitigkeiten durch ihre Mieter- und Vermieterorganisation resp. einer
+von ihnen angestellten Person möglich ist.» Die Ausweitung der Vertretungsmöglichkeit auf die
+Mietgerichte erachten die Motionärinnen und Motionäre als wünschenswert, überlassen die
+Beurteilung aber dem Regierungsrat.
+Die Motionärinnen und Motionäre begründen ihre Forderung insbesondere mit der fehlenden
+kantonal-gesetzlichen Möglichkeit, nicht nur zur Begleitung der Parteien durch ihre
+Interessenorganisationen, sondern auch zur Vertretung, so wie das vor Inkrafttreten der
+eidgenössischen Zivilprozessordnung noch möglich war. In vielen Fällen möchten sich Mietende
+und Vermietende in Streitigkeiten vorzugsweise durch eine Vertrauensperson ihrer
+Interessenorganisation vertreten lassen und nicht über den Beizug kostspieliger Anwältinnen und
+Anwälte.
+Die nachträglich verlangte Abänderung der Motion, wonach die Eventualfrage betreffend Verfahren
+am Gericht auf einen späteren Zeitpunkt verschoben werden könne, da die Priorität auf dem
+Verfahren vor der Staatlichen Schlichtungsstelle für Mietstreitigkeiten liege, erachtete der
+Regierungsrat in seiner Stellungnahme vom 5. Mai 2021 (S. 4) als nicht zulässig und gelangte
+deshalb zum Schluss, dass sich die Behandlung der Motion auf den Inhalt der Motion im Zeitpunkt
+ihrer Einreichung beschränken müsse.
+
+2.2
+
+Haltung Regierung
+
+Der Regierungsrat vertrat in seiner Stellungnahme vom 5. Mai 2021 den Standpunkt, wonach unter
+Berücksichtigung der gegenwärtigen basel-städtischen Gerichtsorganisation die kantonalrechtliche
+Zulassung der Angestellten der Interessenverbände als beruflich qualifizierte Vertreterinnen und
+Vertreter im Sinne von Art. 68 Abs. 2 lit. d ZPO nur mit der Schaffung eines basel-städtischen
+Mietgerichts bundesrechtskonform umzusetzen wäre. Weil im Anfechtungsfall die gerichtliche
+Korrektur beziehungsweise Aufhebung droht, empfahl er, auf den Erlass von bundesrechtswidrigen
+Bestimmungen zu verzichten und wies gleichzeitig darauf hin, dass die Schaffung eines baselstädtischen Mietgerichts mit einem aufwändigen Umbau des kantonalen Gerichtswesens
+verbunden wäre.
+Gemäss Art. 68 Abs. 2 lit. b ZPO kann das kantonale Recht im Schlichtungsverfahren, in
+vermögenrechtlichen Streitigkeiten des vereinfachten Verfahrens sowie in den Angelegenheiten
+des summarischen Verfahrens unter anderem eine Vertretung durch Rechtsagentinnen und
+Rechtsagenten vorsehen. Im Kanton Basel-Stadt müsste das Institut des Rechtsagenten allerdings
+neu eingeführt werden. Der Regierungsrat stellte in seinen Erwägungen unter anderem in Frage,
+ob eine auf Art. 68 Abs. 2 lit. b ZPO gestützte Regelung den Anliegen der Motion angemessen
+Rechnung tragen könnte, zumal Angestellte der Interessenorganisation von einer solchen
+Erweiterung der beruflichen Vertretung nur bei vorliegender Berufszulassung zur
+Rechtsagententätigkeit profitieren würden und dasselbe Recht auch allen anderen entsprechend
+qualifizierten Rechtsagentinnen und Rechtsagenten, unabhängig von ihrem Angestelltenverhältnis,
+eingeräumt werden müsste.
+Eine zeitnahe und niederschwellige Umsetzung der Motion erachtete er nicht für möglich, zumal
+beide Umsetzungsmöglichkeiten mit erheblichem Aufwand verbunden und viele rechtliche und
+praktische Fragen aufwerfen würden, die im Hinblick auf die Schaffung allfälliger
+Gesetzesgrundlagen umfassend abgeklärt werden müssten. «Bevor unter diesen
+Voraussetzungen ein solches Gesetzgebungsprojekt angegangen wird, erscheint es sinnvoll, unter
+Einbezug der Gerichte und anderen betroffenen Institutionen eine detailliertere Auslegeordnung
+
+Seite 6/30
+
+Grosser Rat des Kantons Basel-Stadt, Justiz-, Sicherheits- und Sportkommission
+
+vorzunehmen.» (S. 7) Aufgrund des erhöhten Abklärungsbedarfs beantragte er die Überweisung
+der Motion als Anzug.
+In seinem Zwischenbericht vom 11. Juni 2025 beantragte der Regierungsrat aufgrund der
+beabsichtigten Koordination mit den sachlich zusammenhängenden Motionen Bernasconi und
+Baumgartner eine Fristerstreckung bis zum 12. Februar 2026.
+In seinem Zwischenbericht vom 11. Februar 2026 gelangte der Regierungsrat zum Schluss, dass
+aufgrund der neuen bundesgerichtlichen Rechtsprechung die Frage einer notwendigen
+Qualifikation von Verbandsvertretenden zur berufsmässigen Vertretung zwecks Gewährleistung
+eines ausreichenden Publikumsschutzes vertieft zu prüfen sei und dafür eine öffentliche
+Vernehmlassung durchführen zu wollen und beantragte deshalb eine erneute Fristerstreckung bis
+zum 12. März 2027.
+Für die detaillierten Ausführungen wird auf die Stellungahme vom 5. Mai 2021 sowie die
+Zwischenberichte vom 11. Juni 2025 sowie 11. Februar 2026 verwiesen.
+
+2.3
+
+Stellungnahmen der Gerichte und der Aufsichtskommission über die
+Anwältinnen und Anwälte, 2024
+
+Mit Schreiben vom 29. Januar 2024 liess sich das Zivilgericht zur Motion A. Zappalà vernehmen.
+Das Zivilgericht verwies im Zusammenhang mit der Einführung eines Mietgerichts auf die dem
+Gerichtsverfahren in mietrechtlichen Streitigkeiten bereits vorgelagerte paritätisch
+zusammengesetzte Schlichtungsbehörde und zog in Zweifel, ob sich eine zusätzliche paritätisch
+zusammengesetzte Instanz positiv auf die Qualität der Rechtsprechung und die
+Verhandlungsdauer auswirken würde. Unter Bezugnahme auf die bundesgerichtliche
+Rechtsprechung (BGE 141 III 439), wonach die vermieter- und die mieterseitig tätigen
+Schlichterinnen und Schlichter von ihrem entsprechenden Interessenverband zur Wahl
+vorgeschlagen werden müssen, gab es zu bedenken, dass dies bei einer Übertragung auf das
+paritätisch zusammengesetzte Mietgericht bedeuten würde, dass sowohl die nebenamtlichen
+Richterinnen und Richter als auch die Verbandsvertreterinnen und -vertreter als
+Parteivertreterinnen und -vertreter mit den Verbänden verbunden wären. Weiter führte das
+Zivilgericht aus, dass die sachliche Zuständigkeit des Mietgerichts festzulegen wäre, wobei es – für
+sinnvoll hielt, - wie beim Arbeitsgericht – nur diejenigen Streitigkeiten durch das Mietgericht
+entscheiden zu lassen, die im vereinfachten Verfahren geführt werden, weil in diesen Verfahren
+das Gericht den Sachverhalt von Amtes wegen feststellt. Während in ordentlichen Verfahren die
+Vertretung, soweit sie nicht gleichzeitig anwaltlich tätig sei, vertiefter Kenntnisse des
+Prozessrechtes bedürfe. Auch in Summarverfahren müsste aufgrund der bedeutenden zeitlichen
+Komponente weiterhin das Einzelgericht zuständig sein. Das Zivilgericht geht davon aus, dass bei
+der Einführung eines Mietgerichts mit einem administrativen (personellen und finanziellen)
+Mehraufwand zu rechnen wäre.
+Hinsichtlich der Einführung von Rechtsagentinnen und Rechtsagenten teilte das Zivilgericht die
+Haltung des Regierungsrats in seiner Stellungnahme vom 5. Mai 2021 (E.3.2.2) und sah weder in
+mietrechtlichen Verfahren noch in anderen Verfahren einen Bedarf zur Einführung solcher
+Parteivertretungen noch einen Mehrwert für die Rechtssuchenden oder das Gericht.
+Mit Schreiben vom 1. Februar 2024 teilte der Gerichtsrat mit, dass sich das Appellationsgericht,
+unter Verzicht auf eine eigene Stellungnahme, der Argumentation des Zivilgerichts und des
+Regierungsrats anschliesse und die Aufsichtskommission über die Anwältinnen und Anwälte
+sich einer Stellungnahme zur Schaffung eines Mietgerichts enthalte und in Bezug auf die Zulassung
+von Rechtsagentinnen und Rechtsagenten die Bedenken des Zivilgerichts und des Regierungsrats
+teile.
+
+Seite 7/30
+
+Grosser Rat des Kantons Basel-Stadt, Justiz-, Sicherheits- und Sportkommission
+
+Die Mietschlichtungsstelle (SSM) sah, auf entsprechendes Ersuchen um Zustellung der
+Stellungnahme aus dem Jahre 2024, diese als überholt an und verwies stattdessen auf ihre
+Aussagen anlässlich der Hearings vom 10. Juni 2026 (vgl. Ziff. 6.2.1).
+
+3.
+
+Motion Bernasconi
+
+Der Grosse Rat überwies an seiner Sitzung vom 18. September 2024 die nachstehende «Motion
+Patrizia Bernasconi und Konsorten betreffend Vertretung in Mietstreitigkeiten» dem Regierungsrat
+zur Stellungnahme.
+«Seit dem Inkrafttreten der Zivilprozessordnungen ist in zivilrechtlichen Streitigkeiten die berufsmässige
+Vertretung vor den Gerichten den im Anwaltsregister eingetragenen Anwältinnen und Anwälten vorbehalten. Der
+Kanton besitzt jedoch gemäss Art. 68 Abs. 2 lit. d ZPO die Kompetenz, in Mietstreitigkeiten beruflich qualifizierte
+Vertreterinnen und Vertreterinnen zur berufsmässigen Vertretung zuzulassen. Zur Zeit der Geltung der
+Zivilprozessordnung des Kantons Basel (ZPO BS) die Vertretung von Parteien durch die
+Interessensorganisationen wie Basler Mieterverband oder Vermieterorganisationen langjährige Praxis. Diese
+Praxis wurde auch nach Inkrafttreten der schweizerischen Zivilprozessordnung (ZPO) per 1.1.2011 fortgesetzt,
+ohne dass dafür im Kanton ein Ersatz für den weggefallenen § 216 Abs. 2 aZPO geschaffen wurde. Diese
+langjährige Praxis hat die Staatliche Schlichtungsstelle für Mietstreitigkeiten im Sommer 2023 geändert. Den
+Mitarbeitenden des Basler Mieterverbands wurde völlig überraschend und ohne Einwände der Gegenparteien in
+den jeweiligen Verfahren beschieden, sie übten die Vertretungen berufsmässig aus und könnten mangels
+gesetzlicher Grundlage nicht mehr die Mitglieder vertreten. Seit 1. Mai 2023 muss jetzt in jeder mietrechtlichen
+Streitigkeit die Vertretung im Schlichtungsverfahren durch eine Anwältin oder Anwältin erfolgen. Dies gilt sowohl
+für die Vermieter- wie auch die Mieterseite. Mit der neuen Praxis sind bewährte Dienstleistungen der Verbände
+an ihre Mitglieder nicht mehr möglich, und sowohl für die Mieter- wie auch für die Vermieterseite besteht jetzt in
+jedem Einzelfall ein höheres Kostenrisiko, welches eine einvernehmliche Lösung im Schlichtungsverfahren
+erschwert. Viele Mietparteien und «kleine» Vermieterschaften wollen ihre Streitigkeiten nicht über kostspielige
+Anwältinnen oder Anwälte regeln, sondern sich am liebsten durch eine Vertrauensperson ihrer
+Interessensorganisationen vertreten lassen. Bei der Behandlung der Motion Zappalà und Konsorten (20.5485.02)
+war im Grossen Rat und im Regierungsrat unbestritten, dass die Vertretung durch die Interessensorganisationen
+auch weiterhin möglich sein soll. Mit der unten formulierten Ergänzung schöpft der Kanton für die bestehende
+Mietschlichtungsstelle die ihm durch das Bundesrecht eingeräumte Kompetenz aus und schafft die bisher noch
+fehlende gesetzliche Grundlage für die Weiterführung der bisherigen langjährigen Praxis, die sich bewährt hat.
+Die Unterzeichnenden fordern den Regierungsrat auf, dem Grossen Rat innerhalb eines halben Jahres in der
+einschlägigen Gesetzgebung (Advokaturgesetz oder Einführungsgesetz ZPO) eine Gesetzesänderung mit
+folgendem Wortaut vorzulegen: „In Mietstreitigkeiten vor Mietschlichtungsstelle sind auch Vertreterinnen und
+Vertreter im Sinne von Art. 68 Abs. 2 lit. d ZPO zur berufsmässigen Vertretung zugelassen.“
+Patrizia Bernasconi, Andreas Zappalà, Michael Hug, Bruno Lötscher-Steiger, Luca Urgese, Pascal Pfister, Harald
+Friedl, Pascal Messerli, Bülent Pekerman»
+
+Mit Stellungnahme vom 11. Dezember 2024 (24.5209.02) erklärte der Regierungsrat die Motion
+zwar als rechtlich zulässig, verwies bei einer zwingend wörtlichen Umsetzung der in der Motion
+geforderten kantonalen Regelung aber auf das erhebliche Risiko, dass diese in einem gerichtlichen
+Normenkontrollverfahren als bundesrechtswidrig eingestuft würde und beantragte eine
+Überweisung als Anzug.
+Anlässlich seiner Sitzung vom 12. Februar 2025 überwies der Grosse Rat dem Regierungsrat die
+Motion zur Ausarbeitung einer Vorlage innert einem Jahr.
+Die im Zwischenbericht des Regierungsrats vom 11. Februar 2026 (24.5209.03) beantragte
+Erstreckung der Frist bis zum 12. März 2027 lehnte der Grosse Rat mit Beschluss vom 18. März
+2026 ab und überwies die Motion an die Justiz-, Sicherheits- und Sportkommission.
+
+3.1
+
+Motionsforderung
+
+Die Motion Bernasconi verlangt vom Regierungsrat, dem Grossen Rat innerhalb eines halben
+Jahres in der einschlägigen Gesetzgebung (Advokaturgesetz oder Einführungsgesetz ZPO) eine
+Gesetzesänderung mit folgendem Wortlaut vorzulegen: „In Mietstreitigkeiten vor
+Mietschlichtungsstelle sind auch Vertreterinnen und Vertreter im Sinne von Art. 68 Abs. 2 lit. d ZPO
+zur berufsmässigen Vertretung zugelassen.»
+
+Seite 8/30
+
+Grosser Rat des Kantons Basel-Stadt, Justiz-, Sicherheits- und Sportkommission
+
+Die Motionärinnen und Motionäre begründen ihre Forderung insbesondere damit, dass mit der seit
+dem 1. Mai 2023 geltenden neuen Praxis die Verbände ihre bewährten Dienstleistungen für ihre
+Mitglieder nicht mehr erbringen können, was sowohl für die Mieter- als auch die Vermieterseite ein
+höheres Kostenrisiko bedeute und einvernehmliche Lösungen im Schlichtungsverfahren
+erschwere. In vielen Fällen möchten sich Mietparteien und «kleine» Vermietende in Streitigkeiten
+vorzugsweise durch eine Vertrauensperson ihrer Interessenorganisation vertreten lassen und nicht
+über den Beizug kostspieliger Anwältinnen und Anwälte.
+
+3.2
+
+Haltung Regierung
+
+Der Regierungsrat kam in seiner Stellungahme vom 11. Dezember 2024 zum Schluss, dass eine
+kantonale Regelung, die die beruflich qualifizierte Vertretung vor einem Mietgericht und auch vor
+der Schlichtungsbehörde ermöglicht, ohne die Schaffung eines paritätisch ausgestalteten
+Mietgerichtes nicht möglich sei, weil Basel-Stadt im Unterschied zum Arbeitsgericht kein
+eigentliches, paritätisch ausgestaltetes Spezialgericht in Mietsachen (Mietgericht) kenne. Die
+Zulassung der Vertretung vor Mietschlichtungsstelle durch Verbände, ohne dass der Kanton über
+ein paritätisch ausgestaltetes Mietgericht verfüge, erachtete er aufgrund rechtsstaatlicher
+Überlegungen und aus Ermangelung eines höchstrichterlichen Entscheids des Bundesgerichts zu
+dieser Fragestellung als nicht angezeigt. Für die durch die Motion zwingend geforderten wörtlichen
+Umsetzung der berufsmässigen Vertretung durch Mieter- und Vermieterorganisationen vor der
+Staatlichen Schlichtungsstelle für Mietstreitigkeiten ohne Anpassung der Gerichtsorganisation und
+unter der Betrachtung von Art. 68 Abs. 2 lit. d ZPO bestünde in einem gerichtlichen
+Normenkontrollverfahren ein erhebliches Risiko, dass die in der Motion geforderte kantonale
+Regelung als bundesrechtswidrig eingestuft würde.
+Der Regierungsrat erklärte sich dennoch bereit, das Anliegen entgegenzunehmen und einen
+Lösungsvorschlag auszuarbeiten, wies aber gleichzeitig darauf hin, für eine Normierung mit
+höherer Rechtssicherheit einen grösseren Spielraum zu benötigen, als die Motion zulasse, und
+beantragte deshalb die Überweisung als Anzug sowie eine gemeinsame Umsetzung mit den
+Motionen Zappalà und Bernasconi sowie weiteren.
+In seinem Zwischenbericht vom 11. Februar 2026 gelangte der Regierungsrat zum Schluss, dass
+aufgrund der neuen bundesgerichtlichen Rechtsprechung die Frage einer notwendigen
+Qualifikation von Verbandsvertretenden zur berufsmässigen Vertretung zwecks Gewährleistung
+eines ausreichenden Publikumsschutzes vertieft zu prüfen sei und dafür eine öffentliche
+Vernehmlassung durchführen zu wollen und beantragte deshalb eine erneute Fristerstreckung bis
+zum 12. März 2027.
+Für die detaillierten Ausführungen wird auf die Stellungahme vom 11. Dezember 2024 sowie den
+Zwischenbericht vom 11. Februar 2026 verwiesen.
+
+4.
+
+Motion Baumgartner
+
+Der Grosse Rat überwies an seiner Sitzung vom 18. September 2024 die nachstehende «Motion
+Beda Baumgartner und Konsorten betreffend Vertretung in Arbeitsstreitigkeiten» dem
+Regierungsrat zur Stellungnahme.
+«Seit dem Inkrafttreten der Zivilprozessordnungen ist in zivilrechtlichen Streitigkeiten die berufsmässige
+Vertretung vor den Gerichten den im Anwaltsregister eingetragenen Anwältinnen und Anwälten vorbehalten. Der
+Kanton besitzt jedoch gemäss Art. 68 Abs. 2 lit. d ZPO die Kompetenz, in Miet- und Arbeitsstreitigkeiten beruflich
+qualifizierte Vertreterinnen und Vertreterinnen zur berufsmässigen Vertretung zuzulassen.
+Zur Zeit der Geltung der Zivilprozessordnung des Kantons Basel (ZPO BS) gestatteten die Gerichte entsprechend
+§ 216 Abs. 2 in einer langjährigen Praxis die Vertretung von Parteien durch Gewerkschaften oder Mitarbeitende
+von Gewerkschaften. Diese Praxis wurde auch nach Inkrafttreten der schweizerischen Zivilprozessordnung (ZPO)
+per 1.1.2011 fortgesetzt, ohne dass dafür im Kanton ein Ersatz für den weggefallenen § 216 Abs. 2 aZPO
+geschaffen wurde.
+
+Seite 9/30
+
+Grosser Rat des Kantons Basel-Stadt, Justiz-, Sicherheits- und Sportkommission
+
+Diese langjährige Praxis hat das Zivilgericht im Sommer 2023 geändert. Den Mitarbeitenden der Gewerkschaften
+wurde völlig überraschend und ohne Einwände der Gegenparteien in den jeweiligen Verfahren beschieden, sie
+übten die Vertretungen berufsmässig aus und könnten mangels gesetzlicher Grundlage nicht mehr die Mitglieder
+vertreten.
+Seit 1. September 2023 muss jetzt in jeder arbeitsrechtlichen Streitigkeit die Vertretung im Schlichtungs- und
+Hauptverfahren durch eine Anwältin oder Anwältin erfolgen. Dies gilt sowohl für die Arbeitgeber- wie auch für die
+Arbeitnehmerseite. Mit der neuen Praxis des Zivilgerichts sind bewährte Dienstleistungen der Verbände an ihre
+Mitglieder nicht mehr möglich, und sowohl für die Arbeitnehmer- wie auch für die Arbeitgeberseite besteht jetzt in
+jedem Einzelfall ein höheres Kostenrisiko, welches eine einvernehmliche Lösung im Schlichtungsverfahren
+erschwert. Viele Arbeitnehmende und Arbeitgebende wollen ihre Streitigkeiten nicht über kostspielige Anwältinnen
+oder Anwälte regeln, sondern sich am liebsten durch eine Vertrauensperson ihrer Interessensorganisationen
+vertreten lassen. Bei der Behandlung der Motion Zappalà und Konsorten (20.5485.02) war im Grossen Rat und
+im Regierungsrat unbestritten, dass die Vertretung durch die Interessensorganisationen auch weiterhin möglich
+sein soll.
+Mit der unten formulierten Ergänzung schöpft der Kanton für das bestehende Arbeitsgericht die ihm durch das
+Bundesrecht eingeräumte Kompetenz aus und schafft die bisher noch fehlende gesetzliche Grundlage für die
+Weiterführung der bisherigen langjährigen Praxis, die sich bewährt hat. Der Gesetzestext entspricht der Regelung
+in den Kantonen ZH und AG.
+Die Unterzeichnenden fordern den Regierungsrat auf, dem Grossen Rat innerhalb eines halben Jahres in der
+einschlägigen Gesetzgebung (Advokaturgesetz oder Einführungsgesetz ZPO) eine Gesetzesänderung mit
+folgendem Wort[l]aut vorzulegen:
+‹In Arbeitsstreitigkeiten bis zu einem Streitwert von Fr. 30'000.— sind auch Vertreterinnen und Vertreter im Sinne
+von Art. 68 Abs. 2 lit. d ZPO zur berufsmässigen Vertretung zugelassen.›
+Beda Baumgartner, Nicola Goepfert, Andreas Zappalà, Bruno Lötscher-Steiger, Luca Urgese, Harald Friedl,
+Pascal Messerli, Pascal Pfister, Michael Hug, Bülent Pekerman»
+
+Mit Stellungnahme vom 11. Dezember 2024 (24.5208.02) hielt der Regierungsrat fest, dass die
+Motion, soweit sie die Parteivertretung vor dem Arbeitsgericht betreffe, als rechtlich zulässig
+anzusehen sei. Hinsichtlich der Parteivertretung vor der Schlichtungsbehörde sah der
+Regierungsrat hingegen ein geringes Risiko, dass die kantonale Regelung in einem gerichtlichen
+Normenkontrollverfahren als bundesrechtswidrig eingestuft würde und beantragte eine
+Überweisung als Anzug.
+Anlässlich seiner Sitzung vom 12. Februar 2025 überwies der Grosse Rat dem Regierungsrat die
+Motion zur Ausarbeitung einer Vorlage innert einem Jahr.
+Die im Zwischenbericht des Regierungsrats vom 11. Februar 2026 (24.5208.03) beantragte
+Erstreckung der Frist bis zum 12. März 2027 lehnte der Grosse Rat mit Beschluss vom 18. März
+2026 ab und überwies die Motion an die Justiz-, Sicherheits- und Sportkommission.
+
+4.1
+
+Motionsforderung
+
+Die Motion Baumgartner verlangt vom Regierungsrat «innerhalb eines halben Jahres in der
+einschlägigen Gesetzgebung (Advokaturgesetz oder Einführungsgesetz ZPO) eine Gesetzesänderung mit folgendem Wortlaut vorzulegen:
+‹In Arbeitsstreitigkeiten bis zu einem Streitwert von Fr. 30'000.– sind auch Vertreterinnen und Vertreter im Sinne von Art 68 Abs. 2 lit. d ZPO zur berufsmässigen Vertretung zugelassen.›»
+Die Motionärinnen und Motionäre begründen ihre Forderung insbesondere damit, dass durch den
+notwendigen Beizug von Anwältinnen und Anwälten in jeder arbeitsrechtlichen Streitigkeit im
+Schlichtungs- und Hauptverfahren seit der neuen Praxis des Zivilgerichts bewährte
+Dienstleistungen der Verbände an ihre Mitglieder nicht mehr möglich sind. Das höhere Kostenrisiko
+sowohl für die Arbeitgeber- als auch für die Arbeitnehmerseite bedeute zudem eine Erschwerung
+einer einvernehmlichen Lösung im Schlichtungsverfahren. Viele Arbeitnehmende und
+Arbeitgebende wollen ihre Streitigkeiten nicht über kostspielige Anwältinnen oder Anwälte regeln,
+sondern sich vorzugsweise durch eine Vertrauensperson ihrer Interessensorganisationen vertreten
+lassen.
+
+Seite 10/30
+
+Grosser Rat des Kantons Basel-Stadt, Justiz-, Sicherheits- und Sportkommission
+
+4.2
+
+Haltung Regierung
+
+Der Regierungsrat kam in seiner Stellungnahme vom 11. Dezember 2024 zum Schluss, dass die
+Forderung der Motion, soweit die Vertretung durch beruflich qualifizierte Vertreter vor dem
+Arbeitsgericht gemeint ist, zulässig ist, weil im Kanton Basel-Stadt ein Arbeitsgericht besteht. Was
+die Ausdehnung der Parteivertretung auf die Schlichtungsbehörde anbelange, könnte die baselstädtische Regelung in einem Normenkontrollverfahren durch das Bundesgericht aber für
+bundesrechtswidrig erklärt werden. Allerdings schätzt der Regierungsrat dieses Risiko als nicht so
+gewichtig ein, als dass er dem Grossen Rat dringend dazu raten müsste, beruflich qualifizierte
+Vertreterinnen und Vertreter ausschliesslich vor dem Arbeitsgericht zuzulassen.
+Der Regierungsrat erklärte sich bereit, die gesetzlichen Grundlagen für die Zulassung von beruflich
+qualifizierten Vertreterinnen und Vertretern im Sinne von Art. 68 Abs. 2 lit. d ZPO vorzubereiten
+und führte dazu aus:
+«Es trifft zu, dass die prozessualen Hürden im Schlichtungsverfahren und im vereinfachten Verfahren (also
+bei arbeitsrechtlichen Streitigkeiten mit einem Streitwert von bis zu 30'000 Franken; Art. 243 Abs. 1 ZPO)
+tiefer sind als im ordentlichen Verfahren2. Gleichzeitig ist der Regierungsrat überzeugt, dass der Zugang zum
+Recht weiter erleichtert wird, wenn beruflich qualifizierte Vertreterinnen und Vertreter im Sinne von Art. 68
+Abs. 2 lit. d ZPO zugelassen werden. Gerade wenn sich die Parteien bereits durch ihren Interessenverband
+haben beraten lassen, ist es für sie naheliegender, sich auch von Angestellten dieses Verbands im
+Zivilprozess vertreten zu lassen, als eine Anwältin oder einen Anwalt zu beauftragen. Auch die Kosten dürften
+geringer ausfallen. Dazu kommt, dass diese Ausnahme vom Anwaltsmonopol in arbeitsrechtlichen
+Streitigkeiten im Kanton Basel-Stadt einer langen Tradition entspricht.»
+2
+
+So gilt im vereinfachten Verfahren etwa der Untersuchungsgrundsatz (Art. 247 Abs. 2 lit. b Ziff. 2 ZPO), was bedeutet, dass das Gericht den Sachverhalt
+von Amtes wegen feststellt. Es handelt sich dabei um eine Ausnahme vom Verhandlungsgrundsatz, der es den Parteien auferlegt, dem Gericht die
+Tatsachen, auf die sie ihre Begehren stützen, darzulegen und die Beweismittel anzugeben (Art. 55 Abs. 1 ZPO).
+
+Gleichzeitig sprach er sich dafür aus, bereits mit der gesetzlichen Bestimmung möglichst grosse
+Klarheit bezüglich der «beruflichen Qualifikation» zu schaffen und dazu prüfen zu wollen, wie weit
+die Vorgaben des Bundesrechts bzw. der bundesgerichtlichen Rechtsprechung gehen, und im
+Rahmen einer Vernehmlassung auch die betroffenen Kreise (insbesondere auch die Verbände)
+einbeziehen zu wollen.
+Zudem wies der Regierungsrat darauf hin, für eine Normierung mit höherer Rechtssicherheit einen
+grösseren Spielraum zu benötigen, als die Motion zulasse, und beantragte deshalb die
+Überweisung der Motion als Anzug sowie eine gemeinsame Umsetzung mit den Motionen Zappalà
+und Bernasconi sowie weiteren.
+In seinem Zwischenbericht vom 11. Februar 2026 gelangte der Regierungsrat zum Schluss, dass
+aufgrund der neuen bundesgerichtlichen Rechtsprechung die Frage einer notwendigen
+Qualifikation von Verbandsvertretenden zur berufsmässigen Vertretung zwecks Gewährleistung
+eines ausreichenden Publikumsschutzes vertieft zu prüfen sei und dafür eine öffentliche
+Vernehmlassung durchführen zu wollen und beantragte deshalb eine erneute Fristerstreckung bis
+zum 12. März 2027.
+Für die detaillierten Ausführungen wird auf die Stellungahme vom 11. Dezember 2024 sowie den
+Zwischenbericht vom 11. Februar 2026 verwiesen.
+
+4.3
+
+Stellungnahme Zivilgericht 2024
+
+Das Zivilgericht liess sich am 17. Oktober 2024 zur vorliegenden Motion vernehmen.
+Das Zivilgericht verwies insbesondere auf die bewusst laienfreundliche Ausgestaltung des
+Schlichtungsverfahrens und des vereinfachten Verfahrens vor dem Arbeitsgericht sowie die
+erhöhte behördliche Fragepflicht und die Bereitschaft einvernehmliche Lösungen zur Vermeidung
+von teuren Prozessen zu finden und kam zum Schluss, dass keinerlei Mehrwert für die
+Rechtssuchenden noch eine Notwendigkeit für die Erweiterung des Kreises zur berufsmässigen
+Vertretung berechtigter Personen auszumachen sei.
+
+Seite 11/30
+
+Grosser Rat des Kantons Basel-Stadt, Justiz-, Sicherheits- und Sportkommission
+
+Die Beschränkung der berufsmässigen Vertretung auf Anwältinnen und Anwälte diene dem Schutz
+der betroffenen Rechtssuchenden, insofern müssten die Anforderungen an Vertreterinnen und
+Vertreter im Sinne von Art. 68 Abs. 2 lit. d ZPO auch bei der Zulassung weitere Personen zur
+berufsmässigen Vertretung, wenn auch in reduziertem Umfang, gelten. Insbesondere sollte eine
+Berufshaftpflichtversicherung verlangt und die Ausbildung und Prüfung sowie die Aufsicht über
+diese zusätzlichen berufsmässigen Vertreterinnen und Vertreter geregelt werden. Die «blosse»
+Anstellung bei einer Interessenorganisation erachtete sie für die von der berufsmässigen
+Vertretung verlangte berufliche Qualifikation nicht als ausreichend.
+
+5.
+
+Ausgangslage
+
+Basel-Stadt verfügt gemäss Zivilprozessordnung (ZPO) über spezialisierte Schlichtungsstellen
+sowohl für Miet- als auch Arbeitsstreitigkeiten.
+
+5.1
+
+Mietstreitigkeiten
+
+Visualisierung JSD zuhanden JSSK vom 20. Mai 2026
+
+Mietstreitigkeiten fallen in die Zuständigkeit der paritätisch zusammengesetzten Staatlichen
+Schlichtungsstelle für Mietstreitigkeiten (Mietschlichtungsstelle). Kommt keine Schlichtung
+zustande, können Mietstreitigkeiten an das Zivilgericht und an das Appellationsgericht
+weitergezogen werden. Basel-Stadt kennt kein eigentliches, paritätisch ausgestaltetes
+Spezialgericht in Mietsachen (Mietgericht).
+Gemäss der bis am 8. Dezember 2001 geltenden Fassung des § 216 Abs. 2 aZPO BS waren
+beruflich
+qualifizierte
+Vertretungen
+durch
+Interessenorganisationen
+(Mieterverband,
+Vermieterorganisationen) in Mietstreitigkeiten zugelassen. Diese Praxis wurde auch nach
+Inkrafttreten der eidgenössischen Zivilprozessordnung per 1. Januar 2011 fortgesetzt und erst im
+Sommer 2023 durch die Mietschlichtungsstelle unter Berufung auf die fehlende kantonale
+gesetzliche Grundlage beendet.
+
+Seite 12/30
+
+Grosser Rat des Kantons Basel-Stadt, Justiz-, Sicherheits- und Sportkommission
+
+5.2
+
+Arbeitsstreitigkeiten
+
+Visualisierung JSD vom 20. Mai 2026 zuhanden JSSK
+
+Arbeitsrechtliche Streitigkeiten fallen in die Zuständigkeit der Schlichtungsbehörde des
+Zivilgerichts. Kommt keine Schlichtung zustanden, können Arbeitsstreitigkeiten an das paritätisch
+zusammengesetzte Arbeitsgericht als Spezialgericht und an das Appellationsgericht
+weitergezogen werden.
+Gemäss der bis am 8. Dezember 2001 geltenden Fassung des § 216 Abs. 2 aZPO BS durften im
+Verfahren vor den gewerblichen Schiedsgerichten auch berufsmässige Vertreter oder Sekretäre
+von Arbeitgeber- oder Arbeitnehmer-Verbänden zugezogen werden. Nach dem 8. Dezember 2001
+und auch noch nach dem Inkrafttreten der eidgenössischen Zivilprozessordnung am 1. Januar
+2011 wurden Angestellte von Verbänden vor der Schlichtungsbehörde und vor dem Arbeitsgericht
+als Vertreterinnen und Vertreter geduldet. Erst mit einer prozessleitenden Verfügung des
+verfahrensleitenden Präsidenten des Zivilgerichts Basel-Stadt (Arbeitsgericht) vom 27. Februar
+2024, welches mit Entscheid des Appellationsgerichts des Kantons Basel-Stadt vom 6. August
+2024 (BEZ.2024.22) bestätigt wurde, fand diese Praxis ein Ende. Das Appellationsgericht stellte in
+seinen Entscheid (Erwägung 3.2) fest, dass der Kanton Basel-Stadt vom ermächtigenden
+Vorbehalt in Art. 68 Abs. 2 lit. d ZPO bisher keinen Gebrauch gemacht habe, weshalb es an einer
+gesetzlichen Grundlage für die Zulassung von beruflich qualifizierten Vertreterinnen und Vertretern
+fehle4.
+
+5.3
+
+Rechtliche Grundlagen
+
+5.3.1
+
+Bundesebene
+
+5.3.1.1 Zivilprozessordnung
+Schweizerische Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO, SR
+272)
+➢ Art. 68 ZPO – Parteivertretung
+Art. 68 Vertragliche Vertretung
+1
+
+Jede prozessfähige Partei kann sich im Prozess vertreten lassen.
+
+2
+
+Zur berufsmässigen Vertretung sind befugt:
+a.
+b.
+
+4
+
+in allen Verfahren: Anwältinnen und Anwälte, die nach dem Anwaltsgesetz vom 23. Juni 2000
+berechtigt sind, Parteien vor schweizerischen Gerichten zu vertreten;
+vor der Schlichtungsbehörde, in vermögensrechtlichen Streitigkeiten des vereinfachten
+Verfahrens sowie in den Angelegenheiten des summarischen Verfahrens: patentierte
+Sachwalterinnen und Sachwalter sowie Rechtsagentinnen und Rechtsagenten, soweit das
+kantonale Recht es vorsieht;
+
+Vgl. Stellungnahme des Regierungsrats vom 11. Dezember 2024, Ziff.2.1, S. 4
+
+Seite 13/30
+
+Grosser Rat des Kantons Basel-Stadt, Justiz-, Sicherheits- und Sportkommission
+
+c.
+d.
+
+in den Angelegenheiten des summarischen Verfahrens nach Artikel 251 dieses Gesetzes:
+gewerbsmässige Vertreterinnen und Vertreter nach Artikel 27 SchKG;
+vor den Miet- und Arbeitsgerichten beruflich qualifizierte Vertreterinnen und Vertreter, soweit das
+kantonale Recht es vorsieht.
+
+3
+
+Die Vertreterin oder der Vertreter hat sich durch eine Vollmacht auszuweisen.
+
+4
+
+Das Gericht kann das persönliche Erscheinen einer vertretenen Partei anordnen.
+
+Gemäss Art. 68 Abs. 2 lit. d ZPO sind vor den Miet- und Arbeitsgerichten beruflich qualifizierte
+Vertreterinnen und Vertreter zur berufsmässigen Vertretung befugt, soweit das kantonale
+Recht dies vorsieht.
+Auch wenn die berufsmässige Vertretung vor allem durch Anwältinnen und Anwälte erfolgt (Art. 68
+Abs. 2 lit. a), ist der Gesetzgeber offensichtlich davon ausgegangen, dass es weitere Personen gibt
+(Art. 68 Abs. 2 lit. d), die im spezifischen Gebiet von Miet- und Arbeitsrecht über besonders
+spezialisierte Kenntnisse verfügen und dabei nicht auch - analog der Anwaltschaft - alle anderen
+Gebiete abdecken müssen.
+•
+
+Das Bundesrecht schreibt jedoch nicht vor, wer als beruflich qualifizierte Vertreterin oder
+Vertreter gilt und zugelassen wird. Diese Konkretisierung hat im kantonalen Recht zu erfolgen.
+Die Auslegung des Art. 68 Abs. 2 lit. d ZPO ist in der Lehre umstritten. In der ZPO findet sich
+keine Konkretisierung zur beruflich qualifizierten Vertretung, da Art. 68 Abs. 2 lit. d ZPO erst im
+Laufe der parlamentarischen Beratung eingefügt wurde.
+Der Bundesgerichtsentscheid vom 12. August 2025 (BGE 152 III 38, E.3.4.4.2) verlangt
+zumindest solide theoretische und praktische Kenntnisse des betroffenen Rechtsgebiets
+und des anwendbaren Prozessrechts.
+
+•
+
+Gemäss Art. 68 Abs. 2 lit. b ZPO können Rechtsagentinnen und Rechtsagenten die Vertretung
+vor Schlichtungsbehörden ausüben, wenn es das kantonale Recht vorsieht. Basel-Stadt kennt
+dieses Rechtsinstitut bisher nicht. Schweizweit haben von dieser Möglichkeit nur die Kantone
+St. Gallen, Genf und Waadt Gebrauch gemacht.
+
+➢ Art. 204 ZPO – Schlichtungsverfahren
+In Art. 204 Abs. 1 ZPO wird das persönliche Erscheinen als Grundsatz festgeschrieben, weil das
+Schlichtungsverfahren der Aussprache und Einigung der Parteien dienen soll, ohne mit dem
+Anliegen schon an das Gericht gelangen zu müssen. Die Parteien dürfen sich aber begleiten
+lassen, wobei die Vornahme prozessualer Handlungen (z.B. Abschluss eines Vergleichs) weiterhin
+der begleiteten Partei obliegt. Insbesondere an der Mietschlichtungsstelle ist es Usanz, dass sich
+Parteien von Angestellten der Interessenverbände begleiten lassen.
+Auf eidgenössischer Ebene ist in Art. 204 Abs. 3 lit. c ZPO die Möglichkeit, wonach sich Arbeitgeber
+und Vermieter in gewissen Fällen vertreten lassen können, bereits angelegt.
+→
+
+Art. 204 ZPO hat auch dann Geltung, wenn auf kantonaler Ebene eine
+Vertretungsmöglichkeit geschaffen wird.
+
+➢ Art. 243 ZPO – Vereinfachtes Verfahren
+Für Miet- und Arbeitsstreitigkeiten bis zu einem Streitwert von CHF 30'000 findet das vereinfachte
+Verfahren Anwendung, ebenso für diverse Mietstreitigkeiten (Art. 243 Abs. 2 lit.c ZPO) unabhängig
+vom Streitwert.
+Das vereinfachte Verfahren zeichnet sich aufgrund zahlreicher Formerleichterungen und der
+sozialen Untersuchungsmaxime als besonders laienfreundlich aus.
+➢ Art. 247 ZPO – Feststellung des Sachverhalts
+Gerichte wirken im vereinfachten Verfahren durch die richterliche Fragepflicht, bspw. zur Klärung
+von Widersprüchlichkeiten oder unklaren Forderungen (Art. 247 Abs. 2 ZPO), stärker ein.
+
+Seite 14/30
+
+Grosser Rat des Kantons Basel-Stadt, Justiz-, Sicherheits- und Sportkommission
+
+→
+
+Die Einschränkung der soz. Untersuchungsmaxime bei Vertretungen durch
+Anwältinnen oder Anwälte gilt gemäss neuem Urteil des Bundesgerichts auch für
+beruflich qualifizierte Vertreterinnen und Vertreter.
+Das Bundesgericht nahm in seinem Urteil Nr. 4A_482/2024 vom 12. August 2025 (BGE 152
+III 38) eine grundlegend neue Bewertung der Behandlung von beruflich qualifizierten
+Vertreterinnen und Vertretern vor. Demnach sind Personen, die nach kantonalem Recht zur
+berufsmässigen Vertretung als qualifiziert gemäss Art. 68 Abs. 2 lit. d ZPO gelten,
+Anwältinnen und Anwälten gleichzustellen. Dies bedeutet insbesondere, dass die gerichtliche
+Fragepflicht gemäss Art. 56 ZPO zur Klärung von unter anderem widersprüchlichen und
+unklaren Vorbringen, im Gegensatz zur Anwendung gegenüber nicht vertretenen Laien,
+lediglich restriktiv zu Anwendung kommt. Dies gilt auch für die sog. «soziale
+Untersuchungsmaxime» gemäss Art. 247 Abs. 2 ZPO, welche den Schutz der schwächeren
+Partei im Zivilprozess zum Zweck hat, indem das Gericht durch Fragen unter anderem zur
+Klärung des Sachverhalts und der Erbringung von Beweisen hinwirkt. Auf diese Weise
+können zum Beispiel auch Tatsachen berücksichtigt werden, auf welche sich die Parteien
+nicht explizit berufen haben. Wird nun die «schwächere» Partei von einer Verbandsvertretung
+vertreten, hat das Gericht die Partei wie eine anwaltlich vertretene Partei zu behandeln, so
+dass die richterliche Fragetätigkeit grundsätzlich nur noch restriktiv zur Anwendung kommt.
+Damit kann eine nicht genügend qualifizierte Vertretung für die vertretene Partei zu
+erheblichen Nachteilen führen.
+
+5.3.1.2 Anwaltsgesetz
+Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte vom 23. Juni 2000
+(Anwaltsgesetz, BGFA, SR 935.61)
+Art. 7, 8 und 12 des Anwaltsgesetzes regeln die fachlichen und persönlichen Voraussetzungen
+sowie die Berufsregeln (z.B. Anwaltspatent, Ausbildung, Handlungsfähigkeit, Leumund,
+Unabhängigkeit, Sorgfaltspflicht, Interessenkonflikte, Berufshaftpflicht etc.) für Anwältinnen und
+Anwälte.
+5.3.2
+
+Kantonsebene
+
+5.3.2.1 Advokaturgesetz
+Advokaturgesetz vom 15. Mai 2002 (SG 291.100) im Folgenden mit AdvG abgekürzt
+Gemäss § 4 AdvG dürfen auf kantonaler Ebene in erster Linie Anwältinnen und Anwälte
+berufsmässige Vertretungen vor den Gerichten des Kantons Basel-Stadt vornehmen.
+§ 6 AdvG regelt den Spezialfall der Substituten, die im Rahmen ihrer Ausbildung zur Anwältin oder
+zum Anwalt vor Gericht auftreten. Das einfache und schlanke Verfahren ermöglicht die Zulassung
+zur berufsmässigen Vertretung für eine beschränkte Zeit.
+5.3.2.2 Gerichtsorganisationsgesetz
+Gesetz betreffend die Organisation der Gerichte und der Staatsanwaltschaft vom 3. Juni 2015
+(Gerichtsorganisationsgesetz, GOG, SG 154.100)
+Gemäss § 5 GOG verfügt Basel-Stadt über das Zivilgericht und das diesem zugeordnete
+paritätisch zusammengesetzte Arbeitsgericht als Spezialgericht. Die (nicht paritätisch
+zusammengesetzte) Schlichtungsbehörde des Zivilgerichts übt ihre Schlichtungstätigkeit
+vorgelagert dem Arbeitsgericht aus.
+Das Zivilgericht verfügt über eine Abteilung für Mietstreitigkeiten, das kein Mietgericht ist. Die
+Schlichtungstätigkeit wird gemäss § 6 GOG über die paritätisch zusammengesetzte Staatliche
+Schlichtungsstelle für Mietstreitigkeiten (Mietschlichtungsstelle, SSM) wahrgenommen.
+
+Seite 15/30
+
+Grosser Rat des Kantons Basel-Stadt, Justiz-, Sicherheits- und Sportkommission
+
+→
+
+In der Lehre ist umstritten, ob es sich bei der Mietschlichtungsstelle um ein Spezialgericht
+im Sinne von Art. 68 Abs. 2 lit. d ZPO handelt. Teilweise wird die Meinung vertreten, dass ein
+paritätisch
+zusammengesetztes
+Schlichtungsorgan
+mit
+einer
+gewissen
+Entscheidungskompetenz als spezielle Gerichtsbarkeit verstanden werden sollte, so dass
+auch Verbandsvertretungen zugelassen wären.
+
+5.3.2.3 Gesetz über die Staatliche Schlichtungsstelle für Mietstreitigkeiten
+Gesetz über die Staatliche Schlichtungsstelle für Mietstreitigkeiten vom 8. Februar 1995
+(Schlichtungsstellengesetz, SG 215.400)
+
+5.4
+
+Rechtsvergleich
+
+Die meisten Kantone kannten die berufsmässige Vertretung durch beruflich qualifizierte
+Vertreterinnen und Vertretern bereits unter altem, noch kantonalem Prozessrecht und haben diese
+Institution unter der neuen ZPO mit gewissen Eigenheiten weitergeführt.
+Die Visualisierung des JSD vom 20. Mai 2026 gibt einen Überblick über die verschiedenen
+kantonalen Ausprägungen:
+
+6.
+
+Vorgehen der Kommission
+
+Nach der direkten Überweisung der Motionen Zappalà , Bernasconi und Baumgartner am 18. März
+2026 an die JSSK liess sich die Kommission am 20. Mai 2026 in Anwesenheit der Vorsteherin des
+JSD sowie durch die Co-Leiterin sowie eine Juristin des Zentralen Rechtsdiensts (ZRD) über die
+Forderungen und Herausforderungen der Motionen sowie über den Bearbeitungsstand informieren.
+Der ZRD übergab der Kommission ein umfangreiches Paper zum Einstieg in die Arbeit und
+begleitete diese auch in den weiteren Beratungen.
+Die JSSK befasste sich an insgesamt acht Sitzungen5 mit den drei Motionen.
+
+6.1
+
+Beschlüsse der Kommission
+
+Eintreten war unbestritten.
+In der Schlussabstimmung beschloss die Kommission einstimmig mit 11 Stimmen, dem
+Grossen Rat den Beschlussentwurf zur Teilrevision des Advokaturgesetzes, mit welcher die
+beruflich qualifizierte Vertretung durch Interessenorganisationen in Miet- und Arbeitsstreitigkeiten
+wieder ermöglicht werden soll, zur Genehmigung zu unterbreiten.
+
+5
+
+18. März, 22. April, 20. Mai, 3. und 10. Juni, 9. und 16. September, 18. November 2026
+
+Seite 16/30
+
+Grosser Rat des Kantons Basel-Stadt, Justiz-, Sicherheits- und Sportkommission
+
+6.2
+
+Erwägungen der Kommission
+
+6.2.1
+
+Hearings
+
+Der Kommission war die Anhörung der Gerichte, Mietschlichtungsstelle, Advokatenkammer Basel
+und der betroffenen Verbände ein wichtiges Anliegen und führte mit diesen Hearings am 3. und 10.
+Juni 2026 durch.
+Einem Teil der Verbände geht es nur um die Zulassung der berufsmässigen Vertretung im
+Schlichtungsverfahren, nicht aber an den Gerichten. So äusserten die Vertretungen des
+Hauseigentümerverband und des Mieterverbands deutlich, dass für sie die Schlichtung im Fokus
+stehe und nicht das Verfahren vor Mietgericht.
+Appellationsgericht, Zivilgericht und Mietschlichtungsstelle zeigten sich gegenüber den
+Motionsforderungen offen. Das Zivilgericht sprach sich aber klar gegen die Schaffung eines
+paritätisch zusammengesetzten Mietgerichts aus.
+Arbeitsgeberverband und Advokatenkammer lehnen die von der Motion Baumgartner geforderte
+Zulassung von Verbandsvertretungen auch vor Arbeitsgericht ab.
+Sämtliche Hearingteilnehmenden betonten die Wichtigkeit von klaren, der Anwaltschaft ähnlichen
+Regeln hinsichtlich Zulassung (fachliche und persönliche Voraussetzungen, Berufsregeln) und
+Aufsicht.
+➢ Appellationsgericht
+Das Appellationsgericht, vertreten durch dessen Präsidenten, lic. iur. André Equey, betonte, zum
+jetzigen Zeitpunkt lediglich eine provisorische Einschätzung geben zu können.
+Das Appellationsgericht beurteilt die Situation im Arbeitsrecht, wo eine Vertretung durch beruflich
+qualifizierte Vertreterinnen und Vertreter vor dem spezialisierten Arbeitsgericht möglich und
+deshalb unbestritten ist, dass, wenn eine Vertretung vor Arbeitsgericht vorgesehen sei, eine solche
+auch vor der vorgelagerten Schlichtungsbehörde zulässig sein müsse, anders als in Mietsachen
+vor Gericht (vgl. Ziff. 6.2.3.1).
+Ohne schon eine abschliessende Beurteilung vorgenommen zu haben, hält das Appellationsgericht
+die Vertretung durch beruflich qualifizierte Vertreterinnen und Vertreter auch vor der
+Mietschlichtungsstelle durchaus für möglich. Die Anwendbarkeit von 68 Abs. 2 lit. d ZPO auf die
+Mietschlichtungsstelle müsse geprüft werden, zumal, auch wenn Schlichtungsstellen formell keine
+Gerichte seien, in zahlreichen Fällen die auf Gerichte anwendbare ZPO-Bestimmungen auch auf
+Schlichtungsbehörden Anwendung finden.
+Die Konkretisierung des in der ZPO verwendeten Begriffs der beruflich qualifizierten Vertreterinnen
+und Vertreter bezeichnete das Appellationsgericht mit Blick auf die Rechtssicherheit als
+wünschenswert, insbesondere sollte geklärt werden, wer überhaupt zugelassen werde könne, nur
+Mitarbeitende von Interessensverbänden oder auch weitere Kreise. Auch das Vorsehen gewisser
+Mindestanforderungen wurde als sinnvoll bezeichnet.
+Nach Ansicht des Appellationsgerichts könnte BGE 152 III 38 durchaus so ausgelegt werden, dass
+bei Mitarbeitenden von Interessenverbänden die berufliche Qualifikation vermutet werden dürfe
+und eine Prüfung nur erfolgen müsste, wenn im Einzelfall gegenteilige Hinweise vorlägen.
+Eine Art Zulassungsverfahren, allerdings nicht im Sinne einer Prüfung der Kenntnisse oder einer
+Eignungsprüfung, wurde ebenfalls als sinnvoll bezeichnet.
+➢ Zivilgericht
+Das Zivilgericht, vertreten durch deren Präsidentin, Dr. iur. Eva Bachofner, verwies zunächst auf
+die Zahlen. Demnach behandelt die Mietschlichtungsstelle jährlich ca. 1'400 Fälle, wovon ca. 100
+Fälle an das Zivilgericht weitergezogen werden. Im Arbeitsrecht geht es um ca. 500 bis 600
+Schlichtungsverfahren, davon werden 60 bis 100 Fälle an das Arbeitsgericht weitergezogen.
+Das Zivilgericht sei anlässlich der Vernehmlassung im Jahre 2024 davon ausgegangen, dass es
+ein paritätisch zusammengesetztes Gericht, wie es bei der Entstehung der ZPO angedacht
+
+Seite 17/30
+
+Grosser Rat des Kantons Basel-Stadt, Justiz-, Sicherheits- und Sportkommission
+
+gewesen sei, brauche. Entgegen dem sei dies in vielen Kantonen aber anders umgesetzt worden.
+Ob diese Lösungen einer gerichtlichen Überprüfung standhalten würden, sei allerdings offen.
+Das Zivilgericht ist gegenüber den Motionsforderungen grundsätzlich offen, erachtet es aber für
+wichtig, dass kein neues paritätisch zusammengesetztes Mietgericht geschaffen werde, weil
+im Gegensatz zum paritätisch zusammengesetzten Arbeitsgericht bereits eine vorgelagerte,
+paritätisch zusammengesetzte Schlichtungsbehörde besteht (vgl. Ziff. 6.2.3.1).
+In seinem Urteil aus dem Jahre 2025 (BGE 152 III 38) habe das Bundesgericht entschieden, dass
+eine beruflich qualifizierte Vertretung gleich wie eine anwaltschaftliche Vertretung behandelt wird.
+Das bedeute, dass ebenso wie bei den Anwältinnen und Anwälten seitens des Gerichts keine
+Hilfestellung geboten werden dürfe. Die Erfahrung habe gezeigt, dass Verbandsvertretungen
+grundsätzlich über die im vereinfachten Verfahren erforderlichen Sachkenntnisse in Miet- und
+Arbeitsfällen verfügten.
+Wichtig ist, dass Verbandsvertreterinnen und -vertreter in einem Prozess ausschliesslich die
+Interessen der Mandantschaft vertreten und nicht die Verbandsinteressen.
+➢ Staatlichen Schlichtungsstelle für Mietstreitigkeiten Basel-Stadt (Mietschlichtungsstelle, SSM)
+Die Mietschlichtungsstelle, vertreten durch die Vorsitzende der Schlichtungskommission der
+Staatlichen Schlichtungsstelle für Mietstreitigkeiten Basel-Stadt (SSM), lic. iur. Sara Lehner, sowie
+die Leiterin der SSM, MLaw Elena Hermann, signalisierte eine offene Haltung gegenüber den
+Motionsanliegen. Die berufsmässige Vertretung, insbesondere in der Verhandlung und im Umgang
+miteinander, bringe in vielen Fällen einen grossen Mehr- sowie Strukturierungswert. In gewissen
+Fällen berge die Konstellation aber auch Risiken, weshalb der Mietschlichtungsstelle der
+Publikumsschutz sehr wichtig sei und demzufolge ein grosses Anliegen, die berufliche Vertretung
+nicht in ungeschulte Hände zu geben.
+Insofern stelle sich bspw. die Frage, ob eine Liste mit Personen, die eine genügende Ausbildung
+durchlaufen haben, geführt werden soll oder die blosse Anstellung bei einem Verband schon
+genüge. Darüber hinaus müsste nicht nur ein gewisser Umgang mit dem Mietrecht, sondern auch
+mit dem prozessualen Verfahren sichergestellt werden, weil die beruflichen Vertreterinnen und
+Vertreter gleich wie Anwältinnen und Anwälte als Profis behandelt werden. Ebenso wäre eine klare
+Regelung erwünscht, wer überhaupt vertreten dürfe. Für die Anwaltschaft gebe es Regelungen
+hinsichtlich der Unvereinbarkeit. Ev. wären Einschränkungen beim Einsitz im Gremium erforderlich,
+was letztlich aber auch mehr Aufwand für die Organisation der Schlichtungsstelle bedeuten würde.
+Organisatorisch könnte es schwierig werden, weil gewisse Personen nicht mehr im Gremium
+eingesetzt werden könnten.
+➢ Advokatenkammer Basel
+Der Advokatenkammer, vertreten durch deren Präses, lic. iur. Andrea Gysin, ist nebst der
+bundesrechtskonformen Ausgestaltung kantonaler Anpassungen der Schutz der betroffenen
+Rechtssuchenden ein Hauptanliegen. Im Hinblick auf das Schutzbedürfnis des Publikums müssten
+bei der berufsmässigen Vertretung vergleichbare Anforderungen wie sie das BGFA für Anwältinnen
+und Anwälte, insbesondere hinsichtlich Berufshaftpflichtversicherung, Ausbildung und Aufsicht,
+statuiert, gegeben sein.
+Es müsse ein spezielles Augenmerk auf die Unabhängigkeit der berufsmässigen Vertreterinnen
+und Vertreter gelegt werden, zumal es zu einem Spannungsverhältnis zwischen der individuellen
+Mandatsführung und der Verbandspolitik führen könne, weil Verbände auch politische und
+kollektive Interessen vertreten.
+Auch weitere Pflichten, wie bspw. Schweigepflicht, Aktenführung etc., denen die Anwaltschaft
+unterliege, müssten geklärt werden, ebenso das erforderliche materielle Fachwissen sowie die
+Kenntnisse über das Prozessieren am Zivilgericht.
+Wenn nicht besondere Voraussetzungen für Vertreterinnen und Vertreter von Verbänden gegeben
+sein müssen, werde aus Sicht der Anwaltschaft sicherlich die Frage nach der Bedeutung für die
+Aufsicht über die Anwältinnen und Anwälte und für die Berufshaftpflichtversicherung aufkommen.
+
+Seite 18/30
+
+Grosser Rat des Kantons Basel-Stadt, Justiz-, Sicherheits- und Sportkommission
+
+Das in den Motionen erhöhte Kostenrisiko beim Beizug von Anwältinnen und Anwälten wurde unter
+Hinweis auf die Pflicht zur wirtschaftlichen Fallführung sowie auf die Möglichkeit der unentgeltlichen
+Prozessführung für mittellose Parteien relativiert. Dadurch, dass Rechtsschutzversicherungen den
+Prozess in den klassischen Versicherungsbereichen Arbeitsrecht und Mietrecht zu einem Grossteil
+finanzieren, müsse die Klientschaft weder Anwaltshonorar, Verfahrenskosten noch im Falle des
+Unterliegens Parteientschädigung an die Gegenseite zahlen, so dass die Fälle auch bei einem
+Beizug einer Anwältin oder eines Anwalts nicht zwingend teurer seien.
+➢ Mieterinnen- und Mieterverband Basel (MV)
+Der MV, vertreten durch deren Geschäftsleiterin, lic. phil.I Patrizia Bernasconi, wies darauf hin,
+dass die frühere Praxis der Verbandsvertretung vor Mietschlichtungsstelle gut funktioniert habe.
+Aus Sicht des MV habe diese sogar den Rechtszugang der Mitglieder erleichtert und eine
+kompetente Unterstützung ermöglicht, weshalb der Wunsch bestehe, die frühere Praxis auf eine
+gesetzliche Grundlage zu stellen.
+Die als niederschwellige Institution konzipierte Mietschlichtungsstelle soll eine einfache, rasche und
+möglichst einvernehmliche Beilegung von Konflikten ermöglichen. Auch wenn eine
+anwaltschaftliche Vertretung nicht zwingend erforderlich ist, kann eine solche in gewissen Fällen
+dennoch angezeigt sein. Einerseits könne sich die Mandatierung einer Anwältin oder eines Anwalts
+in gewissen Situationen als schwierig erweisen. Andererseits möchten viele Personen keine
+anwaltschaftliche Vertretung, sondern bevorzugen, durch den MV vertreten zu werden. Auch
+notwendige Korrekturen an Eingaben an die Schlichtungsstelle und Gerichte können durch den MV
+einfacher geleistet werden.
+Dem MV ist bewusst, dass das Gericht Fehler von beruflich qualifizierten Vertretungen nicht
+ausgleichen müsse. Der MV verfüge über qualifizierte und erfahrene Mitarbeitenden, die sich
+regelmässig weiterbilden, auf dem neusten Stand der Rechtsprechung seien und die Praxis und
+Abläufe der Mietschlichtungsstelle kennen, so dass eine professionelle Unterstützung der
+Mitglieder gewährleistet werden könne.
+Die Motion Zappalà würde die Möglichkeit schaffen, Mitglieder, bspw. auch bei Abwesenheit
+aufgrund eines Unfalls, vor Mietschlichtungsstelle, wie es auch Anwältinnen und Anwälten möglich
+sei, zu vertreten.
+Der MV signalisierte seine Bereitschaft eine sinngemässe Anwendung der Berufsregelungen für
+Anwältinnen und Anwälte zu akzeptieren und wies darauf hin, dass er über eine
+Berufshaftpflichtversicherung analog zur Anwaltschaft verfügt.
+➢ Hauseigentümerverband Basel-Stadt (HEV)
+Der HEV, vertreten durch dessen Geschäftsführer, lic. iur. Andreas Zappalà, wies darauf hin, dass
+der zentrale Punkt der Motion die Mietschlichtungsstelle betreffe. HEV oder MV sollen ihre
+Mitglieder, in deren Begleitung oder ohne, vor der Mietschlichtungsstelle vertreten können. Dem
+HEV gehe es nur um die Fälle, in denen Hauseigentümerinnen oder Hauseigentümer eine
+Vertretung benötigen, weil sie nicht im Kanton wohnen oder sich speziell dispensieren lassen
+haben. In den anderen Fällen würde der HEV nur begleiten.
+Der HEV verfügt über Haftpflichtversicherungen und Vertretungen würden auch nur von
+langjährigen, juristisch ausgebildeten Mitarbeitenden gemacht.
+Zur eventualiter Schaffung eines Mietgerichts vgl. Ziff. 6.2.3.1.
+➢ Arbeitsgeberverband Region Basel
+Der Arbeitgeberverband, vertreten durch dessen Bereichsleiter Arbeitsrecht, Arbeitsmarkt und
+GAV-Politik, Dr. iur. Alexander Frei, führt aus, dass die Erfahrungen aus der früheren Praxis
+zeigten, dass eine Vertretung von Rechtssuchenden durch Verbandsvertreterinnen und -vertreter
+im vorgelagerten arbeitsrechtlichen Schlichtungsverfahren sowohl die Interessen der Parteien als
+auch der Schlichtung begünstigen und auch der Prozessökonomie diene.
+Der Arbeitgeberverband spricht sich dafür aus, dass seine Verbandsvertreterinnen und -vertreter
+die Mitglieder in arbeitsrechtlichen Schlichtungsverhandlungen vertreten können. Weil die beiden
+
+Seite 19/30
+
+Grosser Rat des Kantons Basel-Stadt, Justiz-, Sicherheits- und Sportkommission
+
+Bereiche sehr ähnlich gelagert seien, sollten Verbandsvertretungen aber auch in mietrechtlichen
+Schlichtungsverhandlungen möglich sein.
+Im nachgelagerten Gerichtsverfahren trete nach Ansicht des Arbeitgeberverbandes der
+Publikumsschutz in den Vordergrund. Um unnötige Kosten und Verfahren zu vermeiden, verlangen
+prozessuale Fragen und auch die eingeschränkte richterliche Fragepflicht nach einer qualifizierten
+Prozessvertretung. Deshalb empfehle der Arbeitgeberverband seinen Mitgliedern gemäss
+langjähriger Praxis, den Beizug einer Anwältin oder eines Anwaltes, sobald es in das gerichtliche
+Verfahren gehe.
+➢ Gewerkschaftsbund
+Der Gewerkschaftsbund, vertreten durch seinen Mandatsanwalt, lic. iur. Guido Erler, empfahl die
+Annahme alle drei Motionen und die Wiederherstellung der früheren Praxis sowohl für das
+Schlichtungs- als auch das Gerichtsverfahren. Bis 2023 sei weder in anderen Kantonen noch in
+Basel-Stadt die Vertretung durch Gewerkschaftsvertreterinnen oder Gewerkschaftsvertreter ein
+Problem gewesen. Die Rechtsabteilung der Gewerkschaften habe immer rechtlich qualifizierte
+Leute gehabt, die auch die Prozessführung vor erster Instanz gewährleisten konnten.
+6.2.2
+Rechtliche Herausforderungen
+Die Kommission sah sich insbesondere mit folgenden rechtlichen Herausforderungen konfrontiert:
+• Schaffung eines bundesrechtskonformen Gesetzes, das einer abstrakten Normenkontrolle
+standhalten würde.
+− Zur umstrittenen Auslegung des Art 68 Abs. 2 lit. d ZPO und für die Ausführungen zum
+BGE 152 III 38 wird auf Ziff. 5.3.1.1 hiervor verwiesen.
+− Zur Problematik des fehlenden Mietgerichts und der in der Lehre umstrittenen
+«Stellung» der Mietschlichtungsstelle als spezielle Gerichtsbarkeit wird auf die
+Ausführungen unter Ziff. 5.3.1.1 hiervor verwiesen.
+• Gewährleistung des Publikumsschutzes
+− durch qualifizierte Verbandsvertretungen, da die richterliche Fragepflicht bei einer
+anwaltschaftlichen oder der beruflich qualifizierten Vertretung einer Prozesspartei
+ebenso wie bei einer anwaltschaftlichen Vertretung stark eingeschränkt ist.
+Vgl. hierzu die Ausführungen unter Ziff. 5.3.1.1 hiervor;
+− durch Regelung der Zulassungsvoraussetzungen und Aufsicht.
+• Gewährleistung der rechtsgleichen Zulassung von Verbandsvertretungen
+6.2.3
+
+Vorentscheide der Kommission
+
+Vor der Erarbeitung des Gesetzesentwurfs fällte die Kommission folgende Vorentscheide:
+→ Verzicht auf die Schaffung eines Mietgerichts
+→ Verzicht auf die Einführung von Rechtsagentinnen und Rechtsagenten
+6.2.3.1 Verzicht auf die Schaffung eines Mietgerichts
+Folgende Lösungsansätze zur Ermöglichung einer bundeskonformen Vertretung beruflich
+qualifizierter Vertreterinnen und Vertreter auch vor dem Zivilgericht standen zur Diskussion:
+• Schaffung eines dem Zivilgericht zugeordneten paritätisch zusammengesetzten Mietgerichts;
+• Überführung des Status quo (Abteilung für Mietstreitigkeiten), indem ein als Einzelgericht
+ausgestaltetes Mietgericht geschaffen würde.
+→
+
+Die JSSK gelangte zum Schluss, auf die Schaffung eines eigentlichen Mietgerichts zu
+verzichten, da ein Mietgericht
+−
+−
+−
+
+von den Motionen nicht gefordert wird;
+einen aufwändigen Umbau des kantonalen Gerichtswesens erfordern würde;
+sehr viel mehr Administration und Aufwand generieren würde;
+
+Seite 20/30
+
+Grosser Rat des Kantons Basel-Stadt, Justiz-, Sicherheits- und Sportkommission
+
+−
+
+voraussichtlich mit praktischen Problemen hinsichtlich Besetzung verbunden wäre, da
+viele spezialisierte Personen, die bereits bei der Schlichtungsstelle oder den betroffenen
+Verbänden tätig sind, entfallen würden.
+Dies hat zur Konsequenz, dass auch nach der vorgeschlagenen Änderung des Advokaturgesetzes
+(vgl. Ziff. 6.3) eine Vertretung durch qualifizierte Verbandsvertretungen in Mietsachen nur vor der
+Mietschlichtungsstelle, nicht aber in einem allfälligen Gerichtsverfahren zulässig sind.
+Ein anderslautender Antrag wurde nicht gestellt.
+Zur Haltung des Regierungsrats wird auf die Ausführungen unter Ziff. 2.2 sowie 3.2 verwiesen
+und hinsichtlich der Haltung des Zivilgerichts und Appellationsgerichts anlässlich der
+Vernehmlassung auf die Ziff. 2.3 hiervor.
+Anlässlich des Hearings zeigte sich das Zivilgericht gegenüber den Motionsforderungen
+grundsätzlich offen, erachtete es aber für wichtig, dass kein neues paritätisch
+zusammengesetztes Mietgericht geschaffen werden soll, weil bereits eine paritätisch
+zusammengesetzte Schlichtungsbehörde besteht. Zur Begründung führte es aus, dass ein
+paritätisch zusammengesetztes Gericht mit sehr viel mehr Administration und Aufwand verbunden
+und letztlich auch weniger flexibel ist. Zudem warnte es aufgrund der Regelung (§ 57 GOG),
+wonach eine Parteivertretung an einem Gericht, an welchem diese auch Einsitz hat, nicht zulässig
+ist, vor einer zusätzlichen Einschränkung bei der Berufung geeigneter Personen.
+Das Appellationsgericht äusserte sich anlässlich des Hearings dahingehend, nochmals eine
+kritische Überprüfung auf die Bundeskonformität für den Fall vornehmen zu wollen, dass der
+Gesetzgeber einer beruflich qualifizierten Vertretung in Mietsachen vor Gericht vorsehen sollte.
+Dies, zumal in der Lehre seit dem Urteil des Appellationsgerichts vom 6. August 2024
+(BEZ.2024.22) einige zusätzlichen Stimmen die Möglichkeit einer Vertretung durch beruflich
+qualifizierte Vertreterinnen und Vertreter auch vor einem ordentlichen Gericht als zulässig einstufen
+und diese Möglichkeit auch in über 10 Kantonen vorgesehen sei.
+Die Mietschlichtungsstelle signalisierte, ohne sich konkret zur Schaffung eines Mietgerichts zu
+äussern, eine offene Haltung gegenüber den Motionsanliegen.
+Die Vertretungen des MV und HEV brachten anlässlich des Hearings deutlich zum Ausdruck, dass
+für sie die berufsmässige Vertretung vor der Schlichtungsstelle im Fokus stehe.
+Seitens des HEV wurde darauf hingewiesen, dass die eventualiter Aufnahme eines Mietgerichts in
+die Motion mit der Initiative des MV zusammenhänge, das Mietgericht aber nicht im Zentrum der
+Motion stehe, weil solche Vertretungen bisher nur selten erfolgten.
+Die Vertretung des Gewerkschaftsbunds empfahl die Annahme alle drei Motionen und die
+Wiederherstellung der früheren Praxis sowohl für das Schlichtungs- als auch das
+Gerichtsverfahren.
+6.2.3.2 Verzicht auf die Einführung von Rechtsagentinnen und Rechtsagenten
+Gemäss Art. 68 Abs. 2 lit. b ZPO können Rechtsagentinnen und Rechtsagenten die Vertretung vor
+Schlichtungsbehörden ausüben, soweit es das kantonale Recht vorsieht.
+Basel-Stadt kennt dieses Rechtsinstitut bisher nicht. Schweizweit haben von dieser Möglichkeit nur
+die Kantone St. Gallen, Genf und Waadt Gebrauch gemacht.
+Regierungsrat, Gerichte und die Aufsichtskommission über die Anwältinnen und Anwälte sprachen
+sich gegen die Einführung von Rechtsagentinnen und Rechtsagenten aus. Vgl. hierzu die
+Ausführungen unter Ziff. 2.2 und 2.3 hiervor.
+→
+Inhaltlich der Argumentation des Regierungsrats folgend gelangte die Kommission zum
+Schluss, auf die Einführung von Rechtsagentinnen und Rechtsagenten zu verzichten, da
+keine politische Forderung zur Einführung des in Basel-Stadt bisher unbekannten
+Rechtsinstituts der Rechtsagentinnen und Rechtsagenten besteht.
+Ein anderslautender Antrag wurde nicht gestellt.
+
+Seite 21/30
+
+Grosser Rat des Kantons Basel-Stadt, Justiz-, Sicherheits- und Sportkommission
+
+6.3
+
+Änderung des Advokaturgesetzes
+
+Gemäss Art. 68 Abs. 2 lit. d ZPO sind vor den Miet- und Arbeitsgerichten beruflich qualifizierte
+Vertreterinnen und Vertreter zur berufsmässigen Vertretung befugt, soweit das kantonale Recht
+dies vorsieht. Basel-Stadt fehlt seit 2001 eine entsprechende gesetzliche Grundlage. Zur
+Wiederherstellung der bis 2023 resp. 2024 bewährten Praxis resp. damit nebst der Vertretung
+durch Anwältinnen und Anwälte auch neue Berufs- bzw. Personengruppen zugelassen werden
+können, schlägt die Kommission eine Änderung des Advokaturgesetzes vor. In einem neuen
+«§ 4a Verbandsvertretung in Miet- und Arbeitsstreitigkeiten» sollen die Zulassungskriterien, das
+Verfahren und die Aufsicht geregelt werden. In § 22 Abs. 1 erfolgt eine Ergänzung. Vgl. Synopse
+im Anhang.
+6.3.1
+
+Neuer § 4a Verbandsvertretung in Miet- und Arbeitsstreitigkeiten
+
+§ 4a
+Verbandsvertretung in Miet- und Arbeitsstreitigkeiten
+1 In miet- und arbeitsrechtlichen Streitigkeiten ist im Verfahren vor den Schlichtungsstellen im Sinne von Art. 68 Abs. 2
+
+lit. d Schweizerische Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 2008 auch eine
+berufsmässige Vertretung zugelassen durch beruflich qualifizierte Angestellte von Organisationen, die Mitglieder oder
+deren Kundinnen und Kunden in mietrechtlichen oder arbeitsrechtlichen Fragen beraten. Dies gilt in arbeitsrechtlichen
+Streitigkeiten bis zu einem Streitwert von Fr. 30'000 auch vor Arbeitsgericht.
+2 Die betreffenden Organisationen stellen sicher, dass die genügende berufliche Qualifikation vorliegt. Eine solche liegt
+
+in der Regel vor für Schlichtungsverfahren ab einem einjährigen und für Verfahren vor dem Arbeitsgericht ab einem
+zweijährigen Arbeitsverhältnis bei der entsprechenden Organisation oder vergleichbarer praktischer Tätigkeit.
+3 Die beruflich qualifizierten Vertreterinnen und Vertreter vertreten im konkreten Mandat ausschliesslich die Interessen
+
+ihrer Mandantinnen und Mandanten. Es gelten für sie sinngemäss die für die Anwältinnen und Anwälte geltenden
+Berufsregeln, insbesondere bezüglich der Unabhängigkeit im konkreten Mandat, der Schweigepflicht und der
+Aktenführung, sowie die Anforderungen betreffend die persönlichen Voraussetzungen.
+4 Allfällige Kosten dieser berufsmässigen Vertretung können der vertretenen Partei nicht entschädigt werden.
+5 Die betreffenden Organisationen weisen für ihre Angestellten eine genügende Haftpflichtversicherung nach Massgabe
+
+von Art. 12 lit. f BGFA nach.
+6 Die betreffenden Organisationen beantragen die Zulassung und melden jeweils umgehend das Ausscheiden der
+
+qualifizierten Vertreterinnen und Vertreter bei der Aufsichtsbehörde über die Anwältinnen und Anwälte. Der Entscheid
+über die Zulassung und das Ausscheiden wird im Kantonsblatt publiziert und den Schlichtungsstellen und dem
+Arbeitsgericht zur Kenntnis gebracht.
+7 Die beruflich qualifizierten Vertreterinnen und Vertreter unterstehen der Disziplinaraufsicht durch die Aufsichtsbehörde
+
+über die Anwältinnen und Anwälte. Das entsprechende Disziplinarrecht kommt sinngemäss zur Anwendung.
+
+Abs. 1
+Abs. 1 regelt die Grundkompetenz und stellt fest, dass nebst der Anwaltschaft berufsmässige
+Vertretungen auch «durch beruflich qualifizierte Angestellte von Organisationen, die Mitglieder oder
+deren Kundinnen und Kunden in mietrechtlichen oder arbeitsrechtlichen Fragen beraten» im
+Verfahren vor den Schlichtungsstellen zugelassen sind.
+In arbeitsrechtlichen Streitigkeiten, die im vereinfachten Verfahren bis zu einem Streitwert von
+30'000 Franken durchgeführt werden, ist die berufsmässige Vertretungen auch vor Arbeitsgericht
+zugelassen.
+Für die Zulassung zur berufsmässigen Vertretung wurde, in Anlehnung an die Zürcher Regelung,
+eine möglichst breite Formulierung gewählt. Damit soll eine Privilegierung bisheriger Verbände
+verhindert werden und auch anderen − gegenwärtigen oder künftigen − Organisationen, die die
+Voraussetzungen erfüllen, die Zulassung zur Verbandsvertretung ermöglicht werden.
+Die breite Formulierung «oder deren Kundinnen und Kunden» geht auf die Diskussion im
+Zusammenhang mit der Zulassung des Schweizerischen Verbands der Immobilienwirtschaft SVIT
+Seite 22/30
+
+Grosser Rat des Kantons Basel-Stadt, Justiz-, Sicherheits- und Sportkommission
+
+zurück, insbesondere auf den Umstand, dass die Vermietenden dort nicht direkt Mitglieder des
+Verbands sind, vielmehr Firmen, die Vermietenden vertreten. Die Zulassung von SVIT war in der
+Kommission unbestritten, zumal der Verband bereits vor der Änderung der Praxis an der
+Mietschlichtungsstelle zugelassen war. Mit der nunmehr gewählten Formulierung soll die
+Zulassung zur berufsmässigen Vertretung auch «SVIT-ähnlichen» Organisationen ermöglicht
+werden.
+Abs. 2
+Der Sicherstellung der genügenden beruflichen Qualifikation der Vertreterinnen und
+Vertreter durch die betreffende Organisation kommt im Zusammenhang mit dem neuen Urteil des
+Bundesgerichts (BGE 152 III 38), wonach die Einschränkung der soz. Untersuchungsmaxime bei
+Vertretungen durch Anwältinnen oder Anwälte auch für beruflich qualifizierte Vertreterinnen und
+Vertreter gilt, eine wichtige Bedeutung zu. Aufgrund der vorgeschlagenen Formulierung wird
+klargestellt, dass die Zuständigkeit und Verantwortung für die genügende berufliche Qualifikation
+der Vertretung bei der entsprechenden Organisation liegt. Entsprechend dieser Haftung kann
+davon ausgegangen werden, dass die Organisationen Mitarbeitende delegieren, die aufgrund ihrer
+Tätigkeit auf dem entsprechenden Sachgebiet über ein grosses Fachwissen verfügen.
+Für Schlichtungsverfahren reicht eine einjährige Tätigkeit bei der entsprechenden Organisation.
+Für Verfahren vor dem Arbeitsgericht wird hingegen ein zweijähriges Arbeitsverhältnis bei der
+entsprechenden Organisation vorausgesetzt, weil das gerichtliche Verfahren zusätzliche
+Kenntnisse des Prozessrechts erfordert.
+Mit der Formulierung «vergleichbare praktische Tätigkeit» wird auf Konstellationen Bezug
+genommen, in denen Organisationen Juristinnen und Juristen beschäftigen, die das Sachgebiet
+kennen, weil sie sich bereits im Studium einlässlich mit den Rechtsgebieten befasst haben oder
+gar über ein Anwaltspatent verfügen.
+Mit der Festschreibung der Mindestdauer des Arbeitsverhältnisses oder einer vergleichbaren
+praktischen Tätigkeit sollen einheitliche Kriterien zur Beurteilung der genügenden beruflichen
+Qualifikation geschaffen werden, um zu verhindern, dass letztlich Gerichte in jedem Einzelfall
+darüber entscheiden müssen.
+Abs. 3
+Abs. 3 verdeutlicht, dass es in den Verfahren um miet- und arbeitsrechtliche Streitigkeiten nicht um
+die Verbandsinteressen geht. Beruflich qualifizierte Vertreterinnen und Vertreter vertreten
+ausschliesslich die Interessen ihrer Mandantschaft und nicht die Interessen ihres Verbands.
+Die für Anwältinnen und Anwälte geltenden Berufsregeln (Art. 12 BGFA) gelten sinngemäss auch
+für die beruflich qualifizierten Vertreterinnen und Vertreter. So unterliegen die Vertreterinnen und
+Vertreter insbesondere der Unabhängigkeit im konkreten Mandat, der Schweigepflicht und der
+Pflicht zur Aktenführung, mit welcher die Informationspflicht der Mandantschaft durch die
+Vertreterinnen und Vertreter abgedeckt ist. Analog zu den Anwältinnen und Anwälte haben sie auch
+die Anforderungen betreffend die persönlichen Voraussetzungen (Art. 8 Abs. 1 BGFA) zu erfüllen,
+welche Handlungsfähigkeit, Leumund, etc. umfassen.
+Auf Anregung der Aufsichtskommission über die Anwältinnen und Anwälte hin (vgl. Ziff. 6.3.2) nahm
+die Kommission eine redaktionelle Anpassung vor, so dass die Geltung der Berufsregeln und der
+persönlichen Voraussetzungen analog den Regeln für die Anwältinnen und Anwälte nunmehr
+getrennt aufgelistet werden.
+Abs. 4
+Allfällige Kosten einer berufsmässigen Vertretung kann die Organisation, ähnlich wie bei
+Rechtschutzversicherungen, nicht an andere Prozessparteien überwälzen.
+Dieser Bestimmung kommt keine allzu grosse Bedeutung zu, da bei Schlichtungen keine
+Parteientschädigungen ausgerichtet werden und die Kosten, selbst in den gerichtlichen Verfahren
+um Miet- und Arbeitsstreitigkeiten, relativ tief angesetzt sind.
+
+Seite 23/30
+
+Grosser Rat des Kantons Basel-Stadt, Justiz-, Sicherheits- und Sportkommission
+
+Es besteht kein Anspruch auf unentgeltliche Rechtspflege, weil die durch den vorrangigen Vertrag
+(mit der Organisation) gedeckte Partei für das konkrete Verfahren nicht als «bedürftig» gilt.
+Abs. 5
+Da beruflich qualifizierte Vertreterinnen und Vertreter gemäss BGE 152 III 38 i.S.v. Art. 68 Abs. 2
+lit. d ZPO wie Anwältinnen und Anwälte zu behandeln sind, haften sie für prozessrechtliche Fehler.
+Die betreffende Organisation muss deshalb über eine Haftpflichtversicherung für ihre
+Mitarbeitenden verfügen.
+Sämtliche
+Verbände
+bestätigten anlässlich
+der
+Hearings,
+Berufshaftpflichtversicherungen für ihre Mitarbeitenden zu verfügen.
+
+bereits
+
+heute
+
+über
+
+Abs. 6
+Die Zulassung der qualifizierten Vertreterinnen und Vertreter muss von der Organisation bei der
+Aufsichtsbehörde über die Anwältinnen und Anwälte6 beantragt werden. Die Prüfung fokussiert
+sich dabei auf die Erfüllung der persönlichen Voraussetzungen sowie die erforderliche
+Tätigkeitsdauer.
+Die Kommission verzichtete mit Blick auf mögliche Dynamiken sowie allfällige
+datenschutzrechtliche Fragen bewusst auf die Festschreibung einer Liste resp. eines Registers
+analog zum Anwaltsregister. Sie hielt an diesem Entscheid auch nach Eingang der Stellungnahme
+und Einwand der Aufsichtskommission über die Anwältinnen und Anwälte (Ziff. 6.3.3) fest, weil sie
+die Publikation im Kantonsblatt zum Schutz des Publikums als wichtig erachtet. Die für die
+Publikation anfallenden Kosten können dem Verband überbunden werden.
+Die Verantwortung über die konkrete Arbeitstätigkeit der Vertreterinnen und Vertreter liegt bei den
+Organisationen und bildet deshalb nicht Inhalt der Prüfung durch die Aufsichtsbehörde.
+Damit den Behörden und dem Publikum klar ist, wer zur berufsmässigen Vertretung zugelassen
+resp. aus der Organisation ausgeschieden ist, wird der Entscheid über die Zulassung resp. das
+Ausscheiden im Kantonsblatt publiziert und gleichzeitig auch den Schlichtungsstellen und dem
+Arbeitsgericht mitgeteilt.
+Unter die Formulierung «Ausscheiden» ist nebst dem Erlöschen des Arbeitsverhältnisses, bspw.
+aufgrund der Kündigung von Mitarbeitenden, auch der Umstand zu subsumieren, dass die
+Organisation als Ganzes die Voraussetzung nicht mehr erfüllt, weil sie bspw. nicht mehr über eine
+Haftpflichtversicherung verfügt, womit diese Voraussetzung bei allen qualifizierten Vertreterinnen
+und Vertretern der betreffenden Organisation automatisch nicht mehr gegeben ist.
+Die vom ZRD vorgeschlagene Formulierung, wonach die betreffenden Organisationen umgehend
+«Änderungen betreffend die Zulassungsvoraussetzungen der qualifizierten Vertreterinnen und
+Vertreter» bei der Aufsichtsbehörde über die Anwältinnen und Anwälte melden müssen, wurde von
+der Kommission ohne Gegenstimmen verworfen.
+Abs. 7
+Die beruflich qualifizierten Vertreterinnen und Vertreter werden, unter sinngemässer Anwendung
+des Disziplinarrechts für Anwältinnen und Anwälte, ebenfalls der Disziplinaraufsicht durch die
+Aufsichtsbehörde über die Anwältinnen und Anwälte unterstellt, wobei es nicht um die inhaltliche
+Erfüllung des Mandats geht, sondern bspw. um das Vorliegen von Interessenkonflikten.
+Entgegen der Empfehlung der Aufsichtskommission über die Anwältinnen und Anwälte in ihrer
+Stellungnahme vom 23. Oktober 2026 (vgl. Ziff. 6.3.3) verzichtete die Kommission auf eine
+Ergänzung des § 21 AdvG um die Zuständigkeit der Aufsichtskommission für Disziplinarverfahren
+gegen Verbandsvertretungen. Einerseits regelt § 21 Abs. 1 AdvG die Zuständigkeit der
+Aufsichtskommission für «alle Entscheide» im Bereich des Aufsichts- und Disziplinarwesens, «die
+6
+
+Die sogenannte «Aufsichtskommission für Anwältinnen und Anwälte» führt das Anwaltsregister und übt die Aufsicht über die Anwältinnen und Anwälte im
+Kanton Basel-Stadt aus. Sie setzt sich paritätisch aus Mitgliedern der basel-städtischen Gerichte sowie Vertreter/innen der hiesigen Anwaltschaft
+zusammen.
+Die Entscheide der Aufsichtskommission über die Anwältinnen und Anwälte sind kostenpflichtig. Die Gebühren werden im Reglement über die
+Gerichtsgebühren (Gerichtsgebührenreglement, GGR, SG 154.810) festgelegt.
+
+Seite 24/30
+
+Grosser Rat des Kantons Basel-Stadt, Justiz-, Sicherheits- und Sportkommission
+
+nicht einer anderen Stelle zugewiesen sind» und andererseits folgt in Abs. 2 mit dem Begriff
+«insbesondere» eine nicht abschliessende Aufzählung, so dass eine Ergänzung nicht zwingend
+erforderlich ist. Die Kommission ist der Meinung, dass die Festschreibung der Zuständigkeit der
+Aufsichtskommission für Disziplinarverfahren gegen Verbandsvertretungen in § 4a Abs. 7 AdvG
+genügt.
+6.3.2
+
+Ergänzung des § 22 Zuständigkeit des Präsidiums der Aufsichtskommission
+
+§ 22
+Zuständigkeit der Präsidentin bzw. des Präsidenten der Aufsichtskommission
+1 Die Präsidentin oder der Präsident der Aufsichtskommission entscheidet:
+
+a)
+b)
+c)
+d)
+e)
+
+über den Eintrag ins kantonale Anwaltsregister,
+über Fragen betreffend die Substitution gemäss § 6,
+über die Zulassung zum Anwaltsexamen und zur Eignungsprüfung im Sinne des Anwaltsgesetzes,
+über die Eintragung bei der Aufsichtsbehörde von Anwältinnen und Anwälten von Mitgliedstaaten der EU
+oder der EFTA, die in der Schweiz unter ihrer ursprünglichen Berufsbezeichnung ständig Parteien vor
+Gerichtsbehörden vertreten dürfen,
+über die Anordnung vorsorglicher Massnahmen bei der Einleitung eines Disziplinarverfahrens, wenn Gefahr
+im Verzug ist,
+
+f)
+
+über Einsichtsbegehren in das kantonale Anwaltsregister.,
+
+g)
+
+über Fragen betreffend die Verbandsvertretung in Miet- und Arbeitsstreitigkeiten gemäss § 4a.
+
+Die Kommission teilt die Haltung der Aufsichtskommission über die Anwältinnen und Anwälte (vgl.
+Ziff. 6.3.3), wonach es nicht sinnvoll wäre, den Entscheid über die Zulassung von
+Verbandsvertretungen der gesamten Aufsichtskommission zuzuweisen und hat deshalb mit lit. g
+eine entsprechende Ergänzung des § 22 Abs. 1 AdvG vorgenommen.
+6.3.3
+
+Stellungnahme Aufsichtskommission über die Anwältinnen und Anwälte zum
+Gesetzesentwurf
+Nach Ausarbeitung des Gesetzesentwurfs ersuchte die JSSK die Aufsichtskommission über die
+Anwältinnen und Anwälte unter Vorlage des Entwurfs um Stellungnahme.
+Die Aufsichtskommission bezeichnete in ihrer Stellungnahme vom 23. Oktober 2026 die Betrauung
+der Aufsichtskommission mit den Aufgaben der Zulassung von Angestellten von Organisationen im
+Bereich des Miet- und Arbeitsrechts zur Vertretung vor den Schlichtungsstellen und dem
+Arbeitsbericht sowie deren disziplinarischen Beaufsichtigung nicht für sinnvoll und sah darin im
+Vergleich zur restlichen Schweiz ein Novum.
+Sie stellte fest, dass sie bei der Zulassung der qualifizierten Vertreterinnen und Vertreter faktisch
+einzig das Vorliegen des geforderten Arbeitsverhältnisses sowie das Vorliegen einer genügenden
+Haftpflichtversicherung prüfen könne, weil der Gesetzesentwurf offen lasse, worin die berufliche
+Qualifikation der Angestellten bestehen soll bzw. deren Sicherstellung den betreffenden
+Organisationen überlasse und sich einzig über die Mindestdauer des Arbeitsverhältnisses bei der
+entsprechenden Organisation äussere.
+Sie kritisierte die Erwähnung der «persönlichen Voraussetzung» unter den Berufsregeln (Abs. 3,
+Satz 2) unter Verweis auf die entsprechende Regelung im BGFA (Art. 7 fachliche
+Voraussetzungen, Art. 8 persönliche Voraussetzungen, Art. 12 u. 13 Berufsregeln) als
+systematisch falsch und wenig sinnvoll, zumal offenbleibe, was unter diesen Umständen unter den
+«Berufsregeln» für die Verbandsvertreterinnen und -vertreter, im Sinne von persönlichen
+Voraussetzungen, zu verstehen sei.
+Die «sinngemässe» Anwendung der anwaltsrechtlichen Berufspflichten bleibe aufgrund eines
+fehlenden Massstabs zur Bemessung der Anwendung der für die Anwältinnen und Anwälte
+geltenden Berufsregeln bei disziplinarischen Anzeigen letztlich «eine Leerformel, die unter dem
+verfassungsrechtlichen Gebot der genügenden Bestimmtheit von Rechtsnormen Bedenken
+erweckt.»
+
+Seite 25/30
+
+Grosser Rat des Kantons Basel-Stadt, Justiz-, Sicherheits- und Sportkommission
+
+Die Betrauung der Aufsichtskommission mit den Aufgaben der Zulassung und der disziplinarischen
+Aufsicht verursache administrativen Aufwand, ohne einen Mehrnutzen zu generieren.
+In Ermangelung einer konkreten Festlegung der notwendigen Qualifikationen für die beruflichen
+Vertreterinnen und Vertreter könne, analog der gesetzlichen Ausgestaltung im Kanton BaselLandschaft und den Ausführungen des Regierungsrats des Kantons Basel-Landschaft in dessen
+Vorlage an den Landrat vom 3. Dezember 2024, auf den Einbezug der Aufsichtskommission in die
+Zulassung und Beaufsichtigung der beruflichen Vertretungen verzichtet werden und die
+Konkretisierung dieser Qualifikationen auch den Gerichten überlassen werden.
+Für den Fall, dass der Gesetzgeber an seiner Absicht, die Aufsichtskommission mit den Aufgaben
+der Zulassung zu betreuen, festhalten sollte, müsste die Zuständigkeit für den Entscheid über die
+Zulassung von Berufsvertretungen, analog dem Entscheid über die Eintragung von Anwältinnen
+und Anwälten ins Anwaltsregister (§ 22 Abs. 1 lit. a AdvG), dem Präsidium der
+Aufsichtskommission zugewiesen werden. Ebenso müsste die Zuständigkeit der AK für die
+disziplinarische Aufsicht in § 21 Abs. 2 AdvG um die Zuständigkeit für Disziplinarverfahren gegen
+Berufsvertretungen ergänzt werden.
+Eine allfällige Registrierung zugelassener Berufsvertretungen könnte gleich wie das
+Anwaltsregister auf der Homepage der Aufsichtskommission mittels einer eigenen Liste
+geschehen, womit sich, aufgrund der öffentlichen Einsehbarkeit, auch die vorgesehene Mitteilung
+an die Schichtungsstellen und dem Arbeitsgericht erübrigen würde.
+Die Aufsichtskommission empfiehlt das Vorgehen bei der Löschung aus dem Anwaltsregister auch
+für den Entzug der Vertretungszulassung. Gemäss geltender Praxis der Aufsichtskommission
+erfolgt die Löschung aus dem Anwaltsregister, nach entsprechender Meldung durch eine Anwältin
+oder einen Anwalt, mittels einfacher Verfügung der Präsidentin der Aufsichtskommission. Auf eine
+förmliche, mit Kosten verbundene Publikation, wird verzichtet, weil die betroffene Anwältin oder
+Anwalt auch nicht mehr auf der Homepage der Aufsichtskommission erscheint.
+Die Kommission nahm die Stellungnahme der Aufsichtskommission zur Kenntnis und machte
+folgende Anpassungen:
+− redaktionelle Anpassung des § 4a Abs. 3 AdvG im Sinne einer sprachlich sauber getrennten
+Aufführung der Berufsregeln und der persönlichen Voraussetzungen;
+− Ergänzung des § 22 Abs. 1 AdvG, so dass der Entscheid über die Zulassung von
+Verbandsvertretungen der Präsidentin oder dem Präsidenten und nicht der gesamten
+Aufsichtskommission zugewiesen wird.
+Am Verzicht auf die Festschreibung einer Liste resp. eines Registers analog zum Anwaltsregister
+hielt die Kommission aus datenschutzrechtlichen Gründen jedoch fest und erachtet die Publikation
+auch des Ausscheidens im Kantonsblatt zum Schutz des Publikums insofern als wichtig.
+Ebenso verzichtete sie auf eine Ergänzung des § 21 AdvG um die Zuständigkeit der
+Aufsichtskommission für Disziplinarverfahren gegen Verbandsvertretungen, weil sie die Zuweisung
+der Zuständigkeit in § 4a Abs. 7 AdvG als genügend erachtet.
+Für die Details wird auf die Ausführungen zu den einzelnen Bestimmungen unter Ziff. 6.3.1 sowie
+6.3.2 verwiesen.
+
+6.4
+
+Weitere Diskussionspunkte
+
+6.4.1
+
+Anpassung der Strafbestimmung
+
+Seitens des ZRD wurde die Frage aufgeworfen, ob die Strafbestimmung (§ 28 a AdvG), im Sinne
+einer Ergänzung der beruflich qualifizierten Vertreterinnen und Vertreter, nicht angepasst werden
+müsste.
+Die Kommission verzichtete auf eine Ergänzung der Strafbestimmung (§ 28 a AdvG), zumal eine
+gewisse Kontrollfunktion bereits über die Publikation der Zulassung und das Ausscheiden erfolge.
+Es wurde kein Antrag gestellt.
+
+Seite 26/30
+
+Grosser Rat des Kantons Basel-Stadt, Justiz-, Sicherheits- und Sportkommission
+
+6.4.2
+
+Berufsmässige Vertretung im Verfahren vor Steuerrekurskommission
+
+Im Zusammenhang mit der Zulassung wurde auch die berufsmässige Vertretung im Verfahren vor
+der Steuerrekurskommission, wo für die Zulassung lediglich die Handlungsfähigkeit vorausgesetzt
+wird und die für die Anwältinnen und Anwälte anwendbaren Berufsregeln sinngemäss gelten,
+thematisiert. Weil mit dem vorliegenden Gesetzesentwurf für die berufsmässige Vertretung vor den
+Schlichtungsbehörden strengere Anforderungen festgeschrieben werden sollen, wurde die Frage
+aufgeworfen, ob nicht auch bei der Steuerrekurskommission, um eine gewisse Bevorzugung der
+berufsmässigen Vertretung vor Steuerrekurskommission zu verhindern, eine Verschärfung
+erforderlich wäre.
+Seitens des ZRD wurde als möglicher Grund für die weniger strengen Anforderungen an die
+berufsmässige Vertretung vor der Steuerrekurskommission auf die im Unterschied zum
+Zivilprozess, wenn auch leicht eingeschränkt geltende Untersuchungsmaxime hingewiesen.
+Die Kommission sah letztlich keine Veranlassung für eine Anpassung bei der berufsmässigen
+Vertretung
+vor
+Steuerrekurskommission.
+Historisch
+gesehen
+sollte
+bei
+der
+Steuerrekurskommission, als eine Art Spezialgericht, im Interesse des Publikums die Vertretung
+durch Treuhänderinnen und Treuhänder sichergestellt werden, da es oftmals um sehr komplexe
+Verhältnisse und grosse Zahlenmengen geht und die Instruktion einer Anwältin oder eines
+Anwaltes sehr aufwendig und teuer wäre. Zudem handelt es sich auch nicht um derart viele
+Verfahren wie im Miet- oder Arbeitsrecht. In den Hearings wurde auch darauf hingewiesen, dass
+bei einer Öffnung der berufsmässigen Vertretung im Mietverfahren, diese nicht so einfach
+ausgestaltet werden sollte wie bei der Steuerrekurskommission, sondern etwas an die Regelung
+für die Anwaltschaft angeglichen werden sollte.
+Ein Antrag wurde nicht gestellt.
+
+6.5
+
+Inkraftsetzung
+
+Die Kommission beschloss stillschweigend, den Entscheid über die Inkraftsetzung usanzgemäss
+dem Regierungsrat zuzuweisen.
+
+7.
+
+Formales
+
+Mit der Unterbreitung der vom Grossen Rat verlangten Vorlagen sind die Motionen Zappalà,
+Bernasconi und Baumgartner erfüllt (§ 43 Abs. 5 GO). Der Grosse Rat entscheidet mit dem
+Eintreten auf das Geschäft gleichzeitig auch über die Abschreibung der Motionen, so dass eine
+gesonderte formelle Abschreibung nicht erforderlich ist.
+
+8.
+
+Prüfungen
+
+Das Justiz- und Sicherheitsdepartement hat die Änderung des Advokaturgesetzes gemäss
+§ 4 Abs. 1 des Gesetzes über Publikationen im Kantonsblatt und über die Gesetzessammlung
+des Kantons Basel-Stadt vom 19. Oktober 2016 (Publikationsgesetz; SG 151.200) in
+redaktioneller und gesetzestechnischer Hinsicht geprüft.
+Die Kommission ist in Fällen, in denen sie dem Parlament wie vorliegend eine Vorlage selbstständig
+unterbreitet, nicht zu einer Prüfung des Kommissionsberichts auf die finanzielle und wirtschaftliche
+Tragweite gemäss § 8 des Gesetzes über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz)
+vom 14. März 2012 verpflichtet.7
+
+7
+
+vgl. Ratschlag und Bericht des Regierungsrats betreffend Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz) vom 21.09.2011
+(11.1273.01), S. 25 f.
+
+Seite 27/30
+
+Grosser Rat des Kantons Basel-Stadt, Justiz-, Sicherheits- und Sportkommission
+
+9.
+
+Antrag der Kommission
+
+Gestützt auf ihre Ausführungen und ihrem einstimmigen Beschluss vom 16. September 2026
+beantragt die Justiz-, Sicherheits- und Sportkommission dem Grossen Rat, die Annahme des
+nachfolgenden Beschlussentwurfes zur Änderung des Advokaturgesetzes sowie die
+Abschreibung der Motionen Zappalà, Bernasconi und Baumgartner als erfüllt.
+Die Kommission hiess vorliegenden Bericht mit Zirkularbeschluss vom 10. Dezember 2026 gut und
+bestimmte ihre Präsidentin zur Sprecherin.
+Im Namen der Kommission
+Hanna Bay
+Präsidentin
+Beilagen:
+Entwurf Grossratsbeschluss
+Synopse
+
+Seite 28/30
+
+Grosser Rat des Kantons Basel-Stadt, Justiz-, Sicherheits- und Sportkommission
+
+Grossratsbeschluss
+Advokaturgesetz
+Änderung vom [Datum]
+Der Grosse Rat des Kantons Basel-Stadt,
+nach Einsichtnahme in den Bericht der Justiz-, Sicherheits- und Sportkommission Nr. 20.5485.05
+vom 11. Dezember 2026,
+beschliesst:
+I.
+Advokaturgesetz vom 15. Mai 2002 8) (Stand 1. Juli 2020) wird wie folgt geändert:
+§ 4a (neu)
+Verbandsvertretung in Miet- und Arbeitsstreitigkeiten
+1
+In miet- und arbeitsrechtlichen Streitigkeiten ist im Verfahren vor den Schlichtungsstellen im Sinne
+von Art. 68 Abs. 2 lit. d Schweizerische Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19.
+Dezember 2008 9) auch eine berufsmässige Vertretung zugelassen durch beruflich qualifizierte
+Angestellte von Organisationen, die Mitglieder oder deren Kundinnen und Kunden in
+mietrechtlichen oder arbeitsrechtlichen Fragen beraten. Dies gilt in arbeitsrechtlichen Streitigkeiten
+bis zu einem Streitwert von Fr. 30'000 auch vor Arbeitsgericht.
+2
+Die betreffenden Organisationen stellen sicher, dass die genügende berufliche Qualifikation
+vorliegt. Eine solche liegt in der Regel vor für Schlichtungsverfahren ab einem einjährigen und für
+Verfahren vor dem Arbeitsgericht ab einem zweijährigen Arbeitsverhältnis bei der entsprechenden
+Organisation oder vergleichbarer praktischer Tätigkeit.
+3
+Die beruflich qualifizierten Vertreterinnen und Vertreter vertreten im konkreten Mandat
+ausschliesslich die Interessen ihrer Mandantinnen und Mandanten. Es gelten für sie sinngemäss
+die für die Anwältinnen und Anwälte geltenden Berufsregeln, insbesondere bezüglich der
+Unabhängigkeit im konkreten Mandat, der Schweigepflicht und der Aktenführung, sowie die
+Anforderungen betreffend die persönlichen Voraussetzungen.
+4
+Allfällige Kosten dieser berufsmässigen Vertretung können der vertretenen Partei nicht
+entschädigt werden.
+5
+Die betreffenden Organisationen weisen für ihre Angestellten eine genügende
+Haftpflichtversicherung nach Massgabe von Art. 12 lit. f BGFA nach.
+6
+Die betreffenden Organisationen beantragen die Zulassung und melden jeweils umgehend das
+Ausscheiden der qualifizierten Vertreterinnen und Vertreter bei der Aufsichtsbehörde über die
+Anwältinnen und Anwälte. Der Entscheid über die Zulassung und das Ausscheiden wird im
+Kantonsblatt publiziert und den Schlichtungsstellen und dem Arbeitsgericht zur Kenntnis gebracht.
+7
+Die beruflich qualifizierten Vertreterinnen und Vertreter unterstehen der Disziplinaraufsicht durch
+die Aufsichtsbehörde über die Anwältinnen und Anwälte. Das entsprechende Disziplinarrecht
+kommt sinngemäss zur Anwendung.
+§ 22 Abs. 1
+1
+Die Präsidentin oder der Präsident der Aufsichtskommission entscheidet:
+f) (geändert) über Einsichtsbegehren in das kantonale Anwaltsregister,
+8)
+9)
+
+SG 291.100
+SR 272
+
+Seite 29/30
+
+Grosser Rat des Kantons Basel-Stadt, Justiz-, Sicherheits- und Sportkommission
+
+g)
+
+(neu) über Fragen betreffend die Verbandsvertretung in Miet- und Arbeitsstreitigkeiten gemäss
+§ 4a.
+
+II. Änderung anderer Erlasse
+Keine Änderung anderer Erlasse.
+III. Aufhebung anderer Erlasse
+Keine Aufhebung anderer Erlasse.
+IV. Schlussbestimmung
+Diese Änderung ist zu publizieren; sie unterliegt dem Referendum und der Regierungsrat bestimmt
+den Zeitpunkt des Inkrafttretens.
+
+[Behörde]
+[Funktion 1]
+[NAME 1]
+[Funktion 2]
+[NAME 2]
+
+Seite 30/30
+
+Synopse
+Teilrevision Advokaturgesetz
+Von diesem Geschäft tangierte Erlasse (SG Nummern)
+Neu:
+–
+Geändert:
+291.100
+Aufgehoben: –
+
+Geltendes Recht
+
+Antrag JSSK an den Grossen Rat
+Advokaturgesetz
+Der Grosse Rat des Kantons Basel-Stadt,
+nach Einsichtnahme in den Bericht der Justiz-, Sicherheits- und Sportkommission
+Nr. 20.5485.05 vom 11. Dezember 2026,
+beschliesst:
+
+I.
+Advokaturgesetz vom 15. Mai 2002 (Stand 1. Juli 2020) wird wie folgt geändert:
+§ 4a
+Verbandsvertretung in Miet- und Arbeitsstreitigkeiten
+1 In miet- und arbeitsrechtlichen Streitigkeiten ist im Verfahren vor den Schlich-
+
+tungsstellen im Sinne von Art. 68 Abs. 2 lit. d Schweizerische Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 2008 1) auch eine berufsmässige Vertretung zugelassen durch beruflich qualifizierte Angestellte von Organisationen, die Mitglieder oder deren Kundinnen und Kunden in mietrechtlichen oder arbeitsrechtlichen Fragen beraten. Dies gilt in arbeitsrechtlichen Streitigkeiten bis zu einem Streitwert von Fr. 30'000 auch vor Arbeitsgericht.
+
+1)
+
+SR 272
+
+-2-
+
+Geltendes Recht
+
+Antrag JSSK an den Grossen Rat
+2 Die betreffenden Organisationen stellen sicher, dass die genügende berufliche
+
+Qualifikation vorliegt. Eine solche liegt in der Regel vor für Schlichtungsverfahren
+ab einem einjährigen und für Verfahren vor dem Arbeitsgericht ab einem zweijährigen Arbeitsverhältnis bei der entsprechenden Organisation oder vergleichbarer
+praktischer Tätigkeit.
+3 Die beruflich qualifizierten Vertreterinnen und Vertreter vertreten im konkreten
+
+Mandat ausschliesslich die Interessen ihrer Mandantinnen und Mandanten. Es
+gelten für sie sinngemäss die für die Anwältinnen und Anwälte geltenden Berufsregeln, insbesondere bezüglich der Unabhängigkeit im konkreten Mandat, der
+Schweigepflicht und der Aktenführung, sowie die Anforderungen betreffend die
+persönlichen Voraussetzungen.
+4 Allfällige Kosten dieser berufsmässigen Vertretung können der vertretenen Par-
+
+tei nicht entschädigt werden.
+5 Die betreffenden Organisationen weisen für ihre Angestellten eine genügende
+
+Haftpflichtversicherung nach Massgabe von Art. 12 lit. f BGFA nach.
+6 Die betreffenden Organisationen beantragen die Zulassung und melden jeweils
+
+umgehend das Ausscheiden der qualifizierten Vertreterinnen und Vertreter bei
+der Aufsichtsbehörde über die Anwältinnen und Anwälte. Der Entscheid über die
+Zulassung und das Ausscheiden wird im Kantonsblatt publiziert und den Schlichtungsstellen und dem Arbeitsgericht zur Kenntnis gebracht.
+7 Die beruflich qualifizierten Vertreterinnen und Vertreter unterstehen der Diszipli-
+
+naraufsicht durch die Aufsichtsbehörde über die Anwältinnen und Anwälte. Das
+entsprechende Disziplinarrecht kommt sinngemäss zur Anwendung.
+§ 22
+Zuständigkeit der Präsidentin bzw. des Präsidenten der Aufsichtskommission
+1 Die Präsidentin oder der Präsident der Aufsichtskommission entscheidet:
+
+a) über den Eintrag ins kantonale Anwaltsregister,
+b) über Fragen betreffend die Substitution gemäss § 6,
+
+-3-
+
+Geltendes Recht
+
+Antrag JSSK an den Grossen Rat
+
+c) über die Zulassung zum Anwaltsexamen und zur Eignungsprüfung im Sinne
+des Anwaltsgesetzes,
+d) über die Eintragung bei der Aufsichtsbehörde von Anwältinnen und Anwälten
+von Mitgliedstaaten der EU oder der EFTA, die in der Schweiz unter ihrer ursprünglichen Berufsbezeichnung ständig Parteien vor Gerichtsbehörden vertreten dürfen,
+e) über die Anordnung vorsorglicher Massnahmen bei der Einleitung eines Disziplinarverfahrens, wenn Gefahr im Verzug ist,
+f) über Einsichtsbegehren in das kantonale Anwaltsregister.
+
+f) über Einsichtsbegehren in das kantonale Anwaltsregister.,
+g) über Fragen betreffend die Verbandsvertretung in Miet- und Arbeitsstreitigkeiten gemäss § 4a.
+
+2 Er oder sie entscheidet auch über Gesuche von Anwältinnen und Anwälten um
+
+Befreiung von der beruflichen Schweigepflicht; solchen Gesuchen im Zusammenhang mit Honorarforderungen ist in der Regel zu entsprechen.
+3 Gegen Entscheide der Präsidentin oder des Präsidenten nach Abs. 1 lit. a und
+
+d sowie über die vorsorgliche Einstellung in der Berufsausübung ist der Rekurs
+an das Verwaltungsgericht zulässig. Die übrigen Entscheide sind bei der Aufsichtskommission anzufechten.
+
+II.
+Keine Änderung anderer Erlasse.
+
+III.
+Keine Aufhebung anderer Erlasse.
+
+IV.
+Diese Änderung ist zu publizieren; sie unterliegt dem Referendum und der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+
+-4-
+
+Geltendes Recht
+
+Antrag JSSK an den Grossen Rat
+[Behörde]
+
+

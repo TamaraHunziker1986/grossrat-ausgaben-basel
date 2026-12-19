@@ -148,6 +148,10 @@ Automatisch gefundene Sätze aus Vorstoss, Stellungnahmen und Berichten der Regi
 - **mehrkosten** (Text Motion, 2020-12-10): Diese Praxis ist unwürdig und verursacht eine Reihe von zusätzlichen Problemen mit Folgekosten, insbesondere gesundheitliche Probleme, die mit einer anderen und besseren Lösung vermindert werden könnten.  
   https://grosserrat.bs.ch/?dnr=20.5473.01
 
+## 20.5485 | FDP | Motion Andreas Zappalà und Konsorten betreffend berufsmässige Vertretung durch die Interessenverbände an der Schlichtungsstelle und eventuel
+- **mehrkosten** (Bericht der JSSK, 2026-12-15): Das Zivilgericht geht davon aus, dass bei der Einführung eines Mietgerichts mit einem administrativen (personellen und finanziellen) Mehraufwand zu rechnen wäre.  
+  https://grosserrat.bs.ch/?dnr=20.5485.05
+
 ## 21.5437 | SP | Anzug Daniel Sägesser und Konsorten betreffend Funktionskontrolle bei den thermischen Solaranlagen
 - **mehrkosten** (Schreiben des RR, 2023-09-27): Ein Interesse an der Funktionsfähigkeit der eigenen Anlagen sollte vorausgesetzt werden können, insbesondere auch unter dem Aspekt der erwähnten hohen Investitionskosten.  
   https://grosserrat.bs.ch/?dnr=21.5437.02
@@ -1068,6 +1072,14 @@ Automatisch gefundene Sätze aus Vorstoss, Stellungnahmen und Berichten der Regi
 - **mehrkosten** (Text Anzug, 2024-12-20): Diese Verzögerungen entstehen beispielsweise durch Projektänderungen oder Zeitpläne, die seitens der öffentlichen Hand angepasst werden, wodurch den betroffenen Unternehmen zusätzliche Kosten entstehen, ohne dass diese kompensiert werden.  
   https://grosserrat.bs.ch/?dnr=24.5545.01
 
+## 24.5208 | SP | Motion Beda Baumgartner und Konsorten betreffend Vertretung in Arbeitsstreitigkeiten
+- **mehrkosten** (Bericht der JSSK, 2026-12-15): Das Zivilgericht geht davon aus, dass bei der Einführung eines Mietgerichts mit einem administrativen (personellen und finanziellen) Mehraufwand zu rechnen wäre.  
+  https://grosserrat.bs.ch/?dnr=24.5208.04
+
+## 24.5209 | BastA! | Motion Patrizia Bernasconi und Konsorten betreffend Vertretung in Mietstreitigkeiten
+- **mehrkosten** (Bericht der JSSK, 2026-12-15): Das Zivilgericht geht davon aus, dass bei der Einführung eines Mietgerichts mit einem administrativen (personellen und finanziellen) Mehraufwand zu rechnen wäre.  
+  https://grosserrat.bs.ch/?dnr=24.5209.04
+
 ## 24.5184 | LDP | Motion Adrian Iselin und Michael Hug betreffend Schaffung von kantonalen Förderbeiträgen für Photovoltaik-Anlagen zusätzlich zur Förderung d
 - **mehrkosten** (Bericht der UVEK, 2026-11-12): Für «likely adopters» (die noch nicht investiert haben, sich dies aber vorstellen können) sind oft die Investitionskosten die grosse Hürde.  
   https://grosserrat.bs.ch/dokumente/100413/000000413849.pdf
@@ -1144,13 +1156,13 @@ Automatisch gefundene Sätze aus Vorstoss, Stellungnahmen und Berichten der Regi
 - **kostenneutral** (Stellungnahme des RR, 2025-09-02): Durch den frühzeitigen Ersatz entstehen jedoch Zusatzkosten aufgrund der vorzeitigen Abschreibung der bestehenden Anlage.  Keine Kosteneinsparung für Sportvereine Für die Basler Sportvereine ergibt eine Umstellung auf LED-Technologie keine Kosteneinsparungen.  
   https://grosserrat.bs.ch/?dnr=25.5176.02
 
-## 25.5463 | ? | Anzug der Gesundheits- und Sozialkommission betreffend eine bessere Vernetzung der Gesundheitsakteure
-- **einsparung** (Text Anzug, 2025-10-16): Bestehende Studien zeigen, dass eine engere sektorübergreifende Zusammenarbeit sowohl die Krankheitslast bei Menschen und Tieren senkt, als auch finanzielle Einsparungen ermöglicht und die Umwelt besser schützt.  
-  https://grosserrat.bs.ch/?dnr=25.5463.01
-
 ## 25.5473 | SP | Anzug Amina Trevisan und Konsorten betreffend Basler Kampagne gegen den Schlaganfall
 - **mehrkosten** (Text Anzug, 2025-10-23): Im Hinblick auf die hohe Anzahl an Schlaganfällen und die hohen Folgekosten – physisch, psychisch, sozial, beruflich und ökonomisch – bitten die Unterzeichnenden den Regierungsrat, mit einer Kampagne das Wissen in der Bevölkerung über die Symptome des Schlaganfalls zu verbessern.3 Die Hirnschlagkampagne informiert über die wichtigsten Symptome und das richtige und rasche Handeln im Notfall (Alarmierung des Notruf 144  
   https://grosserrat.bs.ch/?dnr=25.5473.01
+
+## 25.5463 | ? | Anzug der Gesundheits- und Sozialkommission betreffend eine bessere Vernetzung der Gesundheitsakteure
+- **einsparung** (Text Anzug, 2025-10-16): Bestehende Studien zeigen, dass eine engere sektorübergreifende Zusammenarbeit sowohl die Krankheitslast bei Menschen und Tieren senkt, als auch finanzielle Einsparungen ermöglicht und die Umwelt besser schützt.  
+  https://grosserrat.bs.ch/?dnr=25.5463.01
 
 ## 25.5256 | Grüne | Motion Anina Ineichen und Konsorten betreffend Schaffung einer gesetzlichen Grundlage für die Auslagerung von Informatikdienstleistungen
 - **mehrkosten** (Stellungnahme des RR, 2025-11-26): Ein Gesetzgebungsprozess und, je nach dessen Ausgang, neue Verfahrensschritte, würden die Umsetzung von IT-Projekten verzögern und damit den eigenen Ansprüchen des Kantons in Bezug auf Kundenorientierung, Digitalisierung und IT-Sicherheit entgegenstehen. 7.3 Betriebskontinuität, Stabilität und Kostenfolgen Ein grosser Teil der heutigen IT-Services wird in partnerschaftlichen Betriebsmodellen geführt.  
