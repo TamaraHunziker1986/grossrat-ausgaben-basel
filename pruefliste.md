@@ -1266,7 +1266,7 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100391/000000391635.pdf
   «Für die Erarbeitung eines Umsetzungskonzepts innert zwei Jahren zur Erhöhung der Verkehrssicherheit im Umfeld von Schulhäusern und Kindergärten wird die Ausgabe von Fr. 350‘000 bewilligt zu Lasten der Planungspauschale des Bau- und Verkehrsdepartements (Generalsekretariat).»
 
 ## 2020-03-11 19.1438 Ratschlag betreffend Rahmenausgabenbewilligung für die Programm- und Strukturförderung Orchester des Kantons Basel-Stadt für den Zeitraum Januar 2020 bis Juli 2023
-Beschluss: https://grosserrat.bs.ch/dokumente/100391/000000391638.pdf
+Beschluss: https://grosserrat.bs.ch/dokumente/100392/000000392053.pdf
 - einmalig: Fr. 372'000  
   «Für Staatsbeiträge an die Programmförderung Orchester des Kantons Basel-Stadt wird ein Nachtragskredit in Höhe von Fr. 372‘000 für das Jahr 2020 bewilligt.»
 - einmalig: Fr. 6'483'167  
