@@ -1,6 +1,6 @@
 # Prüfliste FDP/LDP
 
-Stand 16.12.2026
+Stand 21.12.2026
 
 ## Vermerke zu Motionen, Anzügen und Budgetpostulaten (Häufigkeit)
 
@@ -28,8 +28,8 @@ Stand 16.12.2026
 - abgeschrieben: 9
 - Überweisung an RR zur Stellungnahme: 8
 - Erfüllt / Zustimmung zur Budgeterhöhung: 7
-- Überweisung an WAK: 7
 - Überweisung an RR als MOT Frist: DATUM: 7
+- Überweisung an WAK: 7
 - Umwandlung in ANZ / Überweisung an RR Frist: DATUM: 7
 - Überweisung an RR zur Ausarbeitung einer Vorlage Frist: DATUM: 6
 - Überweisung an BKK: 6
@@ -47,6 +47,7 @@ Stand 16.12.2026
 
 ## Vorstösse von FDP und LDP ohne Themenzuordnung
 
+- 26.5595 (LDP): Schriftliche Anfrage Philip Karger betreffend Rechnungslegung nach Swiss GAAP FER 21 bei subventionierten Vereinen und gemeinnützigen Organisationen im Kanton Basel-Stadt
 - 26.5566 (LDP): Schriftliche Anfrage Philip Karger betreffend Kleinstnutzung auf öffentlichem Grund
 - 26.5045 (LDP): Interpellation Nr. 11 Annina von Falkenstein betreffend Korrespondenztonalität und Portopolitik des Kantons
 - 25.5534 (LDP): Interpellation Nr. 128 Michael Hug betreffend Beschäftigungslage im Kanton Basel-Stadt
@@ -89,7 +90,7 @@ Stand 16.12.2026
 - 26.5377 (LDP): Bruno Lötscher-Steiger, Thomas Widmer-Huber, Beat K. Schaller, Johannes Barth, Daniel Albietz, Gabriel Nigon, Joël Thüring, Balz Herter, David Jenny
 - 26.5371 (LDP): Annina von Falkenstein, Nicole Strahm-Lavanchy, Catherine Alioth, Daniel Hettich, Gabriel Nigon, Adrian Iselin, Philip Karger, Lukas Faesch, Lukas Hug, Alex Ebi
 - 26.5370 (FDP): Jenny Schweizer, Remo Gallacchi, Brigitte Kühne, Gabriel Nigon, Lukas Faesch, Lorenz Amiet, Balz Herter, Luca Urgese
-- 26.5369 (FDP): Franz-Xaver Leonhardt, Christian C. Moesch, Thomas Widmer-Huber, Lydia Isler-Christ, Christophe Haller, Silvia Schweizer, Michela Seggiani, Jean-Luc Perret, Michael Graber, Johannes Barth, Daniel Albietz, Daniel Hettich, Lukas Faesch, Felix Wehrli, Joël Thüring, Balz Herter, Luca Urgese, Tim Cuénod
+- 26.5369 (FDP): Franz-Xaver Leonhardt, Christian C. Moesch, Thomas Widmer-Huber, Lydia Isler-Christ, Christophe Haller, Silvia Schweizer, Michela Seggiani, Jean-Luc Perret, Johannes Barth, Michael Graber, Daniel Albietz, Daniel Hettich, Lukas Faesch, Felix Wehrli, Joël Thüring, Balz Herter, Luca Urgese, Tim Cuénod
 - 26.5328 (FDP): Annina von Falkenstein, Julia Baumgartner, Franziska Stier, Laetitia Block, Brigitte Gysin, Brigitte Kühne, Marina Schai, Jo Vergeat
 - 26.5321 (FDP): Alex Ebi
 - 26.5313 (LDP): (niemand)
@@ -107,7 +108,7 @@ Stand 16.12.2026
 - 25.5549 (LDP): Claudio Miozzari, Jérôme Thiriet, Joël Thüring, Luca Urgese
 - 25.5516 (LDP): Melanie Nussbaumer, Lydia Isler-Christ, Beat K. Schaller, Johannes Barth, Amina Trevisan, Jérôme Thiriet, Luca Urgese
 - 25.5508 (LDP): Beat K. Schaller, Jenny Schweizer, Johannes Barth, Jérôme Thiriet, Joël Thüring, Luca Urgese
-- 25.5495 (FDP): Franz-Xaver Leonhardt, Lydia Isler-Christ, Catherine Alioth, Beat K. Schaller, Claudio Miozzari, Brigitta Gerber, Patrick Fischer, Jenny Schweizer, Michael Graber, Laetitia Block, Brigitte Kühne, Adrian Iselin, Daniel Seiler, Tobias Christ, Lorenz Amiet, Felix Wehrli, Joël Thüring, Béla Bartha, Michael Hug, Luca Urgese, David Jenny
+- 25.5495 (FDP): Franz-Xaver Leonhardt, Lydia Isler-Christ, Catherine Alioth, Beat K. Schaller, Claudio Miozzari, Brigitta Gerber, Patrick Fischer, Jenny Schweizer, Laetitia Block, Michael Graber, Brigitte Kühne, Adrian Iselin, Daniel Seiler, Tobias Christ, Lorenz Amiet, Felix Wehrli, Joël Thüring, Béla Bartha, Michael Hug, Luca Urgese, David Jenny
 - 25.5494 (LDP): Annina von Falkenstein, Nicole Strahm-Lavanchy, Christian C. Moesch, Michela Seggiani, Catherine Alioth, Beat K. Schaller, Johannes Barth, Laetitia Block, Gabriel Nigon, Philip Karger, Mahir Kabakci, Tobias Christ, Stefan Suter, Lorenz Amiet, Joël Thüring, Michael Hug, Jo Vergeat, Tim Cuénod
 - 25.5394 (LDP): Niggi Daniel Rechsteiner, Bruno Lötscher-Steiger, Annina von Falkenstein, Christian C. Moesch, Claudia Baumgartner, Thomas Widmer-Huber, Melanie Nussbaumer, Lydia Isler-Christ, Julia Baumgartner, Christine Keller, Michela Seggiani, Catherine Alioth, Beat K. Schaller, Patrick Fischer, Nicola Goepfert, Bülent Pekerman, Michael Graber, Laurin Hoppler, Oliver Thommen, Jérôme Thiriet, Daniel Hettich, Adrian Iselin, Daniel Seiler, Philip Karger, Mahir Kabakci, Tobias Christ, Roger Stalder, Anouk Feurer, Lukas Faesch, Stefan Suter, Lorenz Amiet, Felix Wehrli, Joël Thüring, Michael Hug, Luca Urgese, David Jenny, Heidi Mück, Jo Vergeat, Tim Cuénod, Hanna Bay
 - 25.5320 (LDP): Bruno Lötscher-Steiger, Christian C. Moesch, Catherine Alioth, Oliver Bolliger
@@ -166,7 +167,7 @@ Stand 16.12.2026
 
 ## Zusätzliche Auswertungen
 
-- Ausgaben: 239 Geschäfte aus docs/data.json, 126 mit Abstimmungsdaten
+- Ausgaben: 410 Geschäfte aus docs/data.json, 132 mit Abstimmungsdaten
 - Wahlen: 2020: FDP 8.39 %, LDP 14.07 %, Sitze 7/14, total 100; 2024: FDP 7.94 %, LDP 12.36 %, Sitze 7/12, total 100
 - Kommissionen: 2021: 17 Gremien mit FDP/LDP; 2025: 17 Gremien mit FDP/LDP
 - Wortmeldungen: 61 Protokolle gelesen, nicht verfügbar: 2026-09-09, 2026-10-14, 2026-11-11, 2026-12-09
