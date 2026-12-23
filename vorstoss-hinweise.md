@@ -950,6 +950,14 @@ Automatisch gefundene Sätze aus Vorstoss, Stellungnahmen und Berichten der Regi
 - **mehrkosten** (Text Anzug, 2024-03-07): Ersterer kostet 149 Franken pro Jahr, zweiterer kostet 177 Franken pro Jahr.  
   https://grosserrat.bs.ch/?dnr=24.5098.01
 
+## 23.5657 | GLP | Motion Tobias Christ und Konsorten für eine Generelle Aufgabenüberprüfung mit Entlastungsziel
+- **einsparung** (Bericht der FKom, 2025-12-11): So kann die Überprüfung der Aufgaben zum Ergebnis führen, dass in einem Bereich des Departements Einsparungen realisiert werden können, während in einen anderen Bereich desselben Departments ein Mehrbedarf zur Gewährleistung der qualitativen Leistungserbringung identifiziert wird.  
+  https://grosserrat.bs.ch/dokumente/100411/000000411531.pdf
+- **mehrkosten** (Stellungnahme des RR, 2024-04-30): Die GAP kann Einsparpotenziale, aber auch die Notwendigkeit für gezielte Mehrausgaben oder Investitionen aufdecken; Der Regierungsrat führt mit der GAP bewusst kein Sparprogramm durch.  
+  https://grosserrat.bs.ch/?dnr=23.5657.02
+- **einsparung** (Stellungnahme des RR, 2024-04-30): Einsparungsziele werden dann festgelegt, wenn ein Sparprogramm umgesetzt werden soll.  
+  https://grosserrat.bs.ch/?dnr=23.5657.02
+
 ## 24.5099 | Grüne | Anzug Jo Vergeat und Konsorten betreffend einer neuen «Usestuelete 2.0» in Basel-Stadt
 - **mehrkosten** (Schreiben des RR, 2026-03-04): Insgesamt mussten rund zehn Tonnen Abfall entsorgt werden, was zusätzliche Kosten von rund 14'000 Franken verursachte.  
   https://grosserrat.bs.ch/?dnr=24.5099.02
@@ -963,14 +971,6 @@ Automatisch gefundene Sätze aus Vorstoss, Stellungnahmen und Berichten der Regi
   https://grosserrat.bs.ch/?dnr=24.5108.02
 - **kostenneutral** (Text Anzug, 2024-03-13): Es kann deshalb davon ausgegangen werden, dass sich die Anliegen von Menschen mit Behinderung meist kostenneutral oder mit vernachlässigbaren Mehrkosten umsetzen lassen, wenn die behindertenspezifischen Anliegen schon in die Planung einfliessen und berücksichtigt werden.  
   https://grosserrat.bs.ch/?dnr=24.5108.01
-
-## 23.5657 | GLP | Motion Tobias Christ und Konsorten für eine Generelle Aufgabenüberprüfung mit Entlastungsziel
-- **einsparung** (Bericht der FKom, 2025-12-11): So kann die Überprüfung der Aufgaben zum Ergebnis führen, dass in einem Bereich des Departements Einsparungen realisiert werden können, während in einen anderen Bereich desselben Departments ein Mehrbedarf zur Gewährleistung der qualitativen Leistungserbringung identifiziert wird.  
-  https://grosserrat.bs.ch/dokumente/100411/000000411531.pdf
-- **mehrkosten** (Stellungnahme des RR, 2024-04-30): Die GAP kann Einsparpotenziale, aber auch die Notwendigkeit für gezielte Mehrausgaben oder Investitionen aufdecken; Der Regierungsrat führt mit der GAP bewusst kein Sparprogramm durch.  
-  https://grosserrat.bs.ch/?dnr=23.5657.02
-- **einsparung** (Stellungnahme des RR, 2024-04-30): Einsparungsziele werden dann festgelegt, wenn ein Sparprogramm umgesetzt werden soll.  
-  https://grosserrat.bs.ch/?dnr=23.5657.02
 
 ## 24.5056 | FDP | Motion Christian C. Moesch und Konsorten betreffend Rückvergütungen von kantonalen Überschüssen an die steuerzahlenden Privatpersonen
 - **einsparung** (Stellungnahme des RR, 2024-08-14): Die Steuerrückvergütung nach Vorstellung von Avenir Suisse funktioniert nach folgendem Prinzip: Wenn der Kanton schon genug gespart hat, und wenn er einen Überschuss erzielt, der nicht beabsichtigt war, dann soll dieser Überschuss an die Steuerzahlenden zurückerstattet werden.  
@@ -1156,13 +1156,13 @@ Automatisch gefundene Sätze aus Vorstoss, Stellungnahmen und Berichten der Regi
 - **kostenneutral** (Stellungnahme des RR, 2025-09-02): Durch den frühzeitigen Ersatz entstehen jedoch Zusatzkosten aufgrund der vorzeitigen Abschreibung der bestehenden Anlage.  Keine Kosteneinsparung für Sportvereine Für die Basler Sportvereine ergibt eine Umstellung auf LED-Technologie keine Kosteneinsparungen.  
   https://grosserrat.bs.ch/?dnr=25.5176.02
 
-## 25.5473 | SP | Anzug Amina Trevisan und Konsorten betreffend Basler Kampagne gegen den Schlaganfall
-- **mehrkosten** (Text Anzug, 2025-10-23): Im Hinblick auf die hohe Anzahl an Schlaganfällen und die hohen Folgekosten – physisch, psychisch, sozial, beruflich und ökonomisch – bitten die Unterzeichnenden den Regierungsrat, mit einer Kampagne das Wissen in der Bevölkerung über die Symptome des Schlaganfalls zu verbessern.3 Die Hirnschlagkampagne informiert über die wichtigsten Symptome und das richtige und rasche Handeln im Notfall (Alarmierung des Notruf 144  
-  https://grosserrat.bs.ch/?dnr=25.5473.01
-
 ## 25.5463 | ? | Anzug der Gesundheits- und Sozialkommission betreffend eine bessere Vernetzung der Gesundheitsakteure
 - **einsparung** (Text Anzug, 2025-10-16): Bestehende Studien zeigen, dass eine engere sektorübergreifende Zusammenarbeit sowohl die Krankheitslast bei Menschen und Tieren senkt, als auch finanzielle Einsparungen ermöglicht und die Umwelt besser schützt.  
   https://grosserrat.bs.ch/?dnr=25.5463.01
+
+## 25.5473 | SP | Anzug Amina Trevisan und Konsorten betreffend Basler Kampagne gegen den Schlaganfall
+- **mehrkosten** (Text Anzug, 2025-10-23): Im Hinblick auf die hohe Anzahl an Schlaganfällen und die hohen Folgekosten – physisch, psychisch, sozial, beruflich und ökonomisch – bitten die Unterzeichnenden den Regierungsrat, mit einer Kampagne das Wissen in der Bevölkerung über die Symptome des Schlaganfalls zu verbessern.3 Die Hirnschlagkampagne informiert über die wichtigsten Symptome und das richtige und rasche Handeln im Notfall (Alarmierung des Notruf 144  
+  https://grosserrat.bs.ch/?dnr=25.5473.01
 
 ## 25.5256 | Grüne | Motion Anina Ineichen und Konsorten betreffend Schaffung einer gesetzlichen Grundlage für die Auslagerung von Informatikdienstleistungen
 - **mehrkosten** (Stellungnahme des RR, 2025-11-26): Ein Gesetzgebungsprozess und, je nach dessen Ausgang, neue Verfahrensschritte, würden die Umsetzung von IT-Projekten verzögern und damit den eigenen Ansprüchen des Kantons in Bezug auf Kundenorientierung, Digitalisierung und IT-Sicherheit entgegenstehen. 7.3 Betriebskontinuität, Stabilität und Kostenfolgen Ein grosser Teil der heutigen IT-Services wird in partnerschaftlichen Betriebsmodellen geführt.  

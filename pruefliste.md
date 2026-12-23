@@ -971,18 +971,18 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100389/000000389934.pdf
 - einmalig: Fr. 1'700'000  
   «Der Kanton Basel-Stadt erhöht die mit dem GRB 14/50/18G bewilligte Ausgabenbewilligung von Fr. 1‘400‘000 um Fr. 1‘700‘000 auf eine maximale Beteiligung von Fr. 3‘100‘000 an der Entwurfs- und Genehmigungsplanung für den Ausbau und die Elektrifizierung der Hochrheinbahn Basel-Erzingen. Die Ausgaben gehen zu Lasten des Investitionsbereichs «Öffentlicher Verkehr».»
 
-## 2019-06-26 19.0215 Ratschlag betreffend Bewilligung von Staatsbeiträgen an die Theatergenossenschaft Basel für den Zeitraum vom 1. August 2019 bis 31. Juli 2023
-Beschluss: https://grosserrat.bs.ch/dokumente/100390/000000390146.pdf
-- befristet: Fr. 164'044'120  
-  «Für die Theatergenossenschaft Basel werden Ausgaben von insgesamt Fr. 164'044'120 (Fr. 41'011’030 p.a. Spielzeit) für den Zeitraum vom 1. August 2019 bis 31. Juli 2023 bewilligt (inkl. Teuerung für das Jahr 2019). Diese Ausgaben setzen sich wie folgt zusammen: Grundstaatsbeitrag insgesamt Fr. 127'008’676 (Fr. 31‘752’169 p.a. Spielzeit)»
-
-→ Staatsbeitrag: 2019–2022' Fr. 41'011'030 pro Jahr, Bereich Kultur, Empfänger Theatergenossenschaft Basel
 ## 2019-06-26 19.0105 Ausgabenbericht für ein Programm zur Dickdarmkrebs-Vorsorge im Kanton Basel-Stadt
 Beschluss: https://grosserrat.bs.ch/dokumente/100390/000000390231.pdf
 - befristet: Fr. 320'000  
   «Für die Einführung und Umsetzung eines Programms für eine Dickdarmkrebs-Vorsorge im Kanton Basel-Stadt werden für das Jahr 2019 Ausgaben in der Höhe von Fr. 320'000 (inkl. MWSt.) und für die Jahre 2020–2023 Ausgaben in der Höhe von jährlich Fr. 200'000 (inkl. MWSt.) bewilligt.»
 
 → Staatsbeitrag: 2020–2023' Fr. 80'000 pro Jahr, Bereich Gesundheit, Empfänger None
+## 2019-06-26 19.0215 Ratschlag betreffend Bewilligung von Staatsbeiträgen an die Theatergenossenschaft Basel für den Zeitraum vom 1. August 2019 bis 31. Juli 2023
+Beschluss: https://grosserrat.bs.ch/dokumente/100390/000000390146.pdf
+- befristet: Fr. 164'044'120  
+  «Für die Theatergenossenschaft Basel werden Ausgaben von insgesamt Fr. 164'044'120 (Fr. 41'011’030 p.a. Spielzeit) für den Zeitraum vom 1. August 2019 bis 31. Juli 2023 bewilligt (inkl. Teuerung für das Jahr 2019). Diese Ausgaben setzen sich wie folgt zusammen: Grundstaatsbeitrag insgesamt Fr. 127'008’676 (Fr. 31‘752’169 p.a. Spielzeit)»
+
+→ Staatsbeitrag: 2019–2022' Fr. 41'011'030 pro Jahr, Bereich Kultur, Empfänger Theatergenossenschaft Basel
 ## 2019-06-26 19.0216 Ratschlag betreffend Bewilligung von Staatsbeiträgen an die Stiftung Sinfonieorchester Basel für den Zeitraum vom 1. August 2019 bis 31. Juli 2023
 Beschluss: https://grosserrat.bs.ch/dokumente/100390/000000390147.pdf
 - befristet: Fr. 25'585'420  
@@ -1266,7 +1266,7 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100391/000000391635.pdf
   «Für die Erarbeitung eines Umsetzungskonzepts innert zwei Jahren zur Erhöhung der Verkehrssicherheit im Umfeld von Schulhäusern und Kindergärten wird die Ausgabe von Fr. 350‘000 bewilligt zu Lasten der Planungspauschale des Bau- und Verkehrsdepartements (Generalsekretariat).»
 
 ## 2020-03-11 19.1438 Ratschlag betreffend Rahmenausgabenbewilligung für die Programm- und Strukturförderung Orchester des Kantons Basel-Stadt für den Zeitraum Januar 2020 bis Juli 2023
-Beschluss: https://grosserrat.bs.ch/dokumente/100392/000000392053.pdf
+Beschluss: https://grosserrat.bs.ch/dokumente/100391/000000391638.pdf
 - einmalig: Fr. 372'000  
   «Für Staatsbeiträge an die Programmförderung Orchester des Kantons Basel-Stadt wird ein Nachtragskredit in Höhe von Fr. 372‘000 für das Jahr 2020 bewilligt.»
 - einmalig: Fr. 6'483'167  
@@ -2896,6 +2896,11 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100407/000000407160.pdf
 - wiederkehrend: Fr. 15'000  
   «Fr. 15’000 für den Betrieb und Unterhalt der Umgebungsflächen und der Fassadenbegrünungen als wiederkehrende Ausgaben zu Lasten der Erfolgsrechnung der Stadtgärtnerei ab 2027.»
 
+## 2024-04-10 23.0450 Ausgabenbewilligung für die Erweiterung und Sanierung der Primarschule Christoph Merian
+Beschluss: https://grosserrat.bs.ch/dokumente/100407/000000407159.pdf
+- einmalig: Fr. 29'195'415  
+  «Für die Erweiterung und Sanierung der Primarschule Christoph Merian werden Ausgaben in der Höhe von total Fr. 29'195’415 bewilligt. Diese Ausgaben setzen sich wie folgt zusammen:»
+
 ## 2024-04-10 23.1505 Neunter Bericht über die Leistungs-, Kosten- und Prämienentwicklung sowie die Massnahmen zur Dämpfung der Höhe der Gesundheitskosten gemäss § 67 Abs. 2 des Gesundheitsgesetzes
 Beschluss: https://grosserrat.bs.ch/dokumente/100407/000000407157.pdf
 - keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
@@ -2903,11 +2908,6 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100407/000000407157.pdf
 ## 2024-04-10 23.1304 Ratschlag zu einer Teilrevision des Gesetzes betreffend die Organisation der Gerichte und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG) zwecks Schaffung eines zusätzlichen Präsidiums am Strafgericht
 Beschluss: https://grosserrat.bs.ch/dokumente/100407/000000407153.pdf
 - keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
-
-## 2024-04-10 23.0450 Ausgabenbewilligung für die Erweiterung und Sanierung der Primarschule Christoph Merian
-Beschluss: https://grosserrat.bs.ch/dokumente/100407/000000407159.pdf
-- einmalig: Fr. 29'195'415  
-  «Für die Erweiterung und Sanierung der Primarschule Christoph Merian werden Ausgaben in der Höhe von total Fr. 29'195’415 bewilligt. Diese Ausgaben setzen sich wie folgt zusammen:»
 
 ## 2024-04-10 23.0859 Teilrevision des Gesundheitsgesetzes vom 21. September 2011 (GesG) betreffend Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung
 Beschluss: https://grosserrat.bs.ch/dokumente/100407/000000407156.pdf
@@ -3076,6 +3076,11 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100408/000000408234.pdf
 - wiederkehrend: Fr. 30'000  
   «Für den Betrieb der mobilen Gefahrstoffübungsanlage werden jährlich wiederkehrende Ausgaben in der Höhe von Fr. 30'000 zu Lasten der Erfolgsrechnung, Dienststelle Rettung, bewilligt.»
 
+## 2024-09-18 24.0429 Ratschlag betreffend Photovoltaik im Verwaltungsvermögen - Erschliessung des Solarpotenzials bis 2030
+Beschluss: https://grosserrat.bs.ch/dokumente/100408/000000408233.pdf
+- einmalig: Fr. 3'070'000  
+  «Für die Projektierung von Photovoltaik-Anlagen zur Erschliessung des Solarpotenzials im Verwaltungsvermögen bis 2030 wird der Gesamtbetrag von Fr. 3'070'000 zu Lasten der Investitionsrechnung, Investitionsbereich 4 «Hochbauten im Verwaltungsvermögen, Übrige» (Preisbasis: Baupreisindex Nordwestschweiz / Hochbau, Index 117.8, Basis Oktober 2020=100, Stand Oktober 2023) bewilligt. Die Ausgaben setzen»
+
 ## 2024-09-18 23.0331 Ausgabenbericht betreffend Projekt «Aufarbeitung der fürsorgerischen Zwangsmassnahmen gegenüber Erwachsenen und Jugendlichen im Kanton Basel-Stadt»
 Beschluss: https://grosserrat.bs.ch/dokumente/100408/000000408229.pdf
 - einmalig: Fr. 600'000  
@@ -3096,11 +3101,6 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100408/000000408231.pdf
 Beschluss: https://grosserrat.bs.ch/dokumente/100408/000000408232.pdf
 - einmalig: Fr. 100'000  
   «eine andere Gefahr für ein Gewässer, für Personen oder für erhebliche Sachwerte droht. 2 Die Kosten der Ersatzvornahme trägt die verursachende Person. § 62 Sicherheitsleistung 1 Die zuständige Behörde kann Bewilligungen und Konzessionen sowie Tätigkeiten, welche die Gewässer gefährden können, von einer Sicherheitsleistung abhängig machen. 2 Die Sicherheitsleistung dient der Deckung von Ansprüchen »
-
-## 2024-09-18 24.0429 Ratschlag betreffend Photovoltaik im Verwaltungsvermögen - Erschliessung des Solarpotenzials bis 2030
-Beschluss: https://grosserrat.bs.ch/dokumente/100408/000000408233.pdf
-- einmalig: Fr. 3'070'000  
-  «Für die Projektierung von Photovoltaik-Anlagen zur Erschliessung des Solarpotenzials im Verwaltungsvermögen bis 2030 wird der Gesamtbetrag von Fr. 3'070'000 zu Lasten der Investitionsrechnung, Investitionsbereich 4 «Hochbauten im Verwaltungsvermögen, Übrige» (Preisbasis: Baupreisindex Nordwestschweiz / Hochbau, Index 117.8, Basis Oktober 2020=100, Stand Oktober 2023) bewilligt. Die Ausgaben setzen»
 
 ## 2024-10-16 24.0763 Universität Basel: Leistungsbericht 2023
 Beschluss: https://grosserrat.bs.ch/dokumente/100408/000000408408.pdf
