@@ -950,14 +950,6 @@ Automatisch gefundene Sätze aus Vorstoss, Stellungnahmen und Berichten der Regi
 - **mehrkosten** (Text Anzug, 2024-03-07): Ersterer kostet 149 Franken pro Jahr, zweiterer kostet 177 Franken pro Jahr.  
   https://grosserrat.bs.ch/?dnr=24.5098.01
 
-## 23.5657 | GLP | Motion Tobias Christ und Konsorten für eine Generelle Aufgabenüberprüfung mit Entlastungsziel
-- **einsparung** (Bericht der FKom, 2025-12-11): So kann die Überprüfung der Aufgaben zum Ergebnis führen, dass in einem Bereich des Departements Einsparungen realisiert werden können, während in einen anderen Bereich desselben Departments ein Mehrbedarf zur Gewährleistung der qualitativen Leistungserbringung identifiziert wird.  
-  https://grosserrat.bs.ch/dokumente/100411/000000411531.pdf
-- **mehrkosten** (Stellungnahme des RR, 2024-04-30): Die GAP kann Einsparpotenziale, aber auch die Notwendigkeit für gezielte Mehrausgaben oder Investitionen aufdecken; Der Regierungsrat führt mit der GAP bewusst kein Sparprogramm durch.  
-  https://grosserrat.bs.ch/?dnr=23.5657.02
-- **einsparung** (Stellungnahme des RR, 2024-04-30): Einsparungsziele werden dann festgelegt, wenn ein Sparprogramm umgesetzt werden soll.  
-  https://grosserrat.bs.ch/?dnr=23.5657.02
-
 ## 24.5099 | Grüne | Anzug Jo Vergeat und Konsorten betreffend einer neuen «Usestuelete 2.0» in Basel-Stadt
 - **mehrkosten** (Schreiben des RR, 2026-03-04): Insgesamt mussten rund zehn Tonnen Abfall entsorgt werden, was zusätzliche Kosten von rund 14'000 Franken verursachte.  
   https://grosserrat.bs.ch/?dnr=24.5099.02
@@ -971,6 +963,14 @@ Automatisch gefundene Sätze aus Vorstoss, Stellungnahmen und Berichten der Regi
   https://grosserrat.bs.ch/?dnr=24.5108.02
 - **kostenneutral** (Text Anzug, 2024-03-13): Es kann deshalb davon ausgegangen werden, dass sich die Anliegen von Menschen mit Behinderung meist kostenneutral oder mit vernachlässigbaren Mehrkosten umsetzen lassen, wenn die behindertenspezifischen Anliegen schon in die Planung einfliessen und berücksichtigt werden.  
   https://grosserrat.bs.ch/?dnr=24.5108.01
+
+## 23.5657 | GLP | Motion Tobias Christ und Konsorten für eine Generelle Aufgabenüberprüfung mit Entlastungsziel
+- **einsparung** (Bericht der FKom, 2025-12-11): So kann die Überprüfung der Aufgaben zum Ergebnis führen, dass in einem Bereich des Departements Einsparungen realisiert werden können, während in einen anderen Bereich desselben Departments ein Mehrbedarf zur Gewährleistung der qualitativen Leistungserbringung identifiziert wird.  
+  https://grosserrat.bs.ch/dokumente/100411/000000411531.pdf
+- **mehrkosten** (Stellungnahme des RR, 2024-04-30): Die GAP kann Einsparpotenziale, aber auch die Notwendigkeit für gezielte Mehrausgaben oder Investitionen aufdecken; Der Regierungsrat führt mit der GAP bewusst kein Sparprogramm durch.  
+  https://grosserrat.bs.ch/?dnr=23.5657.02
+- **einsparung** (Stellungnahme des RR, 2024-04-30): Einsparungsziele werden dann festgelegt, wenn ein Sparprogramm umgesetzt werden soll.  
+  https://grosserrat.bs.ch/?dnr=23.5657.02
 
 ## 24.5056 | FDP | Motion Christian C. Moesch und Konsorten betreffend Rückvergütungen von kantonalen Überschüssen an die steuerzahlenden Privatpersonen
 - **einsparung** (Stellungnahme des RR, 2024-08-14): Die Steuerrückvergütung nach Vorstellung von Avenir Suisse funktioniert nach folgendem Prinzip: Wenn der Kanton schon genug gespart hat, und wenn er einen Überschuss erzielt, der nicht beabsichtigt war, dann soll dieser Überschuss an die Steuerzahlenden zurückerstattet werden.  
@@ -1219,10 +1219,4 @@ Automatisch gefundene Sätze aus Vorstoss, Stellungnahmen und Berichten der Regi
   https://grosserrat.bs.ch/?dnr=26.5100.02
 - **einsparung** (Stellungnahme des RR, 2026-08-12): Die Annahme, biodivers bewirtschaftete Flächen verursachten generell gleich hohe oder tiefere Kosten als konventionell gepflegte Flächen, trifft deshalb nicht zu.  
   https://grosserrat.bs.ch/?dnr=26.5100.02
-
-## 26.5444 | Grüne | Anzug Anina Ineichen und Laetitia Block betreffend Angebot Tagesstruktur für Familien mit kleinen Kindern
-- **mehrkosten** (Text Anzug, 2026-10-15): Eine vom Bindungshaus in Auftrag gegebene und von den UPK und der Universität Basel durchgeführte Studie empfiehlt klar eine Verstetigung und gegebenenfalls eine Ausweisung des Bindungshauses, das nachweislich einen wertvollen Beitrag zur psychischen Gesundheit junger Familien leistet. 4 Somit können solche und ähnliche Angebote einen wertvollen Beitrag zur psychischen Gesundheit von Eltern beitragen und spätere Folg  
-  https://grosserrat.bs.ch/?dnr=26.5444.01
-- **mehrkosten** (Text Anzug, 2026-10-15): Zwar kann der gemeinnützige Verein Bindungshaus dank den Spenden für Personen welche Prämienverbilligung beziehen vergünstigte Tarife anbieten, für Vollzahler:innen kostet das Angebot bis zu CHF 300 pro Tag.  
-  https://grosserrat.bs.ch/?dnr=26.5444.01
 

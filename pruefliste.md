@@ -1,11 +1,11 @@
 # Prüfliste
 
-Vorstösse ohne Partei: 29 von 692 (BKK, BRK, GPK, GSK, JSSK, RegioKo, SpezKo-Klima, UVEK, WAK)
+Vorstösse ohne Partei: 29 von 686 (BKK, BRK, GPK, GSK, JSSK, RegioKo, SpezKo-Klima, UVEK, WAK)
 
 ## Vollständigkeit Vorstösse
-Geschäftstypen in den Vorgängen: Anzug (3019); Schriftliche Anfrage (2891); Interpellation (1550); Motion (941); Bericht (900); Ratschlag (707); Petition (404); Wahl (370); Rücktritt (200); Ausgabenbericht (151); Initiative (142); None (134); Budgetpostulat (76); Antrag (64); Vorgezogenes Budgetpostulat (45); Schreiben (26); Resolution (15); Partnerschaftlich (6); Planungsanzug (4); Gesuch (3); Vernehmlassung (3); Personal (2); Brief (2); Mutation (1)
-Motionen/Anzüge mit Vorgang seit Start: 1948, davon als überwiesen erfasst: 662
-Nicht erfasste Vermerke mit Überweisung: Schriftliche Anfrage: Überwiesen an RR (859); Anzug: stehen lassen (429); Schriftliche Anfrage: Überweisung an RR Frist: DATUM (406); Anzug: Überweisung an RR (302); Anzug: erledigt / nicht überwiesen (232); Petition: Überweisung an PetKo (152); Motion: erledigt / nicht überwiesen (149); Motion: Überweisung an RR zur Stellungnahme innert drei Monaten (78); Anzug: stehen lassen Frist: DATUM (75); Schriftliche Anfrage: Überwiesen an RR Frist: DATUM (72); Petition: Überweisung an RR zur abschliessenden Behandlung (57); Schriftliche Anfrage: Überwiesen an RR Frist nach Einreichung drei Monate: (45); Motion: Überweisung an RR zur Stellungnahme Frist: DATUM (41); Anzug: Überweisung an UVEK (37); Anzug: Überweisung an RR zur Stellungnahme innert drei Monaten (37); Anzug: Nicht überwiesen (34); Schriftliche Anfrage: Überweisung an RR (30); Anzug: Umwandlung in ANZ / Überweisung an RR (29); Rücktritt: Überweisung an WVKo (28); Motion: Nicht überwiesen / erledigt (27); Schriftliche Anfrage: überwiesen an RR (27); Petition: Überweisung an RR zur Stellungnahme innert eines Jahres (23); Motion: Überweisung an RR zur Ausarbeitung einer Vorlage (22); Anzug: Überweisung an BKK (19); Motion: Nicht überwiesen (17); Anzug: Überweisung an BRK (17); Anzug: Überweisung an Ratsbüro (14); Motion: Überweisung an UVEK (12); Anzug: Überweisung an JSSK (12); Motion: stehen lassen (12); Anzug: Nicht überwiesen / erledigt (11); Initiative: Überweisung an UVEK (11); Petition: Überweisung an RR zur Stellungnahme innert sechs Monaten (11); Motion: Überweisung an RR zur Ausarbeitung einer Vorlage innert zwei Jahren (11); Anzug: Überweisung an GSK (10); Antrag: Überweisung an RR zur Stellungnahme innert drei Monaten (10); Petition: Überweisung an RR zur Stellungnahme innert eines halben Jahres (9); Vorgezogenes Budgetpostulat: Überweisung an RR (9); Motion: Überweisung an RR zur Ausarbeitung einer Vorlage innert eines Jahres (9); Antrag: erledigt / nicht überwiesen (8); Motion: Überweisung an WAK (8); Antrag: Überweisung an RR zum Vollzug (8); Initiative: Überweisung an JSSK (7); Budgetpostulat: Überweisung an RR zur Stellungnahme (7); Initiative: Zustimmung / Überweisung an RR zur Berichterstattung innert sechs Monaten (7); Motion: Überweisung an RR zur Stellungnahme (7); Petition: Überweisung an RR zur Stellungnahme Frist: DATUM (6); Initiative: Überweisung an WAK (6); Anzug: Überweisung an WAK (6); Rücktritt: Überweisung an Wahlvorbereitungskommission (5); Motion: stehen lassen Frist: DATUM (5); Anzug: Überweisung an UVEK Frist: DATUM (5); Motion: Überweisung an JSSK (5); Initiative: Überweisung an BKK (5); Anzug: Überweisung an RR als Anzug (5); Budgetpostulat: erledigt / nicht überwiesen (5); Anzug: Überweisung an Ratsbüro Frist: DATUM (4); : Überweisung an BKK (4); Rücktritt: Überweisung an RR zur Ansetzung der Ersatzwahl (4); Antrag: Überweisung an RR zur Stellungnahme innert drei Monaten Frist: DATUM (4); Schriftliche Anfrage: Überwiesen an RR Frist nach Einreichung drei Monate: DATUM (4); Petition: Überweisung an JSSK (4); Petition: Überweisung an RR zur Stellungnahme innert drei Monaten (4); Petition: Überweisung an RR zur Stellungnahme (4); Vorgezogenes Budgetpostulat: erledigt / nicht überwiesen (4); Anzug: Überweisung an JSSK Frist: DATUM (3); : Überweisung an UVEK (3); Vorgezogenes Budgetpostulat: Überweisung an RR Frist: DATUM (3); Budgetpostulat: Nicht überwiesen / erledigt (3); Petition: Überweisung an RR zur Stellungnahme innert eines Jahres Frist: DATUM (3); Anzug: nicht überwiesen / erledigt (3); Motion: nicht überwiesen / erledigt (3); Petition: Überweisung an BKK (3); Motion: stehen lassen / Fristverlängerung zur Umsetzung um zwei Jahre (3); Antrag: Überweisung an RR zum Vollzug / erledigt (3); Motion: Überweisung an BRK (3); Anzug: Überweisung an RR zur Stellungnahme (3); Petition: Überweisung an UVEK (3); Petition: Überweisung an RR zur Stellungnahme innert einem Jahr (3); Anzug: Überweisung an RR als ANZ (3)
+Geschäftstypen in den Vorgängen: Anzug (3000); Schriftliche Anfrage (2891); Interpellation (1542); Motion (935); Bericht (900); Ratschlag (707); Petition (404); Wahl (370); Rücktritt (200); Ausgabenbericht (151); Initiative (142); None (134); Budgetpostulat (76); Antrag (64); Vorgezogenes Budgetpostulat (45); Schreiben (26); Resolution (15); Partnerschaftlich (6); Planungsanzug (4); Gesuch (3); Vernehmlassung (3); Personal (2); Brief (2); Mutation (1)
+Motionen/Anzüge mit Vorgang seit Start: 1935, davon als überwiesen erfasst: 656
+Nicht erfasste Vermerke mit Überweisung: Schriftliche Anfrage: Überwiesen an RR (859); Anzug: stehen lassen (429); Schriftliche Anfrage: Überweisung an RR Frist: DATUM (406); Anzug: Überweisung an RR (302); Anzug: erledigt / nicht überwiesen (232); Petition: Überweisung an PetKo (152); Motion: erledigt / nicht überwiesen (149); Motion: Überweisung an RR zur Stellungnahme innert drei Monaten (78); Anzug: stehen lassen Frist: DATUM (75); Schriftliche Anfrage: Überwiesen an RR Frist: DATUM (72); Petition: Überweisung an RR zur abschliessenden Behandlung (57); Schriftliche Anfrage: Überwiesen an RR Frist nach Einreichung drei Monate: (45); Motion: Überweisung an RR zur Stellungnahme Frist: DATUM (39); Anzug: Überweisung an UVEK (37); Anzug: Überweisung an RR zur Stellungnahme innert drei Monaten (37); Anzug: Nicht überwiesen (34); Schriftliche Anfrage: Überweisung an RR (30); Anzug: Umwandlung in ANZ / Überweisung an RR (29); Rücktritt: Überweisung an WVKo (28); Schriftliche Anfrage: überwiesen an RR (27); Motion: Nicht überwiesen / erledigt (24); Petition: Überweisung an RR zur Stellungnahme innert eines Jahres (23); Motion: Überweisung an RR zur Ausarbeitung einer Vorlage (22); Anzug: Überweisung an BKK (19); Motion: Nicht überwiesen (17); Anzug: Überweisung an BRK (17); Anzug: Überweisung an Ratsbüro (14); Motion: Überweisung an UVEK (12); Anzug: Überweisung an JSSK (12); Motion: stehen lassen (12); Anzug: Nicht überwiesen / erledigt (11); Initiative: Überweisung an UVEK (11); Petition: Überweisung an RR zur Stellungnahme innert sechs Monaten (11); Motion: Überweisung an RR zur Ausarbeitung einer Vorlage innert zwei Jahren (11); Anzug: Überweisung an GSK (10); Antrag: Überweisung an RR zur Stellungnahme innert drei Monaten (10); Petition: Überweisung an RR zur Stellungnahme innert eines halben Jahres (9); Vorgezogenes Budgetpostulat: Überweisung an RR (9); Motion: Überweisung an RR zur Ausarbeitung einer Vorlage innert eines Jahres (9); Antrag: erledigt / nicht überwiesen (8); Motion: Überweisung an WAK (8); Antrag: Überweisung an RR zum Vollzug (8); Initiative: Überweisung an JSSK (7); Budgetpostulat: Überweisung an RR zur Stellungnahme (7); Initiative: Zustimmung / Überweisung an RR zur Berichterstattung innert sechs Monaten (7); Motion: Überweisung an RR zur Stellungnahme (7); Petition: Überweisung an RR zur Stellungnahme Frist: DATUM (6); Initiative: Überweisung an WAK (6); Anzug: Überweisung an WAK (6); Rücktritt: Überweisung an Wahlvorbereitungskommission (5); Motion: stehen lassen Frist: DATUM (5); Anzug: Überweisung an UVEK Frist: DATUM (5); Motion: Überweisung an JSSK (5); Initiative: Überweisung an BKK (5); Anzug: Überweisung an RR als Anzug (5); Budgetpostulat: erledigt / nicht überwiesen (5); Anzug: Überweisung an Ratsbüro Frist: DATUM (4); : Überweisung an BKK (4); Rücktritt: Überweisung an RR zur Ansetzung der Ersatzwahl (4); Antrag: Überweisung an RR zur Stellungnahme innert drei Monaten Frist: DATUM (4); Schriftliche Anfrage: Überwiesen an RR Frist nach Einreichung drei Monate: DATUM (4); Petition: Überweisung an JSSK (4); Petition: Überweisung an RR zur Stellungnahme innert drei Monaten (4); Petition: Überweisung an RR zur Stellungnahme (4); Vorgezogenes Budgetpostulat: erledigt / nicht überwiesen (4); Anzug: Überweisung an JSSK Frist: DATUM (3); Vorgezogenes Budgetpostulat: Überweisung an RR Frist: DATUM (3); : Überweisung an UVEK (3); Budgetpostulat: Nicht überwiesen / erledigt (3); Petition: Überweisung an RR zur Stellungnahme innert eines Jahres Frist: DATUM (3); Anzug: nicht überwiesen / erledigt (3); Motion: nicht überwiesen / erledigt (3); Petition: Überweisung an BKK (3); Motion: stehen lassen / Fristverlängerung zur Umsetzung um zwei Jahre (3); Antrag: Überweisung an RR zum Vollzug / erledigt (3); Motion: Überweisung an BRK (3); Anzug: Überweisung an RR zur Stellungnahme (3); Petition: Überweisung an UVEK (3); Petition: Überweisung an RR zur Stellungnahme innert einem Jahr (3); Anzug: Überweisung an RR als ANZ (3)
 
 Vermerke Budgetpostulate: Überweisung an RR Frist: DATUM (12); Überweisung an RR (12); Überweisung an RR zur Stellungnahme (11); Erfüllt / Zustimmung zur Budgeterhöhung (7); Überweisung an RR zur Stellungnahme Frist: DATUM (5); erledigt / Budgetpostulat abgelehnt (5); erledigt / nicht überwiesen (5); Zustimmung zum Budgetpustolat (4); Zustimmung zum Budgetpostulat / erledigt (4); erledigt / nicht überwiesen (4); Überweisung an RR Frist: DATUM (3); Nicht überwiesen / erledigt (3); Vorgezogenes Budgetpostulat teilweise erfüllt / erledigt (3); Vorgezogenes Budgetpostulat erfüllt / erledigt (3); Überweisung an RR zur Aufnahme ins Budget 2024 (3); Budgetpostulat abgelehnt / erledigt (3); Nicht erfüllt / erledigt (2); Zustimmung / Das Budgetpostulat wird teilweise erfüllt (2); Zustimmung (2); Überweisung an RR zur Stellungnahme gemäss § 49 Abs. 3 GO (2); als erledigt abgeschrieben (2); Nicht überwiesen (2); erledigt / Vorgezogenes Budgetpostulat wird umgesetzt (2); erledigt / Budgepostulat erfüllt (2); Wird erfüllt (1); erfüllt / Zustimmung zur Budgeterhöhung (1); erfüllt (1); abgeschrieben / Budgetpostulat wird nicht erfüllt (1); Zustimmung / Das Budgetpostulat wird erfüllt (1); Überweisung an RR zur Aufnahme ins Budget Frist: DATUM (1); Budgetpostulat wurde zurückgezogen (1); Vollständig erfüllt / erledigt (1); Zustimmung zum Budgetpostulat (1); Überweisung an RR zur Aufnahme ins Budget 2025 (1); erledigt / Budgepostulat wurde zurückgezogen (1); Zustimmung / Budgetpostulat erledigt (1); abgeschrieben (1); Erfüllung / Budgetpostulat erledigt (1); erledigt / teilweise erfüllt (1); erledigt / erfüllt (1); erledigt / nicht erfüllt (1); erledigt / Budgetpostulat wurde zurück gezogen (1)
 
@@ -2530,17 +2530,6 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100404/000000404116.pdf
 - einmalig: Fr. 981'500  
   «Für die Umsetzung der Zwischennutzung am Erlenmattplatz wird ein Gesamtbetrag in der Höhe von Fr. 981'500 bewilligt. Dieser Betrag teilt sich wie folgt auf:»
 
-## 2023-02-15 22.0870 Ausgabenbericht «3Land - Planungsphase 2022-2025»
-Beschluss: https://grosserrat.bs.ch/dokumente/100404/000000404117.pdf
-- einmalig: Fr. 1'106'000  
-  «Für die Fortführung der Planungen zur trinationalen Stadtentwicklung im 3Land werden Ausgaben von gesamthaft Fr. 1'106'000 zu Lasten der Erfolgsrechnung des Bau- und Verkehrsdepartements bewilligt.»
-
-## 2023-02-15 22.1708 Ausgabenbericht betreffend Staatsbeitrag für Verein «slowUp Basel-Dreiland» zur Durchführung des slowUp Basel-Dreiland für die Jahre 2023-2026
-Beschluss: https://grosserrat.bs.ch/dokumente/100404/000000404118.pdf
-- befristet: Fr. 440'000  
-  «Der Grosse Rat bewilligt für die Durchführung des slowUp Basel-Dreiland in den Jahren 2023 bis 2026 einen Staatsbeitrag von jährlich Fr. 110'000 und somit insgesamt Fr. 440'000 an den Verein slowUp Basel-Dreiland.»
-
-→ Staatsbeitrag: 2023–2026' Fr. 110'000 pro Jahr, Bereich Verkehr und Umwelt, Empfänger Verein slowUp Basel-Dreiland
 ## 2023-02-15 22.0684 Ratschlag betreffend Bewilligung von Staatsbeiträgen an das Stadtkino Basel für die Jahre 2023 bis 2026
 Beschluss: https://grosserrat.bs.ch/dokumente/100404/000000404111.pdf
 - befristet: Fr. 2'260'000  
@@ -2559,6 +2548,17 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100404/000000404115.pdf
   «Für den Verein Männerbüro Region Basel werden für die Jahre 2023–2026 Ausgaben von insgesamt Fr. 520’000 bewilligt.»
 
 → Staatsbeitrag: 2023–2026' Fr. 130'000 pro Jahr, Bereich Wirtschaft und Standort, Empfänger Verein Männerbüro Region Basel
+## 2023-02-15 22.0870 Ausgabenbericht «3Land - Planungsphase 2022-2025»
+Beschluss: https://grosserrat.bs.ch/dokumente/100404/000000404117.pdf
+- einmalig: Fr. 1'106'000  
+  «Für die Fortführung der Planungen zur trinationalen Stadtentwicklung im 3Land werden Ausgaben von gesamthaft Fr. 1'106'000 zu Lasten der Erfolgsrechnung des Bau- und Verkehrsdepartements bewilligt.»
+
+## 2023-02-15 22.1708 Ausgabenbericht betreffend Staatsbeitrag für Verein «slowUp Basel-Dreiland» zur Durchführung des slowUp Basel-Dreiland für die Jahre 2023-2026
+Beschluss: https://grosserrat.bs.ch/dokumente/100404/000000404118.pdf
+- befristet: Fr. 440'000  
+  «Der Grosse Rat bewilligt für die Durchführung des slowUp Basel-Dreiland in den Jahren 2023 bis 2026 einen Staatsbeitrag von jährlich Fr. 110'000 und somit insgesamt Fr. 440'000 an den Verein slowUp Basel-Dreiland.»
+
+→ Staatsbeitrag: 2023–2026' Fr. 110'000 pro Jahr, Bereich Verkehr und Umwelt, Empfänger Verein slowUp Basel-Dreiland
 ## 2023-02-15 23.0003 Ausgabenbericht «Ausgabenbewilligung für die Beendigung der Ausbildung Bühnentanz EFZ auf Ende des Schuljahrs 2022/2023; Bereitstellung der finanziellen Mittel zuhanden der Ballettschule Theater Basel und der ipso Bildung AG
 Beschluss: https://grosserrat.bs.ch/dokumente/100404/000000404110.pdf
 - einmalig: Fr. 1'120'000  
@@ -2896,11 +2896,6 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100407/000000407160.pdf
 - wiederkehrend: Fr. 15'000  
   «Fr. 15’000 für den Betrieb und Unterhalt der Umgebungsflächen und der Fassadenbegrünungen als wiederkehrende Ausgaben zu Lasten der Erfolgsrechnung der Stadtgärtnerei ab 2027.»
 
-## 2024-04-10 23.0450 Ausgabenbewilligung für die Erweiterung und Sanierung der Primarschule Christoph Merian
-Beschluss: https://grosserrat.bs.ch/dokumente/100407/000000407159.pdf
-- einmalig: Fr. 29'195'415  
-  «Für die Erweiterung und Sanierung der Primarschule Christoph Merian werden Ausgaben in der Höhe von total Fr. 29'195’415 bewilligt. Diese Ausgaben setzen sich wie folgt zusammen:»
-
 ## 2024-04-10 23.1505 Neunter Bericht über die Leistungs-, Kosten- und Prämienentwicklung sowie die Massnahmen zur Dämpfung der Höhe der Gesundheitskosten gemäss § 67 Abs. 2 des Gesundheitsgesetzes
 Beschluss: https://grosserrat.bs.ch/dokumente/100407/000000407157.pdf
 - keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
@@ -2908,6 +2903,11 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100407/000000407157.pdf
 ## 2024-04-10 23.1304 Ratschlag zu einer Teilrevision des Gesetzes betreffend die Organisation der Gerichte und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG) zwecks Schaffung eines zusätzlichen Präsidiums am Strafgericht
 Beschluss: https://grosserrat.bs.ch/dokumente/100407/000000407153.pdf
 - keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
+
+## 2024-04-10 23.0450 Ausgabenbewilligung für die Erweiterung und Sanierung der Primarschule Christoph Merian
+Beschluss: https://grosserrat.bs.ch/dokumente/100407/000000407159.pdf
+- einmalig: Fr. 29'195'415  
+  «Für die Erweiterung und Sanierung der Primarschule Christoph Merian werden Ausgaben in der Höhe von total Fr. 29'195’415 bewilligt. Diese Ausgaben setzen sich wie folgt zusammen:»
 
 ## 2024-04-10 23.0859 Teilrevision des Gesundheitsgesetzes vom 21. September 2011 (GesG) betreffend Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung
 Beschluss: https://grosserrat.bs.ch/dokumente/100407/000000407156.pdf
@@ -3076,11 +3076,6 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100408/000000408234.pdf
 - wiederkehrend: Fr. 30'000  
   «Für den Betrieb der mobilen Gefahrstoffübungsanlage werden jährlich wiederkehrende Ausgaben in der Höhe von Fr. 30'000 zu Lasten der Erfolgsrechnung, Dienststelle Rettung, bewilligt.»
 
-## 2024-09-18 24.0429 Ratschlag betreffend Photovoltaik im Verwaltungsvermögen - Erschliessung des Solarpotenzials bis 2030
-Beschluss: https://grosserrat.bs.ch/dokumente/100408/000000408233.pdf
-- einmalig: Fr. 3'070'000  
-  «Für die Projektierung von Photovoltaik-Anlagen zur Erschliessung des Solarpotenzials im Verwaltungsvermögen bis 2030 wird der Gesamtbetrag von Fr. 3'070'000 zu Lasten der Investitionsrechnung, Investitionsbereich 4 «Hochbauten im Verwaltungsvermögen, Übrige» (Preisbasis: Baupreisindex Nordwestschweiz / Hochbau, Index 117.8, Basis Oktober 2020=100, Stand Oktober 2023) bewilligt. Die Ausgaben setzen»
-
 ## 2024-09-18 23.0331 Ausgabenbericht betreffend Projekt «Aufarbeitung der fürsorgerischen Zwangsmassnahmen gegenüber Erwachsenen und Jugendlichen im Kanton Basel-Stadt»
 Beschluss: https://grosserrat.bs.ch/dokumente/100408/000000408229.pdf
 - einmalig: Fr. 600'000  
@@ -3101,6 +3096,11 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100408/000000408231.pdf
 Beschluss: https://grosserrat.bs.ch/dokumente/100408/000000408232.pdf
 - einmalig: Fr. 100'000  
   «eine andere Gefahr für ein Gewässer, für Personen oder für erhebliche Sachwerte droht. 2 Die Kosten der Ersatzvornahme trägt die verursachende Person. § 62 Sicherheitsleistung 1 Die zuständige Behörde kann Bewilligungen und Konzessionen sowie Tätigkeiten, welche die Gewässer gefährden können, von einer Sicherheitsleistung abhängig machen. 2 Die Sicherheitsleistung dient der Deckung von Ansprüchen »
+
+## 2024-09-18 24.0429 Ratschlag betreffend Photovoltaik im Verwaltungsvermögen - Erschliessung des Solarpotenzials bis 2030
+Beschluss: https://grosserrat.bs.ch/dokumente/100408/000000408233.pdf
+- einmalig: Fr. 3'070'000  
+  «Für die Projektierung von Photovoltaik-Anlagen zur Erschliessung des Solarpotenzials im Verwaltungsvermögen bis 2030 wird der Gesamtbetrag von Fr. 3'070'000 zu Lasten der Investitionsrechnung, Investitionsbereich 4 «Hochbauten im Verwaltungsvermögen, Übrige» (Preisbasis: Baupreisindex Nordwestschweiz / Hochbau, Index 117.8, Basis Oktober 2020=100, Stand Oktober 2023) bewilligt. Die Ausgaben setzen»
 
 ## 2024-10-16 24.0763 Universität Basel: Leistungsbericht 2023
 Beschluss: https://grosserrat.bs.ch/dokumente/100408/000000408408.pdf
@@ -3867,14 +3867,14 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413536.pdf (korrigier
 - wiederkehrend: Fr. 65'000  
   «korrigiert»
 
+## 2026-10-14 25.1395 Schweizerisches Tropen- und Public Health-Institut (Swiss TPH): Bericht zum Leistungsjahr 2024
+Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413590.pdf
+- keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
+
 ## 2026-10-14 26.0872 Bewilligung eines Beitrags an den Kanton Jura zur Deckung einer Zahlungslücke im Finanzausgleich
 Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413532.pdf
 - einmalig: Fr. 8'974'745  
   «Für einen Beitrag an den Kanton Jura zur Deckung einer Zahlungslücke im Finanzausgleich aufgrund des Kantonswechsels von Moutier wird eine Ausgabe in der Höhe von Fr. 8'974'745 zu Lasten der Erfolgsrechnung des Finanzdepartements, Finanzverwaltung Allgemein, bewilligt.»
-
-## 2026-10-14 25.1395 Schweizerisches Tropen- und Public Health-Institut (Swiss TPH): Bericht zum Leistungsjahr 2024
-Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413590.pdf
-- keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
 
 ## 2026-10-21 26.0645 Staatsbeitrag an die Regio Basiliensis (Interkantonale Koordinationsstelle IKRB) sowie an das Gemeinsame Sekretariat der Deutsch-französisch-schweizerischen Oberrheinkonferenz (ORK) für die Jahre 2027-2030; Partnerschaftliches Geschäft
 Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413628.pdf
@@ -3903,22 +3903,34 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100414/000000414089.pdf
 Beschluss: https://grosserrat.bs.ch/dokumente/100414/000000414124.pdf
 - keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
 
+## 2026-12-09 26.0598 Pilotprojekt für eine Reduktion der Sozialhilfekosten durch gezielten Einsatz von zusätzlichen Personalressourcen - Implementierung in den Regelbetrieb der Sozialhilfe ab 2028
+Beschluss: https://grosserrat.bs.ch/dokumente/100414/000000414144.pdf
+- wiederkehrend: Fr. 975'000  
+  «Der Sozialhilfe werden für die Implementierung des erfolgreichen Pilotprojekts «Reduktion der Sozialhilfekosten durch gezielten Einsatz von zusätzlichen Personalressourcen» in den Regelbetrieb ab 2028 wiederkehrende Ausgaben in der Höhe von insgesamt 975’000 Franken pro Jahr bewilligt.»
+
 ## 2026-12-09 26.1078 Staatsbeitrag in Form einer Finanzhilfe an die Rheumaliga beider Basel für die Jahre 2027 - 2030
 Beschluss: https://grosserrat.bs.ch/dokumente/100414/000000414145.pdf
 - befristet: Fr. 340'000  
   «Für den Staatsbeitrag an die Rheumaliga beider Basel werden für die Jahre 2027 bis 2030 Ausgaben in der Höhe von insgesamt Fr. 340'000 (jährlich Fr. 85'000) bewilligt.»
 
 → Staatsbeitrag: 2027–2030' Fr. 85'000 pro Jahr, Bereich Gesundheit, Empfänger Rheumaliga beider Basel
-## 2026-12-09 26.0598 Pilotprojekt für eine Reduktion der Sozialhilfekosten durch gezielten Einsatz von zusätzlichen Personalressourcen - Implementierung in den Regelbetrieb der Sozialhilfe ab 2028
-Beschluss: https://grosserrat.bs.ch/dokumente/100414/000000414144.pdf
-- wiederkehrend: Fr. 975'000  
-  «Der Sozialhilfe werden für die Implementierung des erfolgreichen Pilotprojekts «Reduktion der Sozialhilfekosten durch gezielten Einsatz von zusätzlichen Personalressourcen» in den Regelbetrieb ab 2028 wiederkehrende Ausgaben in der Höhe von insgesamt 975’000 Franken pro Jahr bewilligt.»
-
 ## 2026-12-17 26.0523 Ausgabebewilligung für die Realisierung des Mieterausbaus für das Departement Chemie der Universität Basel im Haus 6, Rosental Mitte (Laborneubau)
 Beschluss: https://grosserrat.bs.ch/dokumente/100414/000000414216.pdf
 - einmalig: Fr. 149'370'000  
   «Für den Mieterausbau der Fläche des Departements Chemie der Universität Basel im Haus 6 als definitiver Standort auf Rosental Mitte werden Ausgaben von Fr. 149'370'000 zu Lasten der Investitionsrechnung, Investitionsbereich 4 «Hochbauten im Verwaltungsvermögen, Teil Bildung» bewilligt. (Preisbasis: Schweizerischer Baupreisindex, Nordwestschweiz April 2025 Index Punkte 118.1, Basis Oktober 2020 100»
 
+## 2026-12-17 26.1056 Rahmenausgabenbewilligung für die Programm- und Strukturförderung Orchester des Kantons Basel-Stadt für den Zeitraum August 2027 bis Juli 2031/2034
+Beschluss: https://grosserrat.bs.ch/dokumente/100414/000000414217.pdf
+- einmalig: Fr. 11'297'024  
+  «Für Staatsbeiträge an die Programm- und Strukturförderung Orchester des Kantons Basel-Stadt für den Zeitraum von August 2027 bis Juli 2031 wird eine Rahmenausgabenbewilligung in Höhe von Fr. 11’297’024 erteilt. Dabei können Förderentscheide bis 31. Juli 2031 getroffen und daraus resultierende Ausgaben bis 31. Juli 2034 getätigt werden.»
+
+→ Staatsbeitrag: 2027–2030' Fr. 2'824'256 pro Jahr, Bereich Kultur, Empfänger None
+## 2026-12-17 26.1082 Staatsbeiträge an die Vereine Treffpunkt Breite, Quartiertreffpunkt LoLa sowie Quartiertreffpunkt Wettstein für zusätzliche Leistungen in den Bereichen mobile Quartierarbeit und soziokulturelle Altersarbeit für die Jahre 2026 und 2027, Ausgabenbericht des RR
+Beschluss: https://grosserrat.bs.ch/dokumente/100414/000000414218.pdf
+- befristet: Fr. 797'500  
+  «Für Leistungen in den Bereichen mobile Quartierarbeit und soziokulturelle Altersarbeit in den Jahren 2026 und 2027 werden den drei folgenden Trägerschaften Ausgaben in der Höhe von gesamthaft Fr. 797'500 (Fr. 358'500 im Jahr 2026, Fr. 439'000 im Jahr 2027) bewilligt: Verein Treffpunkt Breite Verein Quartiertreffpunkt LoLa 302'000 Franken (Fr. 151'000 p. a.) 195'500 Franken (2026: Fr. 57'500; 2027:»
+
+→ Staatsbeitrag: 2026–2027' Fr. 398'750 pro Jahr, Bereich Soziales, Empfänger Vereine Treffpunkt Breite
 ## 2026-12-17 26.0224 Ausgabenbewilligung für das Tram Margarethenverbindung; Partnerschaftliches Geschäft
 Beschluss: https://grosserrat.bs.ch/dokumente/100414/000000414219.pdf
 - einmalig: Fr. 7'015'000  
@@ -3940,6 +3952,16 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100414/000000414219.pdf
 - einmalig: Fr. 1'140'000  
   «Fr. 1'140’000 für die Erhaltung der Strasse gemäss dem heutigen Strassenstandard zu Lasten der Investitionsrechnung, Investitionsbereich IB1 «Stadtentwicklung und Allmendinfrastruktur», Rahmenausgabenbewilligung Erhaltung Infrastruktur Strassen (Tiefbauamt, Pos. 6170.250.52300) Der Beschluss des Grossen Rates gilt unter dem Vorbehalt, dass der Regierungsrat des Kantons Basel-Landschaft den auf sei»
 
+## 2026-12-17 26.0600 Teilrevision des Gesetzes über die direkten Steuern vom 12. April 2000 (Steuergesetz, StG) (Veranlagung mithilfe algorithmischer Systeme)
+Beschluss: https://grosserrat.bs.ch/dokumente/100414/000000414221.pdf
+- keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
+
+## 2026-12-17 26.1322 Rahmenausgabenbewilligung für den Kunstkredit des Kantons Basel-Stadt für die Jahre 2027-2030/2033
+Beschluss: https://grosserrat.bs.ch/dokumente/100414/000000414222.pdf
+- befristet: Fr. 1'480'000  
+  «Für Staatsbeiträge an den Kunstkredit für die Jahre 2027 bis 2030/2033 wird eine Rahmenausgabenbewilligung von Fr. 1’480’000 erteilt (Fr. 370’000 p. a.), wobei Projekte im Zeitraum von 2027 bis 2030 bewilligt werden können.»
+
+→ Staatsbeitrag: 2027–2030' Fr. 370'000 pro Jahr, Bereich Kultur, Empfänger None
 ## 2026-12-17 26.1071 Staatsbeitrag des Kantons Basel-Stadt an den Trinationalen Eurodistrict Basel (TEB) und die Infobest Palmrain für die Jahre 2027 bis 2029
 Beschluss: https://grosserrat.bs.ch/dokumente/100414/000000414224.pdf
 - befristet: Fr. 263'259  
@@ -3948,28 +3970,6 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100414/000000414224.pdf
   «Für die Beteiligung des Kantons Basel-Stadt an der Finanzierung der Infobest Palmrain wird für die Jahre 2027 bis 2029 eine Ausgabe von maximal Fr. 63’000 (Fr. 21’000 pro Jahr) bewilligt.»
 
 → Staatsbeitrag: 2027–2029' Fr. 108'753 pro Jahr, Bereich Kultur, Empfänger Trinationalen Eurodistrict Basel
-## 2026-12-17 26.1056 Rahmenausgabenbewilligung für die Programm- und Strukturförderung Orchester des Kantons Basel-Stadt für den Zeitraum August 2027 bis Juli 2031/2034
-Beschluss: https://grosserrat.bs.ch/dokumente/100414/000000414217.pdf
-- einmalig: Fr. 11'297'024  
-  «Für Staatsbeiträge an die Programm- und Strukturförderung Orchester des Kantons Basel-Stadt für den Zeitraum von August 2027 bis Juli 2031 wird eine Rahmenausgabenbewilligung in Höhe von Fr. 11’297’024 erteilt. Dabei können Förderentscheide bis 31. Juli 2031 getroffen und daraus resultierende Ausgaben bis 31. Juli 2034 getätigt werden.»
-
-→ Staatsbeitrag: 2027–2030' Fr. 2'824'256 pro Jahr, Bereich Kultur, Empfänger None
-## 2026-12-17 26.1322 Rahmenausgabenbewilligung für den Kunstkredit des Kantons Basel-Stadt für die Jahre 2027-2030/2033
-Beschluss: https://grosserrat.bs.ch/dokumente/100414/000000414222.pdf
-- befristet: Fr. 1'480'000  
-  «Für Staatsbeiträge an den Kunstkredit für die Jahre 2027 bis 2030/2033 wird eine Rahmenausgabenbewilligung von Fr. 1’480’000 erteilt (Fr. 370’000 p. a.), wobei Projekte im Zeitraum von 2027 bis 2030 bewilligt werden können.»
-
-→ Staatsbeitrag: 2027–2030' Fr. 370'000 pro Jahr, Bereich Kultur, Empfänger None
-## 2026-12-17 26.1082 Staatsbeiträge an die Vereine Treffpunkt Breite, Quartiertreffpunkt LoLa sowie Quartiertreffpunkt Wettstein für zusätzliche Leistungen in den Bereichen mobile Quartierarbeit und soziokulturelle Altersarbeit für die Jahre 2026 und 2027, Ausgabenbericht des RR
-Beschluss: https://grosserrat.bs.ch/dokumente/100414/000000414218.pdf
-- befristet: Fr. 797'500  
-  «Für Leistungen in den Bereichen mobile Quartierarbeit und soziokulturelle Altersarbeit in den Jahren 2026 und 2027 werden den drei folgenden Trägerschaften Ausgaben in der Höhe von gesamthaft Fr. 797'500 (Fr. 358'500 im Jahr 2026, Fr. 439'000 im Jahr 2027) bewilligt: Verein Treffpunkt Breite Verein Quartiertreffpunkt LoLa 302'000 Franken (Fr. 151'000 p. a.) 195'500 Franken (2026: Fr. 57'500; 2027:»
-
-→ Staatsbeitrag: 2026–2027' Fr. 398'750 pro Jahr, Bereich Soziales, Empfänger Vereine Treffpunkt Breite
-## 2026-12-17 26.0600 Teilrevision des Gesetzes über die direkten Steuern vom 12. April 2000 (Steuergesetz, StG) (Veranlagung mithilfe algorithmischer Systeme)
-Beschluss: https://grosserrat.bs.ch/dokumente/100414/000000414221.pdf
-- keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
-
 ## 2021-04-21 20.5488 Budgetpostulat für 2021 Christian C. Moesch betreffend Präsidialdepartement, Statistisches Amt, Personal- und Sach- und Betriebsaufwand (Fachstelle OGD) (Budgetpostulat)
 Dokument: https://grosserrat.bs.ch/dokumente/100394/000000394249.pdf
 - Fr. 200'000  
