@@ -1,6 +1,6 @@
 # Prüfliste FDP/LDP
 
-Stand 21.12.2026
+Stand 28.12.2026
 
 ## Vermerke zu Motionen, Anzügen und Budgetpostulaten (Häufigkeit)
 
@@ -12,8 +12,8 @@ Stand 21.12.2026
 - Überweisung an RR zur Stellungnahme Frist: DATUM: 102
 - Überweisung an RR zur Stellungnahme innert drei Monaten: 90
 - stehen lassen: 61
+- (leer): 60
 - Nicht überwiesen / erledigt: 41
-- (leer): 38
 - Nicht überwiesen: 33
 - Überweisung an RR zur Stellungnahme innert drei Monaten Frist: DATUM: 28
 - Überweisung als Motion Frist: DATUM: 27
@@ -39,8 +39,8 @@ Stand 21.12.2026
 - Überweisung an GSK: 5
 - Umwandlung MOT in ANZ Überweisung an RR: 5
 - Überweisung an Ratsbüro Frist: DATUM: 4
-- erledigt / Budgetpostulat abgelehnt: 4
 - Zustimmung zum Budgetpustolat: 4
+- erledigt / Budgetpostulat abgelehnt: 4
 - Überweisung an RR zur Stellungnahme innert drei Monate Frist: DATUM: 4
 - Fristverlängerung 2 Jahre Frist: DATUM: 4
 - Überweisung zur Stellungnahme innert drei Monaten: 4
@@ -90,7 +90,7 @@ Stand 21.12.2026
 - 26.5377 (LDP): Bruno Lötscher-Steiger, Thomas Widmer-Huber, Beat K. Schaller, Johannes Barth, Daniel Albietz, Gabriel Nigon, Joël Thüring, Balz Herter, David Jenny
 - 26.5371 (LDP): Annina von Falkenstein, Nicole Strahm-Lavanchy, Catherine Alioth, Daniel Hettich, Gabriel Nigon, Adrian Iselin, Philip Karger, Lukas Faesch, Lukas Hug, Alex Ebi
 - 26.5370 (FDP): Jenny Schweizer, Remo Gallacchi, Brigitte Kühne, Gabriel Nigon, Lukas Faesch, Lorenz Amiet, Balz Herter, Luca Urgese
-- 26.5369 (FDP): Franz-Xaver Leonhardt, Christian C. Moesch, Thomas Widmer-Huber, Lydia Isler-Christ, Christophe Haller, Silvia Schweizer, Michela Seggiani, Jean-Luc Perret, Johannes Barth, Michael Graber, Daniel Albietz, Daniel Hettich, Lukas Faesch, Felix Wehrli, Joël Thüring, Balz Herter, Luca Urgese, Tim Cuénod
+- 26.5369 (FDP): Franz-Xaver Leonhardt, Christian C. Moesch, Thomas Widmer-Huber, Lydia Isler-Christ, Christophe Haller, Silvia Schweizer, Michela Seggiani, Jean-Luc Perret, Michael Graber, Johannes Barth, Daniel Albietz, Daniel Hettich, Lukas Faesch, Felix Wehrli, Joël Thüring, Balz Herter, Luca Urgese, Tim Cuénod
 - 26.5328 (FDP): Annina von Falkenstein, Julia Baumgartner, Franziska Stier, Laetitia Block, Brigitte Gysin, Brigitte Kühne, Marina Schai, Jo Vergeat
 - 26.5321 (FDP): Alex Ebi
 - 26.5313 (LDP): (niemand)
@@ -108,7 +108,7 @@ Stand 21.12.2026
 - 25.5549 (LDP): Claudio Miozzari, Jérôme Thiriet, Joël Thüring, Luca Urgese
 - 25.5516 (LDP): Melanie Nussbaumer, Lydia Isler-Christ, Beat K. Schaller, Johannes Barth, Amina Trevisan, Jérôme Thiriet, Luca Urgese
 - 25.5508 (LDP): Beat K. Schaller, Jenny Schweizer, Johannes Barth, Jérôme Thiriet, Joël Thüring, Luca Urgese
-- 25.5495 (FDP): Franz-Xaver Leonhardt, Lydia Isler-Christ, Catherine Alioth, Beat K. Schaller, Claudio Miozzari, Brigitta Gerber, Patrick Fischer, Jenny Schweizer, Laetitia Block, Michael Graber, Brigitte Kühne, Adrian Iselin, Daniel Seiler, Tobias Christ, Lorenz Amiet, Felix Wehrli, Joël Thüring, Béla Bartha, Michael Hug, Luca Urgese, David Jenny
+- 25.5495 (FDP): Franz-Xaver Leonhardt, Lydia Isler-Christ, Catherine Alioth, Beat K. Schaller, Claudio Miozzari, Brigitta Gerber, Patrick Fischer, Jenny Schweizer, Michael Graber, Laetitia Block, Brigitte Kühne, Adrian Iselin, Daniel Seiler, Tobias Christ, Lorenz Amiet, Felix Wehrli, Joël Thüring, Béla Bartha, Michael Hug, Luca Urgese, David Jenny
 - 25.5494 (LDP): Annina von Falkenstein, Nicole Strahm-Lavanchy, Christian C. Moesch, Michela Seggiani, Catherine Alioth, Beat K. Schaller, Johannes Barth, Laetitia Block, Gabriel Nigon, Philip Karger, Mahir Kabakci, Tobias Christ, Stefan Suter, Lorenz Amiet, Joël Thüring, Michael Hug, Jo Vergeat, Tim Cuénod
 - 25.5394 (LDP): Niggi Daniel Rechsteiner, Bruno Lötscher-Steiger, Annina von Falkenstein, Christian C. Moesch, Claudia Baumgartner, Thomas Widmer-Huber, Melanie Nussbaumer, Lydia Isler-Christ, Julia Baumgartner, Christine Keller, Michela Seggiani, Catherine Alioth, Beat K. Schaller, Patrick Fischer, Nicola Goepfert, Bülent Pekerman, Michael Graber, Laurin Hoppler, Oliver Thommen, Jérôme Thiriet, Daniel Hettich, Adrian Iselin, Daniel Seiler, Philip Karger, Mahir Kabakci, Tobias Christ, Roger Stalder, Anouk Feurer, Lukas Faesch, Stefan Suter, Lorenz Amiet, Felix Wehrli, Joël Thüring, Michael Hug, Luca Urgese, David Jenny, Heidi Mück, Jo Vergeat, Tim Cuénod, Hanna Bay
 - 25.5320 (LDP): Bruno Lötscher-Steiger, Christian C. Moesch, Catherine Alioth, Oliver Bolliger
