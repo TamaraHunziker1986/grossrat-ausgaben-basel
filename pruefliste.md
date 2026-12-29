@@ -2530,6 +2530,17 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100404/000000404116.pdf
 - einmalig: Fr. 981'500  
   «Für die Umsetzung der Zwischennutzung am Erlenmattplatz wird ein Gesamtbetrag in der Höhe von Fr. 981'500 bewilligt. Dieser Betrag teilt sich wie folgt auf:»
 
+## 2023-02-15 22.0870 Ausgabenbericht «3Land - Planungsphase 2022-2025»
+Beschluss: https://grosserrat.bs.ch/dokumente/100404/000000404117.pdf
+- einmalig: Fr. 1'106'000  
+  «Für die Fortführung der Planungen zur trinationalen Stadtentwicklung im 3Land werden Ausgaben von gesamthaft Fr. 1'106'000 zu Lasten der Erfolgsrechnung des Bau- und Verkehrsdepartements bewilligt.»
+
+## 2023-02-15 22.1708 Ausgabenbericht betreffend Staatsbeitrag für Verein «slowUp Basel-Dreiland» zur Durchführung des slowUp Basel-Dreiland für die Jahre 2023-2026
+Beschluss: https://grosserrat.bs.ch/dokumente/100404/000000404118.pdf
+- befristet: Fr. 440'000  
+  «Der Grosse Rat bewilligt für die Durchführung des slowUp Basel-Dreiland in den Jahren 2023 bis 2026 einen Staatsbeitrag von jährlich Fr. 110'000 und somit insgesamt Fr. 440'000 an den Verein slowUp Basel-Dreiland.»
+
+→ Staatsbeitrag: 2023–2026' Fr. 110'000 pro Jahr, Bereich Verkehr und Umwelt, Empfänger Verein slowUp Basel-Dreiland
 ## 2023-02-15 22.0684 Ratschlag betreffend Bewilligung von Staatsbeiträgen an das Stadtkino Basel für die Jahre 2023 bis 2026
 Beschluss: https://grosserrat.bs.ch/dokumente/100404/000000404111.pdf
 - befristet: Fr. 2'260'000  
@@ -2548,17 +2559,6 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100404/000000404115.pdf
   «Für den Verein Männerbüro Region Basel werden für die Jahre 2023–2026 Ausgaben von insgesamt Fr. 520’000 bewilligt.»
 
 → Staatsbeitrag: 2023–2026' Fr. 130'000 pro Jahr, Bereich Wirtschaft und Standort, Empfänger Verein Männerbüro Region Basel
-## 2023-02-15 22.0870 Ausgabenbericht «3Land - Planungsphase 2022-2025»
-Beschluss: https://grosserrat.bs.ch/dokumente/100404/000000404117.pdf
-- einmalig: Fr. 1'106'000  
-  «Für die Fortführung der Planungen zur trinationalen Stadtentwicklung im 3Land werden Ausgaben von gesamthaft Fr. 1'106'000 zu Lasten der Erfolgsrechnung des Bau- und Verkehrsdepartements bewilligt.»
-
-## 2023-02-15 22.1708 Ausgabenbericht betreffend Staatsbeitrag für Verein «slowUp Basel-Dreiland» zur Durchführung des slowUp Basel-Dreiland für die Jahre 2023-2026
-Beschluss: https://grosserrat.bs.ch/dokumente/100404/000000404118.pdf
-- befristet: Fr. 440'000  
-  «Der Grosse Rat bewilligt für die Durchführung des slowUp Basel-Dreiland in den Jahren 2023 bis 2026 einen Staatsbeitrag von jährlich Fr. 110'000 und somit insgesamt Fr. 440'000 an den Verein slowUp Basel-Dreiland.»
-
-→ Staatsbeitrag: 2023–2026' Fr. 110'000 pro Jahr, Bereich Verkehr und Umwelt, Empfänger Verein slowUp Basel-Dreiland
 ## 2023-02-15 23.0003 Ausgabenbericht «Ausgabenbewilligung für die Beendigung der Ausbildung Bühnentanz EFZ auf Ende des Schuljahrs 2022/2023; Bereitstellung der finanziellen Mittel zuhanden der Ballettschule Theater Basel und der ipso Bildung AG
 Beschluss: https://grosserrat.bs.ch/dokumente/100404/000000404110.pdf
 - einmalig: Fr. 1'120'000  
@@ -3867,14 +3867,14 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413536.pdf (korrigier
 - wiederkehrend: Fr. 65'000  
   «korrigiert»
 
-## 2026-10-14 25.1395 Schweizerisches Tropen- und Public Health-Institut (Swiss TPH): Bericht zum Leistungsjahr 2024
-Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413590.pdf
-- keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
-
 ## 2026-10-14 26.0872 Bewilligung eines Beitrags an den Kanton Jura zur Deckung einer Zahlungslücke im Finanzausgleich
 Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413532.pdf
 - einmalig: Fr. 8'974'745  
   «Für einen Beitrag an den Kanton Jura zur Deckung einer Zahlungslücke im Finanzausgleich aufgrund des Kantonswechsels von Moutier wird eine Ausgabe in der Höhe von Fr. 8'974'745 zu Lasten der Erfolgsrechnung des Finanzdepartements, Finanzverwaltung Allgemein, bewilligt.»
+
+## 2026-10-14 25.1395 Schweizerisches Tropen- und Public Health-Institut (Swiss TPH): Bericht zum Leistungsjahr 2024
+Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413590.pdf
+- keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
 
 ## 2026-10-21 26.0645 Staatsbeitrag an die Regio Basiliensis (Interkantonale Koordinationsstelle IKRB) sowie an das Gemeinsame Sekretariat der Deutsch-französisch-schweizerischen Oberrheinkonferenz (ORK) für die Jahre 2027-2030; Partnerschaftliches Geschäft
 Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413628.pdf
