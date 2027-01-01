@@ -1266,7 +1266,7 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100391/000000391635.pdf
   «Für die Erarbeitung eines Umsetzungskonzepts innert zwei Jahren zur Erhöhung der Verkehrssicherheit im Umfeld von Schulhäusern und Kindergärten wird die Ausgabe von Fr. 350‘000 bewilligt zu Lasten der Planungspauschale des Bau- und Verkehrsdepartements (Generalsekretariat).»
 
 ## 2020-03-11 19.1438 Ratschlag betreffend Rahmenausgabenbewilligung für die Programm- und Strukturförderung Orchester des Kantons Basel-Stadt für den Zeitraum Januar 2020 bis Juli 2023
-Beschluss: https://grosserrat.bs.ch/dokumente/100392/000000392053.pdf
+Beschluss: https://grosserrat.bs.ch/dokumente/100391/000000391638.pdf
 - einmalig: Fr. 372'000  
   «Für Staatsbeiträge an die Programmförderung Orchester des Kantons Basel-Stadt wird ein Nachtragskredit in Höhe von Fr. 372‘000 für das Jahr 2020 bewilligt.»
 - einmalig: Fr. 6'483'167  
@@ -1383,6 +1383,10 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100392/000000392224.pdf
 - wiederkehrend: Fr. 500'000  
   «Für das Projekt «Optio» werden wiederkehrende Ausgaben von maximal Fr. 500'000 bewilligt.»
 
+## 2020-06-24 20.0275 Ratschlag betreffend Teilrevision des Sozialhilfegesetzes: Förderung von i-Job Langzeitarbeitsplätzen (Soziale Integration) innerhalb der kantonalen Verwaltung
+Beschluss: https://grosserrat.bs.ch/dokumente/100392/000000392221.pdf
+- keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
+
 ## 2020-06-24 19.1517 Ratschlag zu einem Einführungsgesetz zum Bundesgesetz über Geldspiele (EG BGS) sowie zum Gesamtschweizerischen Geldspielkonkordat (GSK) und zur Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Lotterien (IKV 2020)
 Beschluss: https://grosserrat.bs.ch/dokumente/100392/000000392223.pdf
 - einmalig: Fr. 1'200  
@@ -1391,10 +1395,6 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100392/000000392223.pdf
   «d) Die Revisionsstelle Art. 26 Wahl, Auftrag und Berichterstattung 1 Der Aufsichtsrat wählt als Revisionsstelle ein kantonales Rechnungsprüfungsorgan oder eine anerkannte private Revisions- stelle auf eine Amtsdauer von vier Jahren; Wiederwahl ist möglich. 2 Die Revisionsstelle führt eine im Sinn von Art. 728a OR ordentliche Revision durch und berichtet dem Aufsichtsrat. 5 ZWEITER ABSCHNITT: FINAN»
 - wiederkehrend: Fr. 3'000'000  
   «d. Reproduktionsk osten, Porti, Kommunikation . 9 Art. 58 Vorschüsse Die GESPA kann von der oder dem Gebührenpflichtigen bis zur voraussichtlichen Höhe der geschuldeten Gebühr ein- schliesslich Auslagen einen Vorschuss verlangen. 1 DRITTER ABSCHNITT: GEBÜHREN DES GELDSPIELGERICHTS Art. 59 Gebühren des Geldspielgerichts Die Gebühren für das Verfahren vor dem Geldspielgericht richten sich sinngemäss»
-
-## 2020-06-24 20.0275 Ratschlag betreffend Teilrevision des Sozialhilfegesetzes: Förderung von i-Job Langzeitarbeitsplätzen (Soziale Integration) innerhalb der kantonalen Verwaltung
-Beschluss: https://grosserrat.bs.ch/dokumente/100392/000000392221.pdf
-- keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
 
 ## 2020-06-24 20.0745 Dringlicher Grossratsbeschluss zur Ausrichtung von kantonalen Beiträgen an Geschäftsunkosten für Härtefälle zur Unterstützung für baselstädtische Unternehmen im Zusammenhang mit dem Coronavirus (COVID-19)
 Beschluss: https://grosserrat.bs.ch/dokumente/100392/000000392218.pdf
@@ -2530,6 +2530,17 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100404/000000404116.pdf
 - einmalig: Fr. 981'500  
   «Für die Umsetzung der Zwischennutzung am Erlenmattplatz wird ein Gesamtbetrag in der Höhe von Fr. 981'500 bewilligt. Dieser Betrag teilt sich wie folgt auf:»
 
+## 2023-02-15 22.0870 Ausgabenbericht «3Land - Planungsphase 2022-2025»
+Beschluss: https://grosserrat.bs.ch/dokumente/100404/000000404117.pdf
+- einmalig: Fr. 1'106'000  
+  «Für die Fortführung der Planungen zur trinationalen Stadtentwicklung im 3Land werden Ausgaben von gesamthaft Fr. 1'106'000 zu Lasten der Erfolgsrechnung des Bau- und Verkehrsdepartements bewilligt.»
+
+## 2023-02-15 22.1708 Ausgabenbericht betreffend Staatsbeitrag für Verein «slowUp Basel-Dreiland» zur Durchführung des slowUp Basel-Dreiland für die Jahre 2023-2026
+Beschluss: https://grosserrat.bs.ch/dokumente/100404/000000404118.pdf
+- befristet: Fr. 440'000  
+  «Der Grosse Rat bewilligt für die Durchführung des slowUp Basel-Dreiland in den Jahren 2023 bis 2026 einen Staatsbeitrag von jährlich Fr. 110'000 und somit insgesamt Fr. 440'000 an den Verein slowUp Basel-Dreiland.»
+
+→ Staatsbeitrag: 2023–2026' Fr. 110'000 pro Jahr, Bereich Verkehr und Umwelt, Empfänger Verein slowUp Basel-Dreiland
 ## 2023-02-15 22.0684 Ratschlag betreffend Bewilligung von Staatsbeiträgen an das Stadtkino Basel für die Jahre 2023 bis 2026
 Beschluss: https://grosserrat.bs.ch/dokumente/100404/000000404111.pdf
 - befristet: Fr. 2'260'000  
@@ -2542,17 +2553,6 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100404/000000404112.pdf
   «Für Staatsbeiträge an die Programm- und Strukturförderung Orchester des Kantons Basel-Stadt wird für den Zeitraum von August 2023 bis Juli 2027 eine Rahmenausgabenbewilligung von Fr. 10’097’024 erteilt. Dabei können Förderentscheide bis 31. Juli 2027 getroffen und daraus resultierende Ausgaben bis 31. Juli 2030 getätigt werden.»
 
 → Staatsbeitrag: 2023–2026' Fr. 2'524'256 pro Jahr, Bereich Kultur, Empfänger None
-## 2023-02-15 22.0870 Ausgabenbericht «3Land - Planungsphase 2022-2025»
-Beschluss: https://grosserrat.bs.ch/dokumente/100404/000000404117.pdf
-- einmalig: Fr. 1'106'000  
-  «Für die Fortführung der Planungen zur trinationalen Stadtentwicklung im 3Land werden Ausgaben von gesamthaft Fr. 1'106'000 zu Lasten der Erfolgsrechnung des Bau- und Verkehrsdepartements bewilligt.»
-
-## 2023-02-15 22.1708 Ausgabenbericht betreffend Staatsbeitrag für Verein «slowUp Basel-Dreiland» zur Durchführung des slowUp Basel-Dreiland für die Jahre 2023-2026
-Beschluss: https://grosserrat.bs.ch/dokumente/100404/000000404118.pdf
-- befristet: Fr. 440'000  
-  «Der Grosse Rat bewilligt für die Durchführung des slowUp Basel-Dreiland in den Jahren 2023 bis 2026 einen Staatsbeitrag von jährlich Fr. 110'000 und somit insgesamt Fr. 440'000 an den Verein slowUp Basel-Dreiland.»
-
-→ Staatsbeitrag: 2023–2026' Fr. 110'000 pro Jahr, Bereich Verkehr und Umwelt, Empfänger Verein slowUp Basel-Dreiland
 ## 2023-02-15 22.0689 Ausgabenbericht betreffend Ausgabenbewilligung für Finanzhilfe an den Verein Männerbüro Region Basel für die Jahre 2023-2026
 Beschluss: https://grosserrat.bs.ch/dokumente/100404/000000404115.pdf
 - einmalig: Fr. 520'000  
@@ -3867,14 +3867,14 @@ Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413536.pdf (korrigier
 - wiederkehrend: Fr. 65'000  
   «korrigiert»
 
-## 2026-10-14 25.1395 Schweizerisches Tropen- und Public Health-Institut (Swiss TPH): Bericht zum Leistungsjahr 2024
-Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413590.pdf
-- keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
-
 ## 2026-10-14 26.0872 Bewilligung eines Beitrags an den Kanton Jura zur Deckung einer Zahlungslücke im Finanzausgleich
 Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413532.pdf
 - einmalig: Fr. 8'974'745  
   «Für einen Beitrag an den Kanton Jura zur Deckung einer Zahlungslücke im Finanzausgleich aufgrund des Kantonswechsels von Moutier wird eine Ausgabe in der Höhe von Fr. 8'974'745 zu Lasten der Erfolgsrechnung des Finanzdepartements, Finanzverwaltung Allgemein, bewilligt.»
+
+## 2026-10-14 25.1395 Schweizerisches Tropen- und Public Health-Institut (Swiss TPH): Bericht zum Leistungsjahr 2024
+Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413590.pdf
+- keine Ausgaben erkannt (wird auf der Seite nicht gezählt)
 
 ## 2026-10-21 26.0645 Staatsbeitrag an die Regio Basiliensis (Interkantonale Koordinationsstelle IKRB) sowie an das Gemeinsame Sekretariat der Deutsch-französisch-schweizerischen Oberrheinkonferenz (ORK) für die Jahre 2027-2030; Partnerschaftliches Geschäft
 Beschluss: https://grosserrat.bs.ch/dokumente/100413/000000413628.pdf
